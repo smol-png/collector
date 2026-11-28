@@ -368930,5 +368930,23 @@
   "market": "Other",
   "event": "e21900",
   "by": "rules"
+ },
+ "5b2f1fd1d0e1ba25": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e21901",
+  "by": "rules"
+ },
+ "763c113a594bce32": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e21902",
+  "by": "rules"
  }
 }
