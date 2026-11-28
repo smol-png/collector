@@ -370107,5 +370107,34 @@
   "market": "Other",
   "event": "e21979",
   "by": "rules"
+ },
+ "dec62cd80301e930": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e21980",
+  "by": "rules"
+ },
+ "35e0f05a9a94047a": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e21981",
+  "by": "rules"
+ },
+ "27e7a36ba4602cb4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e21982",
+  "by": "rules"
  }
 }
