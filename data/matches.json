@@ -370666,5 +370666,43 @@
   "market": "Other",
   "event": "e21975",
   "by": "rules"
+ },
+ "01e0457215e330dd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22014",
+  "by": "rules"
+ },
+ "24ade4f244734478": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 25.0,
+  "market": "Stocks",
+  "event": "e16182",
+  "by": "rules"
+ },
+ "6968ca47edcd29a0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e21935",
+  "by": "rules"
+ },
+ "6662f29a42ba276e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e21859",
+  "by": "rules"
  }
 }
