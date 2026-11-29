@@ -372215,5 +372215,25 @@
   "market": "Other",
   "event": "e22130",
   "by": "rules"
+ },
+ "833e7b0452f60c31": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22126",
+  "by": "rules"
+ },
+ "c9975a3085f3cac6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22127",
+  "by": "rules"
  }
 }
