@@ -370601,5 +370601,34 @@
   "market": "Other",
   "event": "e22010",
   "by": "rules"
+ },
+ "a8d197959cd53c7d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22011",
+  "by": "rules"
+ },
+ "ba2772acb75ae9cc": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e21909",
+  "by": "rules"
+ },
+ "cb9d96b8a3c9a1cd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22012",
+  "by": "rules"
  }
 }
