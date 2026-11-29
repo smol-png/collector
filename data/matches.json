@@ -373414,5 +373414,34 @@
   "market": "Macro",
   "event": "e22220",
   "by": "rules"
+ },
+ "bea00eba36253255": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22221",
+  "by": "rules"
+ },
+ "7fd1c15610b914af": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22222",
+  "by": "rules"
+ },
+ "ac02588f893dbc55": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22223",
+  "by": "rules"
  }
 }
