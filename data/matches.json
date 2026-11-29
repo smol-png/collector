@@ -373820,5 +373820,34 @@
   "market": "Other",
   "event": "e21528",
   "by": "rules"
+ },
+ "d649c111ac14d672": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22255",
+  "by": "rules"
+ },
+ "12c8551c7933b033": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e21991",
+  "by": "rules"
+ },
+ "c3a998679e6cd6b0": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 6.24,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
  }
 }
