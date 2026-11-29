@@ -372084,5 +372084,35 @@
   "market": "Other",
   "event": "e22120",
   "by": "rules"
+ },
+ "33260438eb8e30bf": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22121",
+  "by": "rules"
+ },
+ "c6be2b0dda855ebe": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BNB",
+   "USDT"
+  ],
+  "usd_m": 5.71,
+  "market": "Crypto",
+  "event": "e22078",
+  "by": "rules"
+ },
+ "9639c77a1f7d377d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e21995",
+  "by": "rules"
  }
 }
