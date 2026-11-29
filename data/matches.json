@@ -370442,5 +370442,16 @@
   "market": "Stocks",
   "event": "e22001",
   "by": "rules"
+ },
+ "9f6c958eb14ce688": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22002",
+  "by": "rules"
  }
 }
