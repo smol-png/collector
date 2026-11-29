@@ -374127,5 +374127,25 @@
   "market": "Crypto",
   "event": "e21752",
   "by": "rules"
+ },
+ "c3112e1810cf1815": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22277",
+  "by": "rules"
+ },
+ "918aec862b2e5de6": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22278",
+  "by": "rules"
  }
 }
