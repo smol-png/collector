@@ -373593,5 +373593,17 @@
   "market": "Other",
   "event": "e22234",
   "by": "rules"
+ },
+ "2dd32bef06f21b21": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL",
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22235",
+  "by": "rules"
  }
 }
