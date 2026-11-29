@@ -372035,5 +372035,45 @@
   "market": "Other",
   "event": "e22119",
   "by": "rules"
+ },
+ "8af53720c5484a40": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22089",
+  "by": "rules"
+ },
+ "519a88640ff8ee12": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22089",
+  "by": "rules"
+ },
+ "7aa3dd4cc7a2e2cb": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22102",
+  "by": "rules"
+ },
+ "7b4d7e1b9ca07029": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22102",
+  "by": "rules"
  }
 }
