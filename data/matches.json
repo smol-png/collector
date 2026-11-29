@@ -370848,5 +370848,43 @@
   "market": "Other",
   "event": "e22024",
   "by": "rules"
+ },
+ "1e454cee7b67523a": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22025",
+  "by": "rules"
+ },
+ "ebfd2d974169f737": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e21928",
+  "by": "rules"
+ },
+ "2941f1fa24e4285e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22026",
+  "by": "rules"
+ },
+ "73ae28714efd844e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22027",
+  "by": "rules"
  }
 }
