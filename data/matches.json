@@ -371232,5 +371232,43 @@
   "market": "Other",
   "event": "e22057",
   "by": "rules"
+ },
+ "48e59a29e1e25d05": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22048",
+  "by": "rules"
+ },
+ "62e5e26c86b9c7c0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22049",
+  "by": "rules"
+ },
+ "47dd345a9ba830be": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22058",
+  "by": "rules"
+ },
+ "1715098cca291b02": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22054",
+  "by": "rules"
  }
 }
