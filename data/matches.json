@@ -371970,5 +371970,25 @@
   "market": "Other",
   "event": "e22112",
   "by": "rules"
+ },
+ "0945ef4452748710": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22113",
+  "by": "rules"
+ },
+ "c90215af308f5a1f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22114",
+  "by": "rules"
  }
 }
