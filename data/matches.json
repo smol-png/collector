@@ -385028,5 +385028,45 @@
   "market": "Crypto",
   "event": "e22062",
   "by": "rules"
+ },
+ "4a85bc707f876edc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22993",
+  "by": "rules"
+ },
+ "c1bab1cb4c787857": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22994",
+  "by": "rules"
+ },
+ "3de6eb527c3db655": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22995",
+  "by": "rules"
+ },
+ "f534c71c3641fec8": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "AMZN",
+   "GOOGL",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22676",
+  "by": "rules"
  }
 }
