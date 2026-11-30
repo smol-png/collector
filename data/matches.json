@@ -388297,5 +388297,34 @@
   "market": "Other",
   "event": "e23200",
   "by": "rules"
+ },
+ "df844c8db4a53bc2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23201",
+  "by": "rules"
+ },
+ "cd776da51f7f226a": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23202",
+  "by": "rules"
+ },
+ "500a4a92177977e1": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23203",
+  "by": "rules"
  }
 }
