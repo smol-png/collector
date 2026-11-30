@@ -385710,5 +385710,45 @@
   "market": "Other",
   "event": "e23046",
   "by": "rules"
+ },
+ "b1e7f6dbb376ddc3": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23047",
+  "by": "rules"
+ },
+ "9754f5c8398d36ca": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23041",
+  "by": "rules"
+ },
+ "f06ff383ed921729": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "AMZN",
+   "GOOGL",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23048",
+  "by": "rules"
+ },
+ "64a30635d8b99bf4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23046",
+  "by": "rules"
  }
 }
