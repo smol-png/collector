@@ -386364,5 +386364,26 @@
   "market": "Other",
   "event": "e22529",
   "by": "rules"
+ },
+ "35e588da9c0ef34c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22870",
+  "by": "rules"
+ },
+ "45e221c618040cac": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23083",
+  "by": "rules"
  }
 }
