@@ -386587,5 +386587,63 @@
   "market": "Other",
   "event": "e23101",
   "by": "rules"
+ },
+ "cb24fe687d4e3a01": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23102",
+  "by": "rules"
+ },
+ "2e1da33962fdb759": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23103",
+  "by": "rules"
+ },
+ "bf8b9ff285b7e9fd": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22280",
+  "by": "rules"
+ },
+ "64caf5e944ecb7e3": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23104",
+  "by": "rules"
+ },
+ "8644f07e9aec70d1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23105",
+  "by": "rules"
+ },
+ "1cb1a8a18719c145": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22427",
+  "by": "rules"
  }
 }
