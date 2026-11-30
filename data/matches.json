@@ -392215,5 +392215,27 @@
   "market": "AI",
   "event": "e23428",
   "by": "rules"
+ },
+ "cff99e354cadfc3c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23429",
+  "by": "rules"
+ },
+ "08d9145b69a1d236": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23336",
+  "by": "rules"
  }
 }
