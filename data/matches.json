@@ -385295,5 +385295,35 @@
   "market": "Crypto",
   "event": "e23014",
   "by": "rules"
+ },
+ "5f3ae707005e3e7d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23015",
+  "by": "rules"
+ },
+ "1cc381fbecbde118": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23016",
+  "by": "rules"
+ },
+ "2b878398e2dae0a0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23017",
+  "by": "rules"
  }
 }
