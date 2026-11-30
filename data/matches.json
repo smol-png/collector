@@ -391806,5 +391806,25 @@
   "market": "Crypto",
   "event": "e23397",
   "by": "rules"
+ },
+ "e8703ccb9230a911": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22394",
+  "by": "rules"
+ },
+ "41f6aaf5d0e55cea": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23398",
+  "by": "rules"
  }
 }
