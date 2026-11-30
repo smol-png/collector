@@ -383371,5 +383371,25 @@
   "market": "Other",
   "event": "e22877",
   "by": "rules"
+ },
+ "01239fff93f1832c": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e22878",
+  "by": "rules"
+ },
+ "6ab84938658392f0": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22879",
+  "by": "rules"
  }
 }
