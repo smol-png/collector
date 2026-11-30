@@ -386973,5 +386973,25 @@
   "market": "Other",
   "event": "e23123",
   "by": "rules"
+ },
+ "fe713916c4fd8434": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23124",
+  "by": "rules"
+ },
+ "01e7a3c523d4da5d": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23102",
+  "by": "rules"
  }
 }
