@@ -394307,5 +394307,25 @@
   "market": "Other",
   "event": "e22981",
   "by": "rules"
+ },
+ "f3213d131e119257": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23567",
+  "by": "rules"
+ },
+ "7302e79f0f50ebdd": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22370",
+  "by": "rules"
  }
 }
