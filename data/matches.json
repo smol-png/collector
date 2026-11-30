@@ -390892,5 +390892,45 @@
   "market": "Crypto",
   "event": "e23172",
   "by": "rules"
+ },
+ "e90f75591ba842cf": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23341",
+  "by": "rules"
+ },
+ "809be74f0639666a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22958",
+  "by": "rules"
+ },
+ "9ae9fddd2ba27417": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 12.5,
+  "market": "Crypto",
+  "event": "e23120",
+  "by": "rules"
+ },
+ "6837fde600bc0a90": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23342",
+  "by": "rules"
  }
 }
