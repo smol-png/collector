@@ -381047,5 +381047,25 @@
   "market": "Other",
   "event": "e22720",
   "by": "rules"
+ },
+ "5c1e91e3bbcff432": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22704",
+  "by": "rules"
+ },
+ "95ca2378018fcb10": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22721",
+  "by": "rules"
  }
 }
