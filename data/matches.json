@@ -391109,5 +391109,45 @@
   "market": "Other",
   "event": "e23355",
   "by": "rules"
+ },
+ "db19841823af29cb": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22737",
+  "by": "rules"
+ },
+ "f21b66b50ec0f19d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23356",
+  "by": "rules"
+ },
+ "090eca9b73be678e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23357",
+  "by": "rules"
+ },
+ "c3ba3e4ca1530f5d": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23086",
+  "by": "rules"
  }
 }
