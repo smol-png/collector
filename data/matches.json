@@ -381499,5 +381499,25 @@
   "market": "Other",
   "event": "e22746",
   "by": "rules"
+ },
+ "b5890eefee2324e7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22747",
+  "by": "rules"
+ },
+ "f06eacc313ead87b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22748",
+  "by": "rules"
  }
 }
