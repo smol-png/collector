@@ -394491,5 +394491,81 @@
   "market": "AI",
   "event": "e22630",
   "by": "rules"
+ },
+ "1d39b15fa6b9df1b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23573",
+  "by": "rules"
+ },
+ "75a13edc82f62576": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22173",
+  "by": "rules"
+ },
+ "40cab475b46a64c1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22173",
+  "by": "rules"
+ },
+ "62ac2cbe91c18c4e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 235.0,
+  "market": "Stocks",
+  "event": "e23574",
+  "by": "rules"
+ },
+ "378da61f078f13cb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 235.0,
+  "market": "Stocks",
+  "event": "e23574",
+  "by": "rules"
+ },
+ "7d64f76a27fc59c6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 6.8,
+  "market": "Other",
+  "event": "e23575",
+  "by": "rules"
+ },
+ "df0122d9cd77e13b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23576",
+  "by": "rules"
+ },
+ "0f97cf041fa0d8e2": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23478",
+  "by": "rules"
  }
 }
