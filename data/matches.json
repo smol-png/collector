@@ -380802,5 +380802,16 @@
   "market": "Stocks",
   "event": "e22709",
   "by": "rules"
+ },
+ "67d3b94e0aadbdaa": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 6000.0,
+  "market": "Crypto",
+  "event": "e22710",
+  "by": "rules"
  }
 }
