@@ -380724,5 +380724,54 @@
   "market": "Crypto",
   "event": "e22702",
   "by": "rules"
+ },
+ "8bfc0db61d7a4122": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22703",
+  "by": "rules"
+ },
+ "27c88fd17ff964c6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22704",
+  "by": "rules"
+ },
+ "811f0efca75054de": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22705",
+  "by": "rules"
+ },
+ "d46bb704e11c29b0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22704",
+  "by": "rules"
+ },
+ "759302d797d9a4d2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22706",
+  "by": "rules"
  }
 }
