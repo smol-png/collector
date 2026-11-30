@@ -390371,5 +390371,25 @@
   "market": "Other",
   "event": "e21752",
   "by": "rules"
+ },
+ "4a3e35a506aa610d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23312",
+  "by": "rules"
+ },
+ "c4c53623d0cf01a2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 8.4,
+  "market": "Crypto",
+  "event": "e23313",
+  "by": "rules"
  }
 }
