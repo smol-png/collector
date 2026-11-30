@@ -389570,5 +389570,36 @@
   "market": "Stocks",
   "event": "e23268",
   "by": "rules"
+ },
+ "1e4d6d21c3f0eba8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23269",
+  "by": "rules"
+ },
+ "071dbe9632ca35ad": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23270",
+  "by": "rules"
+ },
+ "53764c361743538d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23271",
+  "by": "rules"
  }
 }
