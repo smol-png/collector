@@ -387725,5 +387725,54 @@
   "market": "Crypto",
   "event": "e23166",
   "by": "rules"
+ },
+ "f3e6f16fdc370723": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23167",
+  "by": "rules"
+ },
+ "5992d5332df9a2ef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e23168",
+  "by": "rules"
+ },
+ "ad338d8d34e6aa29": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23169",
+  "by": "rules"
+ },
+ "553778ec3f1b43c2": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": 4300.0,
+  "market": "Stocks",
+  "event": "e22975",
+  "by": "rules"
+ },
+ "4e73747976b0fca9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e23170",
+  "by": "rules"
  }
 }
