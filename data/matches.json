@@ -393626,5 +393626,27 @@
   "market": "Crypto",
   "event": "e23263",
   "by": "rules"
+ },
+ "29aead4dc165f3cb": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23522",
+  "by": "rules"
+ },
+ "b5ce5c2009e206c7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22630",
+  "by": "rules"
  }
 }
