@@ -377603,5 +377603,16 @@
   "market": "Stocks",
   "event": "e22001",
   "by": "rules"
+ },
+ "8d176d62d7c6240c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.06,
+  "market": "Crypto",
+  "event": "e15931",
+  "by": "rules"
  }
 }
