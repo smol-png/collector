@@ -378861,5 +378861,26 @@
   "market": "Other",
   "event": "e22408",
   "by": "rules"
+ },
+ "72e736d9d4d291f5": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22465",
+  "by": "rules"
+ },
+ "ab5fa6487262583a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22597",
+  "by": "rules"
  }
 }
