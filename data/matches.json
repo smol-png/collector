@@ -383612,5 +383612,16 @@
   "market": "Stocks",
   "event": "e22895",
   "by": "rules"
+ },
+ "8b45da46c2c9cb4d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22292",
+  "by": "rules"
  }
 }
