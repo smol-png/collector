@@ -390402,5 +390402,25 @@
   "market": "Crypto",
   "event": "e23314",
   "by": "rules"
+ },
+ "210e6c7d51b6c3fb": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 1100.0,
+  "market": "AI",
+  "event": "e22952",
+  "by": "rules"
+ },
+ "5c959872a30a7f63": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22370",
+  "by": "rules"
  }
 }
