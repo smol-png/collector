@@ -382024,5 +382024,36 @@
   "market": "Other",
   "event": "e22792",
   "by": "rules"
+ },
+ "9257f18694b3e1c5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22677",
+  "by": "rules"
+ },
+ "7b1ce7fbb44f4e7a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22793",
+  "by": "rules"
+ },
+ "d1d41aa127d97dd0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e22677",
+  "by": "rules"
  }
 }
