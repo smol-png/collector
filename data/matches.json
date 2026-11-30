@@ -386924,5 +386924,36 @@
   "market": "Crypto",
   "event": "e23120",
   "by": "rules"
+ },
+ "95b578fd21162368": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23121",
+  "by": "rules"
+ },
+ "7aa2f8a1430d130d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 2500.0,
+  "market": "Stocks",
+  "event": "e23122",
+  "by": "rules"
+ },
+ "b26c7eb107ed8c5d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.06,
+  "market": "Crypto",
+  "event": "e22292",
+  "by": "rules"
  }
 }
