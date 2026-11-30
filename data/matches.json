@@ -376222,5 +376222,34 @@
   "market": "Macro",
   "event": "e22430",
   "by": "rules"
+ },
+ "723ab270ae770135": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e22431",
+  "by": "rules"
+ },
+ "76076718dc49d798": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22027",
+  "by": "rules"
+ },
+ "fc9f395a8e4b282f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22432",
+  "by": "rules"
  }
 }
