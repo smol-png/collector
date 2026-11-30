@@ -382319,5 +382319,52 @@
   "market": "Crypto",
   "event": "e22292",
   "by": "rules"
+ },
+ "386bc311dff7d91e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22809",
+  "by": "rules"
+ },
+ "e9be885da4078d20": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22810",
+  "by": "rules"
+ },
+ "bae5ec0977ab16fc": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22811",
+  "by": "rules"
+ },
+ "d17596976b79c8d8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22812",
+  "by": "rules"
+ },
+ "70711d5dd828dd09": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22522",
+  "by": "rules"
  }
 }
