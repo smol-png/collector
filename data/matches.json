@@ -385420,5 +385420,41 @@
   "market": "Crypto",
   "event": "e22960",
   "by": "rules"
+ },
+ "0cf4d4e16b3b0d03": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2200.0,
+  "market": "Other",
+  "event": "e23027",
+  "by": "rules"
+ },
+ "816597d5abc033e8": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23028",
+  "by": "rules"
+ },
+ "ba7b3bda51c5f128": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23029",
+  "by": "rules"
+ },
+ "cf8da23576ee875c": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23030",
+  "by": "rules"
  }
 }
