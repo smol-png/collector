@@ -387256,5 +387256,83 @@
   "market": "Stocks",
   "event": "e23139",
   "by": "rules"
+ },
+ "de8206e0e34b530f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23140",
+  "by": "rules"
+ },
+ "ffee632b7a606b21": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e21752",
+  "by": "rules"
+ },
+ "5de619272894c1f6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23141",
+  "by": "rules"
+ },
+ "6982f4a69ce1a929": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23086",
+  "by": "rules"
+ },
+ "effda1e807647ea5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23142",
+  "by": "rules"
+ },
+ "0f99721f3e528bf7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 6000.0,
+  "market": "AI",
+  "event": "e23143",
+  "by": "rules"
+ },
+ "8d364d6d3a0f5ae4": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23019",
+  "by": "rules"
+ },
+ "a7361a99b82813b5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22280",
+  "by": "rules"
  }
 }
