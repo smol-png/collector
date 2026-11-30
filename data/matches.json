@@ -390046,5 +390046,25 @@
   "market": "Other",
   "event": "e23292",
   "by": "rules"
+ },
+ "7449f48c40c9de54": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23293",
+  "by": "rules"
+ },
+ "bd3c33886bf8d0df": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23294",
+  "by": "rules"
  }
 }
