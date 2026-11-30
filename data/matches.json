@@ -388326,5 +388326,37 @@
   "market": "Crypto",
   "event": "e23203",
   "by": "rules"
+ },
+ "fdd4e910b0a9a768": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23204",
+  "by": "rules"
+ },
+ "d2a5fe3215c2d8c3": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23048",
+  "by": "rules"
+ },
+ "41f6b9d6cedb42c7": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "AAPL",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23102",
+  "by": "rules"
  }
 }
