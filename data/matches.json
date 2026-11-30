@@ -386807,5 +386807,25 @@
   "market": "Other",
   "event": "e23104",
   "by": "rules"
+ },
+ "106d42ad52b57a9a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23115",
+  "by": "rules"
+ },
+ "fb0ad3589125e037": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22370",
+  "by": "rules"
  }
 }
