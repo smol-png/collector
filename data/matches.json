@@ -387872,5 +387872,28 @@
   "market": "Other",
   "event": "e23178",
   "by": "rules"
+ },
+ "d6be8424febf53bf": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 1100.0,
+  "market": "Crypto",
+  "event": "e23039",
+  "by": "rules"
+ },
+ "e71f407b3df998fe": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 10900.0,
+  "market": "Crypto",
+  "event": "e23179",
+  "by": "rules"
  }
 }
