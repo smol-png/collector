@@ -377300,5 +377300,81 @@
   "market": "Stocks",
   "event": "e22497",
   "by": "rules"
+ },
+ "102acc24cb43a8ab": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22466",
+  "by": "rules"
+ },
+ "0b2c271ffb633c63": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e22346",
+  "by": "rules"
+ },
+ "a63a9b2e049cb0c4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 7.7,
+  "market": "Stocks",
+  "event": "e22478",
+  "by": "rules"
+ },
+ "ab40d5a6b33d2620": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.15,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
+ },
+ "46b172aec20bc5e7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.25,
+  "market": "Stocks",
+  "event": "e22319",
+  "by": "rules"
+ },
+ "a334ca190a0af4b2": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.72,
+  "market": "Stocks",
+  "event": "e21965",
+  "by": "rules"
+ },
+ "05015f9c2579e607": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22446",
+  "by": "rules"
+ },
+ "fb9336b9f9f87dbd": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22446",
+  "by": "rules"
  }
 }
