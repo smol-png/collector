@@ -389114,5 +389114,97 @@
   "market": "Other",
   "event": "e23244",
   "by": "rules"
+ },
+ "e5330e06c3e772b1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22345",
+  "by": "rules"
+ },
+ "1d134d26bb2a176b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22534",
+  "by": "rules"
+ },
+ "556b3089b8632cfe": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e22463",
+  "by": "rules"
+ },
+ "8b56709cfc414c0b": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22454",
+  "by": "rules"
+ },
+ "273cdc355c11b7fd": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22534",
+  "by": "rules"
+ },
+ "d271226860463e88": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23245",
+  "by": "rules"
+ },
+ "91344c06d42b0dda": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23246",
+  "by": "rules"
+ },
+ "cfc1ea715dd9070b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23247",
+  "by": "rules"
+ },
+ "e82a33254305d1eb": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": 1200.0,
+  "market": "Other",
+  "event": "e23248",
+  "by": "rules"
+ },
+ "aa466ee091a808a0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22391",
+  "by": "rules"
  }
 }
