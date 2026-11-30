@@ -388183,5 +388183,63 @@
   "market": "AI",
   "event": "e22526",
   "by": "rules"
+ },
+ "0ce03f934cae78f8": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23191",
+  "by": "rules"
+ },
+ "dbba0adc756b96ce": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 12000.0,
+  "market": "Other",
+  "event": "e23192",
+  "by": "rules"
+ },
+ "c0121e63810ed472": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23056",
+  "by": "rules"
+ },
+ "d42e41abdba96d47": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23193",
+  "by": "rules"
+ },
+ "8fa227ff9f9a787c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23194",
+  "by": "rules"
+ },
+ "c2a5332b4397c79a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23195",
+  "by": "rules"
  }
 }
