@@ -390870,5 +390870,27 @@
   "market": "Other",
   "event": "e23340",
   "by": "rules"
+ },
+ "e0355391540bc770": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23241",
+  "by": "rules"
+ },
+ "fb0c4d2ae8636ddc": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23172",
+  "by": "rules"
  }
 }
