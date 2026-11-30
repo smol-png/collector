@@ -393592,5 +393592,27 @@
   "market": "Other",
   "event": "e23520",
   "by": "rules"
+ },
+ "9aaf62f937d9f1d8": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23521",
+  "by": "rules"
+ },
+ "e5a557471ac746e5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22786",
+  "by": "rules"
  }
 }
