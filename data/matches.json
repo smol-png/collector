@@ -378542,5 +378542,16 @@
   "market": "Stocks",
   "event": "e22576",
   "by": "rules"
+ },
+ "e5671b7ba90e2091": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e22577",
+  "by": "rules"
  }
 }
