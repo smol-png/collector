@@ -395528,5 +395528,25 @@
   "market": "Other",
   "event": "e23546",
   "by": "rules"
+ },
+ "d262a7f6c5455f56": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e23636",
+  "by": "rules"
+ },
+ "29d587b3b5077a7b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23637",
+  "by": "rules"
  }
 }
