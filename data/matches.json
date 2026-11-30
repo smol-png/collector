@@ -389319,5 +389319,32 @@
   "market": "Crypto",
   "event": "e23254",
   "by": "rules"
+ },
+ "13d1467fadf64a62": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23255",
+  "by": "rules"
+ },
+ "b807a6ee31ca6e42": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23256",
+  "by": "rules"
+ },
+ "93dbadffc895c854": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 103.0,
+  "market": "Other",
+  "event": "e23119",
+  "by": "rules"
  }
 }
