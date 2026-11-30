@@ -391794,5 +391794,17 @@
   "market": "Stocks",
   "event": "e23209",
   "by": "rules"
+ },
+ "1ac689ebc6f0471d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "TSLA"
+  ],
+  "usd_m": 1800.0,
+  "market": "Crypto",
+  "event": "e23397",
+  "by": "rules"
  }
 }
