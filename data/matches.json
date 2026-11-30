@@ -393865,5 +393865,36 @@
   "market": "Other",
   "event": "e23535",
   "by": "rules"
+ },
+ "52ca6f3b0b11a86d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23212",
+  "by": "rules"
+ },
+ "9067c19fa23b7ebf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23536",
+  "by": "rules"
+ },
+ "4fff04e448857256": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e16182",
+  "by": "rules"
  }
 }
