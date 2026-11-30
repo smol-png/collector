@@ -388591,5 +388591,34 @@
   "market": "AI",
   "event": "e22280",
   "by": "rules"
+ },
+ "1102d536f9db7530": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23212",
+  "by": "rules"
+ },
+ "6d2628a4cb36f504": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23213",
+  "by": "rules"
+ },
+ "058495f15eaad6e6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23056",
+  "by": "rules"
  }
 }
