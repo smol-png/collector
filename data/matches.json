@@ -384157,5 +384157,43 @@
   "market": "Crypto",
   "event": "e22935",
   "by": "rules"
+ },
+ "77f2315e9eac51cd": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 500.0,
+  "market": "AI",
+  "event": "e22936",
+  "by": "rules"
+ },
+ "165653a53a75a372": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22918",
+  "by": "rules"
+ },
+ "8f822557391b93b9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22937",
+  "by": "rules"
+ },
+ "60eed047fba2b2f4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22938",
+  "by": "rules"
  }
 }
