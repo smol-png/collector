@@ -386904,5 +386904,25 @@
   "market": "Other",
   "event": "e23119",
   "by": "rules"
+ },
+ "cdf3771940616b7a": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22961",
+  "by": "rules"
+ },
+ "1db05da5633489e4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23120",
+  "by": "rules"
  }
 }
