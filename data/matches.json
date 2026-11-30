@@ -376563,5 +376563,45 @@
   "market": "Other",
   "event": "e22452",
   "by": "rules"
+ },
+ "2b0ecd8b2b5efc38": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22453",
+  "by": "rules"
+ },
+ "a51bfa440c6dc1b9": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22454",
+  "by": "rules"
+ },
+ "bfcc259472a69f68": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22454",
+  "by": "rules"
+ },
+ "9091e3ce763b7c65": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22455",
+  "by": "rules"
  }
 }
