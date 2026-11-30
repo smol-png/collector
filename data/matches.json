@@ -381306,5 +381306,25 @@
   "market": "Crypto",
   "event": "e22733",
   "by": "rules"
+ },
+ "5b7642791d77254d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22734",
+  "by": "rules"
+ },
+ "9e60f46c8141217d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.06,
+  "market": "Crypto",
+  "event": "e22443",
+  "by": "rules"
  }
 }
