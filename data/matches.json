@@ -391844,5 +391844,101 @@
   "market": "Other",
   "event": "e23400",
   "by": "rules"
+ },
+ "50d484ef95488599": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22552",
+  "by": "rules"
+ },
+ "8a8d1f09c1226644": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23401",
+  "by": "rules"
+ },
+ "36d68fc5765ce3bb": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23402",
+  "by": "rules"
+ },
+ "0256c49567075f86": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23403",
+  "by": "rules"
+ },
+ "b265bf84e490e9c4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23110",
+  "by": "rules"
+ },
+ "12439679d0dd20a7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23404",
+  "by": "rules"
+ },
+ "5d793f604e70a661": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.07,
+  "market": "Other",
+  "event": "e23405",
+  "by": "rules"
+ },
+ "2db33278e8d73a12": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23406",
+  "by": "rules"
+ },
+ "0ced5efb5a658480": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23406",
+  "by": "rules"
+ },
+ "065505f627ea496d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23378",
+  "by": "rules"
  }
 }
