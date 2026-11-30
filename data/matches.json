@@ -390564,5 +390564,35 @@
   "market": "Other",
   "event": "e23323",
   "by": "rules"
+ },
+ "f6686001cbc2bd7a": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23324",
+  "by": "rules"
+ },
+ "fe7a057357759514": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "USDT"
+  ],
+  "usd_m": 10.0,
+  "market": "Crypto",
+  "event": "e23325",
+  "by": "rules"
+ },
+ "324ac52af4faa90c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23326",
+  "by": "rules"
  }
 }
