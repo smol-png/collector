@@ -380195,5 +380195,40 @@
   "market": "AI",
   "event": "e22676",
   "by": "rules"
+ },
+ "ca88ab6ea7d14064": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22676",
+  "by": "rules"
+ },
+ "cc8e619efc41fbaf": {
+  "type": "live",
+  "category": "Other",
+  "tickers": [
+   "AAPL",
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22677",
+  "by": "rules"
+ },
+ "ebfb0374c544f07f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22677",
+  "by": "rules"
  }
 }
