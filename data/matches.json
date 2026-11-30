@@ -378891,5 +378891,43 @@
   "market": "Other",
   "event": "e22522",
   "by": "rules"
+ },
+ "4319963b4ca82c8f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e21459",
+  "by": "rules"
+ },
+ "60c295fb88b7055c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 500000.0,
+  "market": "Other",
+  "event": "e22598",
+  "by": "rules"
+ },
+ "a24396a823f42f67": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22599",
+  "by": "rules"
+ },
+ "629f457ac210b6a0": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22600",
+  "by": "rules"
  }
 }
