@@ -416448,5 +416448,34 @@
   "market": "Stocks",
   "event": "e23665",
   "by": "rules"
+ },
+ "f49a378a54d1a368": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": 4200.0,
+  "market": "Other",
+  "event": "e24859",
+  "by": "rules"
+ },
+ "82672c3d36a69d84": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24860",
+  "by": "rules"
+ },
+ "35310d709b0e2f1f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24861",
+  "by": "rules"
  }
 }
