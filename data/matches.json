@@ -416847,5 +416847,45 @@
   "market": "Other",
   "event": "e24884",
   "by": "rules"
+ },
+ "df47387fde2c76a4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24885",
+  "by": "rules"
+ },
+ "8251f299ffa90ae9": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23481",
+  "by": "rules"
+ },
+ "2c243d7f766c9028": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24886",
+  "by": "rules"
+ },
+ "4a8474544c0325f2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24717",
+  "by": "rules"
  }
 }
