@@ -415100,5 +415100,27 @@
   "market": "AI",
   "event": "e24632",
   "by": "rules"
+ },
+ "a13b0b46b584c61e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24773",
+  "by": "rules"
+ },
+ "09eb83cc9299ae63": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24757",
+  "by": "rules"
  }
 }
