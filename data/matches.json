@@ -417462,5 +417462,25 @@
   "market": "Other",
   "event": "e24918",
   "by": "rules"
+ },
+ "3d8af9ca4b8daac7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24919",
+  "by": "rules"
+ },
+ "a82e5d3b382fc724": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24920",
+  "by": "rules"
  }
 }
