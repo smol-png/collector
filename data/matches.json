@@ -400317,5 +400317,25 @@
   "market": "Other",
   "event": "e23913",
   "by": "rules"
+ },
+ "dc950e5d4358a347": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23901",
+  "by": "rules"
+ },
+ "1ae1163fd821cb68": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23914",
+  "by": "rules"
  }
 }
