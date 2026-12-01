@@ -407907,5 +407907,54 @@
   "market": "Other",
   "event": "e24337",
   "by": "rules"
+ },
+ "9d69aec7f4bd8049": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24364",
+  "by": "rules"
+ },
+ "7c46987509656642": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 460.0,
+  "market": "Crypto",
+  "event": "e24332",
+  "by": "rules"
+ },
+ "8e380da190ceac2e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24365",
+  "by": "rules"
+ },
+ "4f7a214978aa4c66": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22552",
+  "by": "rules"
+ },
+ "ea249c3183066628": {
+  "type": "roundup",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24366",
+  "by": "rules"
  }
 }
