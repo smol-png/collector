@@ -411482,5 +411482,52 @@
   "market": "Other",
   "event": "e22143",
   "by": "rules"
+ },
+ "8f0d0599417e6aba": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24575",
+  "by": "rules"
+ },
+ "02d319724cef2571": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24221",
+  "by": "rules"
+ },
+ "90639cebb0d883e3": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24576",
+  "by": "rules"
+ },
+ "d5e328814c51febd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24577",
+  "by": "rules"
+ },
+ "826bc6470a2a3a8d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23844",
+  "by": "rules"
  }
 }
