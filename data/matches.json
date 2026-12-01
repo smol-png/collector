@@ -421075,5 +421075,34 @@
   "market": "Other",
   "event": "e25112",
   "by": "rules"
+ },
+ "aaa6b78db9b46da5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25113",
+  "by": "rules"
+ },
+ "17c733ec1e1c5cac": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25114",
+  "by": "rules"
+ },
+ "0ac30f6ab1cf4b90": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25115",
+  "by": "rules"
  }
 }
