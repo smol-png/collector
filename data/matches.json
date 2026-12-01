@@ -410958,5 +410958,26 @@
   "market": "Other",
   "event": "e24548",
   "by": "rules"
+ },
+ "ba71c8220529f7f8": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24549",
+  "by": "rules"
+ },
+ "4a67a870ebceb833": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSTR",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22630",
+  "by": "rules"
  }
 }
