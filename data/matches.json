@@ -400272,5 +400272,32 @@
   "market": "Stocks",
   "event": "e22624",
   "by": "rules"
+ },
+ "ea10443d40bcfc4a": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": 15000.0,
+  "market": "Macro",
+  "event": "e23037",
+  "by": "rules"
+ },
+ "4c9fd29630284922": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23341",
+  "by": "rules"
+ },
+ "aaa6dea32edf5a2e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23912",
+  "by": "rules"
  }
 }
