@@ -410665,5 +410665,34 @@
   "market": "Other",
   "event": "e23900",
   "by": "rules"
+ },
+ "5156f22ede655815": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24527",
+  "by": "rules"
+ },
+ "00ea6d3ef8ebc6b7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24528",
+  "by": "rules"
+ },
+ "3517e2cdd8c9748e": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24529",
+  "by": "rules"
  }
 }
