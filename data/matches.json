@@ -404484,5 +404484,34 @@
   "market": "Stocks",
   "event": "e22644",
   "by": "rules"
+ },
+ "4bfb56676c719e21": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24126",
+  "by": "rules"
+ },
+ "4fc18bce1199a41b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24143",
+  "by": "rules"
+ },
+ "383f5733cdfc5433": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24094",
+  "by": "rules"
  }
 }
