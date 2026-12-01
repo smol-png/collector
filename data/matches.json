@@ -418088,5 +418088,25 @@
   "market": "AI",
   "event": "e24947",
   "by": "rules"
+ },
+ "a5bba3b952b28732": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24948",
+  "by": "rules"
+ },
+ "ef6f6bdcd00a23ac": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24949",
+  "by": "rules"
  }
 }
