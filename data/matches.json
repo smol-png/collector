@@ -398119,5 +398119,25 @@
   "market": "AI",
   "event": "e23792",
   "by": "rules"
+ },
+ "fbc6f0e833046456": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23793",
+  "by": "rules"
+ },
+ "2d4816aad835d819": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23599",
+  "by": "rules"
  }
 }
