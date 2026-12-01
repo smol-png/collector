@@ -417304,5 +417304,45 @@
   "market": "Crypto",
   "event": "e24094",
   "by": "rules"
+ },
+ "bc8d65317cf086d9": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24910",
+  "by": "rules"
+ },
+ "edaaf070480eec6f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e16182",
+  "by": "rules"
+ },
+ "4a6d1fb4b96b7a37": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24911",
+  "by": "rules"
+ },
+ "a6a99ba4dc6ffb5b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22526",
+  "by": "rules"
  }
 }
