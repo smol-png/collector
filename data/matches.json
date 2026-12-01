@@ -418330,5 +418330,25 @@
   "market": "AI",
   "event": "e24967",
   "by": "rules"
+ },
+ "398a8bca971cccb1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 629.0,
+  "market": "Stocks",
+  "event": "e24968",
+  "by": "rules"
+ },
+ "1ac565f2cf862229": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": 19000.0,
+  "market": "Other",
+  "event": "e24097",
+  "by": "rules"
  }
 }
