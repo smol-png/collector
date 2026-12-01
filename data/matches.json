@@ -404623,5 +404623,23 @@
   "market": "Stocks",
   "event": "e23368",
   "by": "rules"
+ },
+ "e8c4e3daa41b0e11": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23969",
+  "by": "rules"
+ },
+ "84d12ecb9d81b369": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e24150",
+  "by": "rules"
  }
 }
