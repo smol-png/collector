@@ -419966,5 +419966,47 @@
   "market": "AI",
   "event": "e25019",
   "by": "rules"
+ },
+ "ff7adaeab2423f39": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": 500.0,
+  "market": "Stocks",
+  "event": "e25061",
+  "by": "rules"
+ },
+ "1f2463d3dfe24c35": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": 500.0,
+  "market": "Stocks",
+  "event": "e25061",
+  "by": "rules"
+ },
+ "745835a0d63c39e4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22846",
+  "by": "rules"
+ },
+ "2abf93ce34722a17": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25064",
+  "by": "rules"
  }
 }
