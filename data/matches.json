@@ -417165,5 +417165,34 @@
   "market": "Other",
   "event": "e24903",
   "by": "rules"
+ },
+ "2e54508ec4d84527": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24883",
+  "by": "rules"
+ },
+ "c0a55f93f4bdde8d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24885",
+  "by": "rules"
+ },
+ "6d0437af27e11011": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24885",
+  "by": "rules"
  }
 }
