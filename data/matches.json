@@ -415222,5 +415222,32 @@
   "market": "Stocks",
   "event": "e24623",
   "by": "rules"
+ },
+ "81cbc34094e978e5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24777",
+  "by": "rules"
+ },
+ "29ac31bf63b8e768": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24778",
+  "by": "rules"
+ },
+ "5fabd43330432db0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e24779",
+  "by": "rules"
  }
 }
