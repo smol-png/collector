@@ -403216,5 +403216,43 @@
   "market": "AI",
   "event": "e23495",
   "by": "rules"
+ },
+ "304de03aa8489587": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24064",
+  "by": "rules"
+ },
+ "1c2f0b79c8f3b6e0": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22280",
+  "by": "rules"
+ },
+ "ee508b406ee16b55": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24065",
+  "by": "rules"
+ },
+ "ca10acab9925cbf9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24066",
+  "by": "rules"
  }
 }
