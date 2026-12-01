@@ -419278,5 +419278,45 @@
   "market": "AI",
   "event": "e25025",
   "by": "rules"
+ },
+ "3193c382adade2c9": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25026",
+  "by": "rules"
+ },
+ "5564b852a2e5fb69": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23366",
+  "by": "rules"
+ },
+ "2178df5930ed9263": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24082",
+  "by": "rules"
+ },
+ "81284c004b776fa0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25027",
+  "by": "rules"
  }
 }
