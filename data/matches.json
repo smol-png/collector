@@ -404641,5 +404641,16 @@
   "market": "Macro",
   "event": "e24150",
   "by": "rules"
+ },
+ "a8dcba26ae12e891": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23773",
+  "by": "rules"
  }
 }
