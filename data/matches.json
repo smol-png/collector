@@ -403508,5 +403508,16 @@
   "market": "Other",
   "event": "e24081",
   "by": "rules"
+ },
+ "0960f02378063770": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24082",
+  "by": "rules"
  }
 }
