@@ -413584,5 +413584,43 @@
   "market": "AI",
   "event": "e24691",
   "by": "rules"
+ },
+ "033fb2e05d0145cd": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24692",
+  "by": "rules"
+ },
+ "3322dedcd731ea37": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24693",
+  "by": "rules"
+ },
+ "2e11b5a1a78c3a3e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24694",
+  "by": "rules"
+ },
+ "607c0dbf388a45bb": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24695",
+  "by": "rules"
  }
 }
