@@ -409116,5 +409116,25 @@
   "market": "AI",
   "event": "e24437",
   "by": "rules"
+ },
+ "69de54b94daf8aaf": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24438",
+  "by": "rules"
+ },
+ "5db28ab73af5a151": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24439",
+  "by": "rules"
  }
 }
