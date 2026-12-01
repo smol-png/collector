@@ -407077,5 +407077,25 @@
   "market": "Other",
   "event": "e24305",
   "by": "rules"
+ },
+ "a3c35ef8ce8681b8": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24207",
+  "by": "rules"
+ },
+ "5b0059c27f6c7a8c": {
+  "type": "live",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24306",
+  "by": "rules"
  }
 }
