@@ -408861,5 +408861,25 @@
   "market": "Stocks",
   "event": "e24426",
   "by": "rules"
+ },
+ "941f30dd4e27c55f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24427",
+  "by": "rules"
+ },
+ "f5095f630b72c4ce": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24423",
+  "by": "rules"
  }
 }
