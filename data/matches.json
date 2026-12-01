@@ -415162,5 +415162,34 @@
   "market": "Other",
   "event": "e24774",
   "by": "rules"
+ },
+ "3d1191644d67c165": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24769",
+  "by": "rules"
+ },
+ "748b991f23d5ec2c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24775",
+  "by": "rules"
+ },
+ "913c9fd8fbe96fe4": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24776",
+  "by": "rules"
  }
 }
