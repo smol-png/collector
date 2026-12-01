@@ -400631,5 +400631,34 @@
   "market": "Stocks",
   "event": "e23931",
   "by": "rules"
+ },
+ "be481312cf661709": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23932",
+  "by": "rules"
+ },
+ "0ad17fc584a2e255": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e23933",
+  "by": "rules"
+ },
+ "4912056dc2bcfdca": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23934",
+  "by": "rules"
  }
 }
