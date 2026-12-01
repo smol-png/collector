@@ -407039,5 +407039,43 @@
   "market": "Stocks",
   "event": "e24075",
   "by": "rules"
+ },
+ "beef0b63f9379ebf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24276",
+  "by": "rules"
+ },
+ "76ce87d1d9791319": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24303",
+  "by": "rules"
+ },
+ "2af4b1824b364e63": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24304",
+  "by": "rules"
+ },
+ "7b6d253ac05036e5": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24305",
+  "by": "rules"
  }
 }
