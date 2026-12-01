@@ -413325,5 +413325,52 @@
   "market": "Other",
   "event": "e24671",
   "by": "rules"
+ },
+ "5fe5b06bc91700a3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23877",
+  "by": "rules"
+ },
+ "dbf3d827ce94870a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22446",
+  "by": "rules"
+ },
+ "a4a99008fe44a4e6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24576",
+  "by": "rules"
+ },
+ "c414812b6aa33205": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24672",
+  "by": "rules"
+ },
+ "d908499fa0f68b5e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 15000.0,
+  "market": "Crypto",
+  "event": "e24673",
+  "by": "rules"
  }
 }
