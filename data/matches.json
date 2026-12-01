@@ -418774,5 +418774,36 @@
   "market": "Stocks",
   "event": "e24993",
   "by": "rules"
+ },
+ "1c9b711b88f646fe": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": 600.0,
+  "market": "Crypto",
+  "event": "e24994",
+  "by": "rules"
+ },
+ "1e703ac1ea254e7f": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24983",
+  "by": "rules"
+ },
+ "f144af5c5b322450": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 6500.0,
+  "market": "Crypto",
+  "event": "e24796",
+  "by": "rules"
  }
 }
