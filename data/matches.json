@@ -415330,5 +415330,27 @@
   "market": "Other",
   "event": "e24761",
   "by": "rules"
+ },
+ "41d08dab24d79826": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24205",
+  "by": "rules"
+ },
+ "1030f206cd218fc5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 13000.0,
+  "market": "Stocks",
+  "event": "e23295",
+  "by": "rules"
  }
 }
