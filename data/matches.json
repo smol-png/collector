@@ -411825,5 +411825,34 @@
   "market": "Macro",
   "event": "e24112",
   "by": "rules"
+ },
+ "7ae5ec680cfb7f73": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24251",
+  "by": "rules"
+ },
+ "82ee8668dceb47ae": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24582",
+  "by": "rules"
+ },
+ "aa067e3a53d5407b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24583",
+  "by": "rules"
  }
 }
