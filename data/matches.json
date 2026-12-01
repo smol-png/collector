@@ -417714,5 +417714,119 @@
   "market": "Macro",
   "event": "e24928",
   "by": "rules"
+ },
+ "4f0bbb8d198368cf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24929",
+  "by": "rules"
+ },
+ "b71fd3a0939b402f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24930",
+  "by": "rules"
+ },
+ "9703d0a69ceb7d06": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23378",
+  "by": "rules"
+ },
+ "5599d057d7571adc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24581",
+  "by": "rules"
+ },
+ "00b1514b88940a80": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23327",
+  "by": "rules"
+ },
+ "be8db761da1563e9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24557",
+  "by": "rules"
+ },
+ "e42c131bf386a574": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23380",
+  "by": "rules"
+ },
+ "446da7887184c16b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.35,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
+ },
+ "98df26d075dbda47": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e21991",
+  "by": "rules"
+ },
+ "e97bf5a3fe88e5a6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 20.0,
+  "market": "Stocks",
+  "event": "e24931",
+  "by": "rules"
+ },
+ "6e0ebfdb7f68a5b3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 20.0,
+  "market": "Stocks",
+  "event": "e24931",
+  "by": "rules"
+ },
+ "6788f80fb383a903": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24724",
+  "by": "rules"
  }
 }
