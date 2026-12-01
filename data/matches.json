@@ -410911,5 +410911,43 @@
   "market": "AI",
   "event": "e24545",
   "by": "rules"
+ },
+ "7b5f6026e39b3e30": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 100.0,
+  "market": "AI",
+  "event": "e24546",
+  "by": "rules"
+ },
+ "b2e9a80fe7c3a246": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24547",
+  "by": "rules"
+ },
+ "2ce2b1175bd174cb": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22446",
+  "by": "rules"
+ },
+ "5255a471480aa168": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22467",
+  "by": "rules"
  }
 }
