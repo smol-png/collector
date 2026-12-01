@@ -400532,5 +400532,17 @@
   "market": "Stocks",
   "event": "e22638",
   "by": "rules"
+ },
+ "41c57c67052d9801": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "ZEC"
+  ],
+  "usd_m": 0.06,
+  "market": "Crypto",
+  "event": "e15931",
+  "by": "rules"
  }
 }
