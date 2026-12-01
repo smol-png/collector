@@ -407815,5 +407815,50 @@
   "market": "Stocks",
   "event": "e24357",
   "by": "rules"
+ },
+ "87954948d46ed9a8": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24337",
+  "by": "rules"
+ },
+ "688f51045b9c38e6": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24358",
+  "by": "rules"
+ },
+ "745329e7c86dd02b": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 68300.0,
+  "market": "Stocks",
+  "event": "e24359",
+  "by": "rules"
+ },
+ "a8d3b372a8990f95": {
+  "type": "live",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24360",
+  "by": "rules"
+ },
+ "118dba373165b8d8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24361",
+  "by": "rules"
  }
 }
