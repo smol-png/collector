@@ -401200,5 +401200,79 @@
   "market": "Stocks",
   "event": "e22630",
   "by": "rules"
+ },
+ "6319700f2a64a615": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22446",
+  "by": "rules"
+ },
+ "a0c1b1c0314dd71e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23963",
+  "by": "rules"
+ },
+ "60a0d58599c55c92": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23964",
+  "by": "rules"
+ },
+ "18c228aa6732daa5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23965",
+  "by": "rules"
+ },
+ "a0f6c0f5f24b56a2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23966",
+  "by": "rules"
+ },
+ "35db09aea8ea7548": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23967",
+  "by": "rules"
+ },
+ "0573ecc794b0bac6": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23968",
+  "by": "rules"
+ },
+ "0bbc026dbac6cd37": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23969",
+  "by": "rules"
  }
 }
