@@ -399440,5 +399440,25 @@
   "market": "Other",
   "event": "e23856",
   "by": "rules"
+ },
+ "16e0b42d286da5bb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23193",
+  "by": "rules"
+ },
+ "a8172d9787100fe5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23857",
+  "by": "rules"
  }
 }
