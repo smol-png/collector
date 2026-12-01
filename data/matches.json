@@ -408801,5 +408801,65 @@
   "market": "Other",
   "event": "e23356",
   "by": "rules"
+ },
+ "7d0a7f06127ad781": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e24422",
+  "by": "rules"
+ },
+ "90882a5385b1a944": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24423",
+  "by": "rules"
+ },
+ "5fcf80e581c3d0d3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24423",
+  "by": "rules"
+ },
+ "41bc15c720c1755a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24424",
+  "by": "rules"
+ },
+ "1d1053d0b932be4e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24425",
+  "by": "rules"
+ },
+ "49496d9c510388b9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24426",
+  "by": "rules"
  }
 }
