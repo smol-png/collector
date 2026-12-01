@@ -403604,5 +403604,52 @@
   "market": "Crypto",
   "event": "e24090",
   "by": "rules"
+ },
+ "6820a0ca78fb7bac": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24091",
+  "by": "rules"
+ },
+ "10f18b190ca40780": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24092",
+  "by": "rules"
+ },
+ "cc6880427f430154": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24093",
+  "by": "rules"
+ },
+ "bf59316438664c85": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24094",
+  "by": "rules"
+ },
+ "f76239ea5c217f6b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24095",
+  "by": "rules"
  }
 }
