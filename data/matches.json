@@ -396965,5 +396965,17 @@
   "market": "Other",
   "event": "e23728",
   "by": "rules"
+ },
+ "d784ae41cfa78ab3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22376",
+  "by": "rules"
  }
 }
