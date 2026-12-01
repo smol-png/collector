@@ -407157,5 +407157,35 @@
   "market": "Stocks",
   "event": "e24312",
   "by": "rules"
+ },
+ "cc9c8f0183f84df1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24313",
+  "by": "rules"
+ },
+ "11a1081abfd3039d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24212",
+  "by": "rules"
+ },
+ "33f93b5e8fe3b0e4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24314",
+  "by": "rules"
  }
 }
