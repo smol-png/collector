@@ -411901,5 +411901,43 @@
   "market": "Stocks",
   "event": "e24586",
   "by": "rules"
+ },
+ "7dbecbf389b979a9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24587",
+  "by": "rules"
+ },
+ "ed2fc24fa9f2c370": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22312",
+  "by": "rules"
+ },
+ "3474e69fbce163a8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24588",
+  "by": "rules"
+ },
+ "74b0b13011014f01": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23438",
+  "by": "rules"
  }
 }
