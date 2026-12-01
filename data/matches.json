@@ -407133,5 +407133,18 @@
   "market": "Stocks",
   "event": "e24310",
   "by": "rules"
+ },
+ "ae9ada4aba7f5b0a": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24311",
+  "by": "rules"
  }
 }
