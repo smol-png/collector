@@ -417344,5 +417344,43 @@
   "market": "AI",
   "event": "e22526",
   "by": "rules"
+ },
+ "2db35d975a9e5a73": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24563",
+  "by": "rules"
+ },
+ "bd691d4e3ca1bbcd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24912",
+  "by": "rules"
+ },
+ "a87f8d8dcef58591": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24913",
+  "by": "rules"
+ },
+ "d572b51b8acaaa09": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 461.0,
+  "market": "Other",
+  "event": "e24332",
+  "by": "rules"
  }
 }
