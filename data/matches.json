@@ -416791,5 +416791,34 @@
   "market": "Other",
   "event": "e24882",
   "by": "rules"
+ },
+ "1677e84840916447": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22750",
+  "by": "rules"
+ },
+ "d147b93adaf69295": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24883",
+  "by": "rules"
+ },
+ "7635cf5e8f4ac4da": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24243",
+  "by": "rules"
  }
 }
