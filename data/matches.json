@@ -415685,5 +415685,43 @@
   "market": "Other",
   "event": "e24808",
   "by": "rules"
+ },
+ "a96f967cce73cb3b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24809",
+  "by": "rules"
+ },
+ "140ee9a4c7822ec5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24810",
+  "by": "rules"
+ },
+ "2b8889506e176f63": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24811",
+  "by": "rules"
+ },
+ "1d2bbc6b45418f3e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e24716",
+  "by": "rules"
  }
 }
