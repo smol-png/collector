@@ -408727,5 +408727,43 @@
   "market": "Crypto",
   "event": "e24416",
   "by": "rules"
+ },
+ "b4dffb04729ba815": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e24367",
+  "by": "rules"
+ },
+ "3146b93037f06eab": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24417",
+  "by": "rules"
+ },
+ "e2e9c8326c81eac1": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22846",
+  "by": "rules"
+ },
+ "e6718207b91b6b87": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24418",
+  "by": "rules"
  }
 }
