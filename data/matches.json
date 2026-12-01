@@ -403899,5 +403899,137 @@
   "market": "Macro",
   "event": "e24110",
   "by": "rules"
+ },
+ "d4017c9c810ee9bd": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 1.1,
+  "market": "Stocks",
+  "event": "e21685",
+  "by": "rules"
+ },
+ "95a767557cb7ad95": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24111",
+  "by": "rules"
+ },
+ "bfe9f217046d41cd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24112",
+  "by": "rules"
+ },
+ "25dbc308a9907ebc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24112",
+  "by": "rules"
+ },
+ "eb95e82bae002501": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24113",
+  "by": "rules"
+ },
+ "59cf84e3ab4b24d9": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24113",
+  "by": "rules"
+ },
+ "7e017535bdaf7c74": {
+  "type": "analysis",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24114",
+  "by": "rules"
+ },
+ "db15c37379553a29": {
+  "type": "analysis",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24114",
+  "by": "rules"
+ },
+ "96b2681ed83dc154": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24115",
+  "by": "rules"
+ },
+ "d262711ced80878d": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24115",
+  "by": "rules"
+ },
+ "dc3dcbfbcd883ed7": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e24102",
+  "by": "rules"
+ },
+ "ef3391d188eb76e3": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e24102",
+  "by": "rules"
+ },
+ "a26dabeca1fde132": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24116",
+  "by": "rules"
+ },
+ "c9788d6557aa1911": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24117",
+  "by": "rules"
  }
 }
