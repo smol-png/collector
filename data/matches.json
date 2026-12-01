@@ -415122,5 +415122,45 @@
   "market": "Crypto",
   "event": "e24757",
   "by": "rules"
+ },
+ "872bf8d488c92ace": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24729",
+  "by": "rules"
+ },
+ "d2f876a617b88813": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24724",
+  "by": "rules"
+ },
+ "d1e707d37ebb617e": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24522",
+  "by": "rules"
+ },
+ "eca4ad0c0c25f651": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24774",
+  "by": "rules"
  }
 }
