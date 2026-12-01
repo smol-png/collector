@@ -408467,5 +408467,43 @@
   "market": "Crypto",
   "event": "e24181",
   "by": "rules"
+ },
+ "13dd2db1b7e696d6": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24397",
+  "by": "rules"
+ },
+ "edd2e29e14722f09": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24398",
+  "by": "rules"
+ },
+ "e019541180b689b4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 7000.0,
+  "market": "AI",
+  "event": "e24399",
+  "by": "rules"
+ },
+ "11b50f9f9f5fad25": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e24400",
+  "by": "rules"
  }
 }
