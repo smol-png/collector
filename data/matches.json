@@ -403557,5 +403557,52 @@
   "market": "Other",
   "event": "e23683",
   "by": "rules"
+ },
+ "68c3733498a89689": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e24086",
+  "by": "rules"
+ },
+ "bc59d77d4bc0d5b4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24087",
+  "by": "rules"
+ },
+ "e487c2f6084fb516": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24088",
+  "by": "rules"
+ },
+ "d1a4d3da77bc791d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24089",
+  "by": "rules"
+ },
+ "53a6aa80b3d69477": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24090",
+  "by": "rules"
  }
 }
