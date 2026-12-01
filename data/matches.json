@@ -411529,5 +411529,43 @@
   "market": "Crypto",
   "event": "e23844",
   "by": "rules"
+ },
+ "c23239c5a915d09c": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22549",
+  "by": "rules"
+ },
+ "d6655f7bd387f24e": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22549",
+  "by": "rules"
+ },
+ "cb05708a89be09b1": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22549",
+  "by": "rules"
+ },
+ "364e72be9ed5310d": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23746",
+  "by": "rules"
  }
 }
