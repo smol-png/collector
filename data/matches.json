@@ -437992,5 +437992,25 @@
   "market": "Other",
   "event": "e25195",
   "by": "rules"
+ },
+ "a12c98241357d1f9": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24796",
+  "by": "rules"
+ },
+ "6ada65bc79bf149d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26057",
+  "by": "rules"
  }
 }
