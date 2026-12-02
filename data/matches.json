@@ -436167,5 +436167,74 @@
   "market": "Other",
   "event": "e25332",
   "by": "rules"
+ },
+ "11b545d553e93291": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25704",
+  "by": "rules"
+ },
+ "92fc078e5eb92f7a": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1200.0,
+  "market": "AI",
+  "event": "e25910",
+  "by": "rules"
+ },
+ "2eb56a2756afbca2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25965",
+  "by": "rules"
+ },
+ "55b6a60a3e135ff2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25966",
+  "by": "rules"
+ },
+ "1de6394562fdd1fd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25967",
+  "by": "rules"
+ },
+ "c7b3425f4220ab13": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25964",
+  "by": "rules"
+ },
+ "494242eee5cfdbd1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23438",
+  "by": "rules"
  }
 }
