@@ -442341,5 +442341,34 @@
   "market": "Other",
   "event": "e26293",
   "by": "rules"
+ },
+ "b9f265fbdec91da1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 486000.0,
+  "market": "Stocks",
+  "event": "e26294",
+  "by": "rules"
+ },
+ "22c1ea021cdcb310": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25435",
+  "by": "rules"
+ },
+ "a12d2aa55ae225fd": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24934",
+  "by": "rules"
  }
 }
