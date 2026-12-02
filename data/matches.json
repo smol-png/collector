@@ -439316,5 +439316,34 @@
   "market": "Other",
   "event": "e26128",
   "by": "rules"
+ },
+ "6b45dc8de0329c7d": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26129",
+  "by": "rules"
+ },
+ "a16bf6c0e4c80805": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1200.0,
+  "market": "AI",
+  "event": "e25910",
+  "by": "rules"
+ },
+ "874c2c57b74031e7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26130",
+  "by": "rules"
  }
 }
