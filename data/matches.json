@@ -442942,5 +442942,52 @@
   "market": "Other",
   "event": "e25420",
   "by": "rules"
+ },
+ "b55f935726702882": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26328",
+  "by": "rules"
+ },
+ "d4f27b086de78212": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26324",
+  "by": "rules"
+ },
+ "cdb6abf96be6dc1a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26324",
+  "by": "rules"
+ },
+ "b742e84efbbb9410": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26329",
+  "by": "rules"
+ },
+ "a4d0f8837dff167e": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24934",
+  "by": "rules"
  }
 }
