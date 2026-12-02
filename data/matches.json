@@ -441356,5 +441356,28 @@
   "market": "Other",
   "event": "e23481",
   "by": "rules"
+ },
+ "77dfbd47c1ae3260": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE",
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26242",
+  "by": "rules"
+ },
+ "b2b808fbe08bacbe": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24560",
+  "by": "rules"
  }
 }
