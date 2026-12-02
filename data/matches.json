@@ -436560,5 +436560,25 @@
   "market": "Crypto",
   "event": "e25986",
   "by": "rules"
+ },
+ "0a15a115ff985a04": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25987",
+  "by": "rules"
+ },
+ "13388bf77ebd52a1": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23568",
+  "by": "rules"
  }
 }
