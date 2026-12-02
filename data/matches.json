@@ -426670,5 +426670,25 @@
   "market": "Other",
   "event": "e25412",
   "by": "rules"
+ },
+ "d9c3b3b1ef1f2c8f": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25413",
+  "by": "rules"
+ },
+ "1e3ba00ca9768591": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e22786",
+  "by": "rules"
  }
 }
