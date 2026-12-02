@@ -433663,5 +433663,34 @@
   "market": "AI",
   "event": "e25110",
   "by": "rules"
+ },
+ "5dbdb12f2cb09039": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25824",
+  "by": "rules"
+ },
+ "93031c6d049355f5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25110",
+  "by": "rules"
+ },
+ "d5766afb47aabd61": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e25825",
+  "by": "rules"
  }
 }
