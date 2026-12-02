@@ -445024,5 +445024,25 @@
   "market": "AI",
   "event": "e26440",
   "by": "rules"
+ },
+ "b62f402a1d64e22f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26441",
+  "by": "rules"
+ },
+ "a8ed0897cc7500bd": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": 139.0,
+  "market": "Crypto",
+  "event": "e26442",
+  "by": "rules"
  }
 }
