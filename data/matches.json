@@ -436460,5 +436460,57 @@
   "market": "AI",
   "event": "e24919",
   "by": "rules"
+ },
+ "5a9ee777a8d1392f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25260",
+  "by": "rules"
+ },
+ "13a4f5029158ba2e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1200.0,
+  "market": "AI",
+  "event": "e25910",
+  "by": "rules"
+ },
+ "dbe7345c6f2aebde": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25965",
+  "by": "rules"
+ },
+ "d5e173ea4d4e52d1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25981",
+  "by": "rules"
+ },
+ "572d12046b78040b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25982",
+  "by": "rules"
  }
 }
