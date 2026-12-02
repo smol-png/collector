@@ -438827,5 +438827,45 @@
   "market": "AI",
   "event": "e26100",
   "by": "rules"
+ },
+ "7dd4707ba14e6ec3": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26101",
+  "by": "rules"
+ },
+ "990710d4188427fc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26102",
+  "by": "rules"
+ },
+ "a3388c317f747dc5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26103",
+  "by": "rules"
+ },
+ "2d80325752ea4962": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26104",
+  "by": "rules"
  }
 }
