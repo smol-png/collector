@@ -441753,5 +441753,25 @@
   "market": "Crypto",
   "event": "e26264",
   "by": "rules"
+ },
+ "881496aef9cc4c10": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26265",
+  "by": "rules"
+ },
+ "55caabc4cfa3ba3a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24561",
+  "by": "rules"
  }
 }
