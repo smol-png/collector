@@ -428934,5 +428934,43 @@
   "market": "Other",
   "event": "e23848",
   "by": "rules"
+ },
+ "7156e94c67a4a698": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24714",
+  "by": "rules"
+ },
+ "d8decf742fc18fa2": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25541",
+  "by": "rules"
+ },
+ "d89bedf14a77c1e7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22786",
+  "by": "rules"
+ },
+ "4d725e46dc12b7ac": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25542",
+  "by": "rules"
  }
 }
