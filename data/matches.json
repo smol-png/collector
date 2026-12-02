@@ -440663,5 +440663,28 @@
   "market": "Other",
   "event": "e26201",
   "by": "rules"
+ },
+ "a85dd135eeb9bb28": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH",
+   "MSTR"
+  ],
+  "usd_m": 30.0,
+  "market": "Crypto",
+  "event": "e22938",
+  "by": "rules"
+ },
+ "f1bcdc4236a7c4b1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26202",
+  "by": "rules"
  }
 }
