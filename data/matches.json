@@ -432502,5 +432502,25 @@
   "market": "Crypto",
   "event": "e24978",
   "by": "rules"
+ },
+ "bef00a006a756353": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25756",
+  "by": "rules"
+ },
+ "e40557f52e8e3ede": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25748",
+  "by": "rules"
  }
 }
