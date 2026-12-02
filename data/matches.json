@@ -438468,5 +438468,34 @@
   "market": "Other",
   "event": "e25148",
   "by": "rules"
+ },
+ "55698f8dca25d9f0": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25372",
+  "by": "rules"
+ },
+ "46e0533f38719652": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e16182",
+  "by": "rules"
+ },
+ "e378e788f5387917": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26083",
+  "by": "rules"
  }
 }
