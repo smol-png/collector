@@ -444550,5 +444550,27 @@
   "market": "Other",
   "event": "e26414",
   "by": "rules"
+ },
+ "44e8e6c9aa27025e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26415",
+  "by": "rules"
+ },
+ "85cefe5b3730ab0d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23658",
+  "by": "rules"
  }
 }
