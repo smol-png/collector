@@ -432823,5 +432823,61 @@
   "market": "AI",
   "event": "e24421",
   "by": "rules"
+ },
+ "887b211c0e24fc9b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25172",
+  "by": "rules"
+ },
+ "e7abc21d75e63f8e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25777",
+  "by": "rules"
+ },
+ "dd84757752acce3f": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25778",
+  "by": "rules"
+ },
+ "0fddc5509ba5f3b4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25779",
+  "by": "rules"
+ },
+ "a1cd14fdc9149563": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25780",
+  "by": "rules"
+ },
+ "24e25e03bd404446": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25781",
+  "by": "rules"
  }
 }
