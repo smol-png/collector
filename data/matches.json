@@ -421643,5 +421643,25 @@
   "market": "AI",
   "event": "e25139",
   "by": "rules"
+ },
+ "5df36951b38901df": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25140",
+  "by": "rules"
+ },
+ "d33130aa2df37ee1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25141",
+  "by": "rules"
  }
 }
