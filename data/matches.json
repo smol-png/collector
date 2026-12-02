@@ -424096,5 +424096,17 @@
   "market": "AI",
   "event": "e25271",
   "by": "rules"
+ },
+ "db24c072dd06abfe": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "NVDA"
+  ],
+  "usd_m": 0.06,
+  "market": "Crypto",
+  "event": "e22443",
+  "by": "rules"
  }
 }
