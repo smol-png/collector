@@ -439426,5 +439426,37 @@
   "market": "Other",
   "event": "e24581",
   "by": "rules"
+ },
+ "cec8a5076c255a69": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26134",
+  "by": "rules"
+ },
+ "5dd38d7afe7ff3a1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e26135",
+  "by": "rules"
+ },
+ "2725bac4ad4cc198": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BNB",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26136",
+  "by": "rules"
  }
 }
