@@ -422964,5 +422964,45 @@
   "market": "Stocks",
   "event": "e22442",
   "by": "rules"
+ },
+ "6913d705d976fe9e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25077",
+  "by": "rules"
+ },
+ "34d39f15a577c94d": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e25216",
+  "by": "rules"
+ },
+ "34b74e821d404c36": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25217",
+  "by": "rules"
+ },
+ "81901f637fd9f828": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22442",
+  "by": "rules"
  }
 }
