@@ -439467,5 +439467,52 @@
   "market": "Other",
   "event": "e23345",
   "by": "rules"
+ },
+ "4c6f44abf7be4f15": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26137",
+  "by": "rules"
+ },
+ "dae6467e28cc0d01": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26138",
+  "by": "rules"
+ },
+ "c950236068fe1091": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26139",
+  "by": "rules"
+ },
+ "8add6473986de44f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25474",
+  "by": "rules"
+ },
+ "bc73b8031d9050f2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26140",
+  "by": "rules"
  }
 }
