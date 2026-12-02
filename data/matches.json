@@ -435412,5 +435412,52 @@
   "market": "Other",
   "event": "e25171",
   "by": "rules"
+ },
+ "2ca92cfc3d7fa7a6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25926",
+  "by": "rules"
+ },
+ "60305a4a41ecf383": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25481",
+  "by": "rules"
+ },
+ "d2bcde44943e15f8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25927",
+  "by": "rules"
+ },
+ "80edaaa808d42c40": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25928",
+  "by": "rules"
+ },
+ "709e23fe15825d89": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25929",
+  "by": "rules"
  }
 }
