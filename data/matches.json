@@ -424413,5 +424413,37 @@
   "market": "Crypto",
   "event": "e25291",
   "by": "rules"
+ },
+ "8e968be206bf5cde": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC",
+   "HYPE"
+  ],
+  "usd_m": 6200.0,
+  "market": "Crypto",
+  "event": "e24626",
+  "by": "rules"
+ },
+ "870f8bcd0bbbcece": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24275",
+  "by": "rules"
+ },
+ "3b2e971fd11765ac": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e16182",
+  "by": "rules"
  }
 }
