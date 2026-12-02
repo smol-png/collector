@@ -435734,5 +435734,27 @@
   "market": "AI",
   "event": "e25940",
   "by": "rules"
+ },
+ "936a7717ce2081c1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25941",
+  "by": "rules"
+ },
+ "cad86804c431db16": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 4180.0,
+  "market": "Crypto",
+  "event": "e25942",
+  "by": "rules"
  }
 }
