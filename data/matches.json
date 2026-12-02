@@ -437934,5 +437934,54 @@
   "market": "Other",
   "event": "e25878",
   "by": "rules"
+ },
+ "90fb4cbb5c02c24a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25110",
+  "by": "rules"
+ },
+ "074ae44bdaa7b906": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23288",
+  "by": "rules"
+ },
+ "fa05c21e3cb8db4c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e16182",
+  "by": "rules"
+ },
+ "29a257ad5cc99c58": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26055",
+  "by": "rules"
+ },
+ "6d30e413064ddd4e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26056",
+  "by": "rules"
  }
 }
