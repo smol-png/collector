@@ -432312,5 +432312,36 @@
   "market": "AI",
   "event": "e25745",
   "by": "rules"
+ },
+ "a035cb83635e8d2f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25746",
+  "by": "rules"
+ },
+ "52a2aa0aded55229": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25747",
+  "by": "rules"
+ },
+ "ab1b14d8ace6c39a": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25748",
+  "by": "rules"
  }
 }
