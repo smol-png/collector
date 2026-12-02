@@ -440778,5 +440778,36 @@
   "market": "Crypto",
   "event": "e26205",
   "by": "rules"
+ },
+ "a97cbcd232347548": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26206",
+  "by": "rules"
+ },
+ "7fece4a6ee8a30b6": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 17000.0,
+  "market": "Stocks",
+  "event": "e25968",
+  "by": "rules"
+ },
+ "f9c9702c9104088d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 17000.0,
+  "market": "Stocks",
+  "event": "e25968",
+  "by": "rules"
  }
 }
