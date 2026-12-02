@@ -429603,5 +429603,16 @@
   "market": "Other",
   "event": "e25565",
   "by": "rules"
+ },
+ "e6372a840fdf7bbe": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25570",
+  "by": "rules"
  }
 }
