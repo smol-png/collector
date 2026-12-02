@@ -431906,5 +431906,43 @@
   "market": "Stocks",
   "event": "e25719",
   "by": "rules"
+ },
+ "37bafe3916b4e610": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e25720",
+  "by": "rules"
+ },
+ "1f2daf81a62f9ab4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25719",
+  "by": "rules"
+ },
+ "7e33bd35363f2b3a": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25694",
+  "by": "rules"
+ },
+ "134e9214b2587f8c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25721",
+  "by": "rules"
  }
 }
