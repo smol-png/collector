@@ -428387,5 +428387,34 @@
   "market": "Other",
   "event": "e25508",
   "by": "rules"
+ },
+ "8f37e5f69268c5f9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25509",
+  "by": "rules"
+ },
+ "1cc32a42b37867cb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25510",
+  "by": "rules"
+ },
+ "e0355d05cc7abb05": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 502.0,
+  "market": "Stocks",
+  "event": "e25511",
+  "by": "rules"
  }
 }
