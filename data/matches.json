@@ -422482,5 +422482,34 @@
   "market": "Other",
   "event": "e25194",
   "by": "rules"
+ },
+ "6a67babac1b8ed94": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23478",
+  "by": "rules"
+ },
+ "3ac03c6226ef38fc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24048",
+  "by": "rules"
+ },
+ "470aec03ee440c69": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24180",
+  "by": "rules"
  }
 }
