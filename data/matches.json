@@ -444413,5 +444413,34 @@
   "market": "Other",
   "event": "e26404",
   "by": "rules"
+ },
+ "8bbe5cf033501404": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26405",
+  "by": "rules"
+ },
+ "f40fd160f3f4b164": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26406",
+  "by": "rules"
+ },
+ "501c512325850026": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25748",
+  "by": "rules"
  }
 }
