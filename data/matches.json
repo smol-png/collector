@@ -424261,5 +424261,25 @@
   "market": "Other",
   "event": "e25282",
   "by": "rules"
+ },
+ "519cdfd54fb506ea": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25267",
+  "by": "rules"
+ },
+ "2703224aae5be370": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e25283",
+  "by": "rules"
  }
 }
