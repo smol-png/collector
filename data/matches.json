@@ -432204,5 +432204,45 @@
   "market": "Other",
   "event": "e25738",
   "by": "rules"
+ },
+ "7649b4e02f13aa98": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25739",
+  "by": "rules"
+ },
+ "3368591b57289c38": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 500.0,
+  "market": "Stocks",
+  "event": "e25740",
+  "by": "rules"
+ },
+ "9fbf7fff6b55be52": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e25446",
+  "by": "rules"
+ },
+ "3d287374c8b64162": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25741",
+  "by": "rules"
  }
 }
