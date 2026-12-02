@@ -436530,5 +436530,35 @@
   "market": "Other",
   "event": "e25983",
   "by": "rules"
+ },
+ "565887cef9ed926f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25984",
+  "by": "rules"
+ },
+ "6147220436430452": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25985",
+  "by": "rules"
+ },
+ "44e7f79efb02974e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "ETH",
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25986",
+  "by": "rules"
  }
 }
