@@ -425616,5 +425616,43 @@
   "market": "Other",
   "event": "e25077",
   "by": "rules"
+ },
+ "000676cc544cfecf": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25356",
+  "by": "rules"
+ },
+ "9931772778e6d4d9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e25315",
+  "by": "rules"
+ },
+ "9a9b507213c829b8": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.28,
+  "market": "Stocks",
+  "event": "e23893",
+  "by": "rules"
+ },
+ "c4b16b6f3d61cbb4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25357",
+  "by": "rules"
  }
 }
