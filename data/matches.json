@@ -435199,5 +435199,25 @@
   "market": "Stocks",
   "event": "e22630",
   "by": "rules"
+ },
+ "52831e4a3a813aac": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1200.0,
+  "market": "AI",
+  "event": "e25910",
+  "by": "rules"
+ },
+ "d54b633803998c3f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25911",
+  "by": "rules"
  }
 }
