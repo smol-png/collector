@@ -442013,5 +442013,34 @@
   "market": "AI",
   "event": "e26274",
   "by": "rules"
+ },
+ "b0d18083007e7c60": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26099",
+  "by": "rules"
+ },
+ "c781b3cecd2e0a1a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26275",
+  "by": "rules"
+ },
+ "b840e1fe3f238a72": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22370",
+  "by": "rules"
  }
 }
