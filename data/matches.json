@@ -428071,5 +428071,27 @@
   "market": "Other",
   "event": "e25487",
   "by": "rules"
+ },
+ "bdced410ae649661": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22370",
+  "by": "rules"
+ },
+ "9b89956841d09cc4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24126",
+  "by": "rules"
  }
 }
