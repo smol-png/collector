@@ -443914,5 +443914,45 @@
   "market": "Other",
   "event": "e26378",
   "by": "rules"
+ },
+ "21f382291f5d98d0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26379",
+  "by": "rules"
+ },
+ "0592d1f78d3ff81c": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24157",
+  "by": "rules"
+ },
+ "8508f50c44ecbcfc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25471",
+  "by": "rules"
+ },
+ "c57f318cda3ccdfc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 450.0,
+  "market": "Crypto",
+  "event": "e23591",
+  "by": "rules"
  }
 }
