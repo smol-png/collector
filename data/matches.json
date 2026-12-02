@@ -437012,5 +437012,25 @@
   "market": "Stocks",
   "event": "e26005",
   "by": "rules"
+ },
+ "c6c9ad7dd90dbde9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26006",
+  "by": "rules"
+ },
+ "bf7ceac0e794a6dc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26007",
+  "by": "rules"
  }
 }
