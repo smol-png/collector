@@ -443220,5 +443220,34 @@
   "market": "Other",
   "event": "e26340",
   "by": "rules"
+ },
+ "f13991dd4abeb4e8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26341",
+  "by": "rules"
+ },
+ "2467ffd9a5cf30a0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25133",
+  "by": "rules"
+ },
+ "a312e9dee6614e5f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 100000.0,
+  "market": "Crypto",
+  "event": "e26342",
+  "by": "rules"
  }
 }
