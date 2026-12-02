@@ -434612,5 +434612,43 @@
   "market": "AI",
   "event": "e24437",
   "by": "rules"
+ },
+ "b28373bd13c6dd32": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25467",
+  "by": "rules"
+ },
+ "5e4cc156dcfcde3a": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25872",
+  "by": "rules"
+ },
+ "79c93cbc4538cd17": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25877",
+  "by": "rules"
+ },
+ "6cf20ba4ad3e31bf": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25878",
+  "by": "rules"
  }
 }
