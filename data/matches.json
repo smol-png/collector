@@ -424281,5 +424281,72 @@
   "market": "Prediction markets",
   "event": "e25283",
   "by": "rules"
+ },
+ "a36c12921b8f3dc9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.13,
+  "market": "Stocks",
+  "event": "e25284",
+  "by": "rules"
+ },
+ "f2f97aba5b70810e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25285",
+  "by": "rules"
+ },
+ "83555edd17cca64d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e25286",
+  "by": "rules"
+ },
+ "091f148f49f8e325": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25267",
+  "by": "rules"
+ },
+ "18126163b59bb5c5": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 100.0,
+  "market": "AI",
+  "event": "e25008",
+  "by": "rules"
+ },
+ "0b5376e97ba61aad": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.07,
+  "market": "Stocks",
+  "event": "e23571",
+  "by": "rules"
+ },
+ "f0ff968481481b77": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.25,
+  "market": "Stocks",
+  "event": "e25287",
+  "by": "rules"
  }
 }
