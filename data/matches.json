@@ -442482,5 +442482,25 @@
   "market": "Macro",
   "event": "e26300",
   "by": "rules"
+ },
+ "ed2cb8ab56aca925": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26301",
+  "by": "rules"
+ },
+ "28ce6fdb008f7ab1": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26302",
+  "by": "rules"
  }
 }
