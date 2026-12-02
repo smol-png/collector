@@ -422762,5 +422762,16 @@
   "market": "Stocks",
   "event": "e25205",
   "by": "rules"
+ },
+ "56bc80caee9998d5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24724",
+  "by": "rules"
  }
 }
