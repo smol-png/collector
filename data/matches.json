@@ -437885,5 +437885,25 @@
   "market": "AI",
   "event": "e26053",
   "by": "rules"
+ },
+ "935a716c932002f9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22958",
+  "by": "rules"
+ },
+ "ecfc6bc3b5e9247c": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26054",
+  "by": "rules"
  }
 }
