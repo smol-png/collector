@@ -441572,5 +441572,27 @@
   "market": "Stocks",
   "event": "e26089",
   "by": "rules"
+ },
+ "f09c732145a516c9": {
+  "type": "explainer",
+  "category": "Macro & rates",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26249",
+  "by": "rules"
+ },
+ "61b803ca8cbf0dfb": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26089",
+  "by": "rules"
  }
 }
