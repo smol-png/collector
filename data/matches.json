@@ -431054,5 +431054,34 @@
   "market": "Other",
   "event": "e25667",
   "by": "rules"
+ },
+ "68af4df2fad954c7": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25077",
+  "by": "rules"
+ },
+ "a3cb9492f1fa9298": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 502.0,
+  "market": "Stocks",
+  "event": "e25511",
+  "by": "rules"
+ },
+ "878fb766e8eddd85": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25668",
+  "by": "rules"
  }
 }
