@@ -432300,5 +432300,17 @@
   "market": "Other",
   "event": "e25744",
   "by": "rules"
+ },
+ "6a0514f4b08c4189": {
+  "type": "roundup",
+  "category": "AI",
+  "tickers": [
+   "AMZN",
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25745",
+  "by": "rules"
  }
 }
