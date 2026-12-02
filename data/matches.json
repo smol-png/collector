@@ -430336,5 +430336,72 @@
   "market": "Other",
   "event": "e22280",
   "by": "rules"
+ },
+ "6dbc949226fefd99": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25619",
+  "by": "rules"
+ },
+ "93b1c0d210b5c7cc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25620",
+  "by": "rules"
+ },
+ "b5475cffb71b5fc6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25621",
+  "by": "rules"
+ },
+ "115448bd0d6db2cf": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 1500.0,
+  "market": "AI",
+  "event": "e25622",
+  "by": "rules"
+ },
+ "f8401ff00633f0af": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e25623",
+  "by": "rules"
+ },
+ "9dd1fde694f90b22": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25624",
+  "by": "rules"
+ },
+ "922ad4b57d83ea98": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25625",
+  "by": "rules"
  }
 }
