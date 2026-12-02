@@ -426717,5 +426717,27 @@
   "market": "Other",
   "event": "e25415",
   "by": "rules"
+ },
+ "c8ea1d670a9fe971": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e25416",
+  "by": "rules"
+ },
+ "ed5aa6c443d270ad": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 105000.0,
+  "market": "AI",
+  "event": "e25417",
+  "by": "rules"
  }
 }
