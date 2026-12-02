@@ -429941,5 +429941,34 @@
   "market": "Stocks",
   "event": "e25595",
   "by": "rules"
+ },
+ "55b1f0a92525a2eb": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e25591",
+  "by": "rules"
+ },
+ "7cd8abf6e5a95964": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25405",
+  "by": "rules"
+ },
+ "b247bbecc8466205": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25596",
+  "by": "rules"
  }
 }
