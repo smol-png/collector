@@ -421924,5 +421924,34 @@
   "market": "Other",
   "event": "e25158",
   "by": "rules"
+ },
+ "cd85657d28681d92": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 720.0,
+  "market": "AI",
+  "event": "e25159",
+  "by": "rules"
+ },
+ "0fa5a958eee5b26a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25160",
+  "by": "rules"
+ },
+ "78c664bce2fa3cf2": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25160",
+  "by": "rules"
  }
 }
