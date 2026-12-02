@@ -431146,5 +431146,28 @@
   "market": "Other",
   "event": "e25471",
   "by": "rules"
+ },
+ "b82a02858e781760": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24505",
+  "by": "rules"
+ },
+ "102d0e7793f7fe5f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e24818",
+  "by": "rules"
  }
 }
