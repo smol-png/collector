@@ -443523,5 +443523,25 @@
   "market": "AI",
   "event": "e25474",
   "by": "rules"
+ },
+ "3178739c89d6bf9b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26356",
+  "by": "rules"
+ },
+ "e9715b3c1f2fa5f9": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26357",
+  "by": "rules"
  }
 }
