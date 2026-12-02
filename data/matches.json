@@ -441552,5 +441552,25 @@
   "market": "Stocks",
   "event": "e26248",
   "by": "rules"
+ },
+ "9eca2b575aa966d2": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25541",
+  "by": "rules"
+ },
+ "4200feb6e6b2936f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26089",
+  "by": "rules"
  }
 }
