@@ -429841,5 +429841,27 @@
   "market": "Stocks",
   "event": "e25505",
   "by": "rules"
+ },
+ "f0576cc4e678a155": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e24796",
+  "by": "rules"
+ },
+ "82b1e11b9128b13c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e25589",
+  "by": "rules"
  }
 }
