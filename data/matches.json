@@ -458885,5 +458885,16 @@
   "market": "Stocks",
   "event": "e23478",
   "by": "rules"
+ },
+ "c378caa0c87a3099": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27140",
+  "by": "rules"
  }
 }
