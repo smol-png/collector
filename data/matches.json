@@ -446759,5 +446759,34 @@
   "market": "AI",
   "event": "e26541",
   "by": "rules"
+ },
+ "05e237eff7d0cb65": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26540",
+  "by": "rules"
+ },
+ "9e866a06558ed321": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26540",
+  "by": "rules"
+ },
+ "540866b7d76526e0": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e24573",
+  "by": "rules"
  }
 }
