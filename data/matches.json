@@ -447973,5 +447973,25 @@
   "market": "Crypto",
   "event": "e26602",
   "by": "rules"
+ },
+ "6aad585b8d4faa86": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 52.5,
+  "market": "AI",
+  "event": "e24656",
+  "by": "rules"
+ },
+ "0959c46111f4b558": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26447",
+  "by": "rules"
  }
 }
