@@ -459305,5 +459305,36 @@
   "market": "Crypto",
   "event": "e27187",
   "by": "rules"
+ },
+ "94f97c8b6654ded3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27323",
+  "by": "rules"
+ },
+ "e0eed28a9a659f52": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27324",
+  "by": "rules"
+ },
+ "9581d30778b1ed99": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27187",
+  "by": "rules"
  }
 }
