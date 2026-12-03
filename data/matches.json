@@ -457552,5 +457552,132 @@
   "market": "Stocks",
   "event": "e27228",
   "by": "rules"
+ },
+ "a2684802fbc7e70d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27229",
+  "by": "rules"
+ },
+ "fcc5120854e7d8b4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27230",
+  "by": "rules"
+ },
+ "5064ecf0d1a434de": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 2000000.0,
+  "market": "Crypto",
+  "event": "e26737",
+  "by": "rules"
+ },
+ "cceee1efd7ce7217": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 2000000.0,
+  "market": "Crypto",
+  "event": "e26737",
+  "by": "rules"
+ },
+ "89118fe789bdb012": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23110",
+  "by": "rules"
+ },
+ "27deb2b263bf94e4": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22846",
+  "by": "rules"
+ },
+ "8c4ec27f9a7cd8c2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 140000.0,
+  "market": "Other",
+  "event": "e27231",
+  "by": "rules"
+ },
+ "6c35522523c27dd2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 140000.0,
+  "market": "Other",
+  "event": "e27231",
+  "by": "rules"
+ },
+ "e360a0411816448e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24581",
+  "by": "rules"
+ },
+ "2f839bcdf155ff5c": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27232",
+  "by": "rules"
+ },
+ "2a05eb1b61b2968f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27233",
+  "by": "rules"
+ },
+ "0db86bbe1e196e06": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27233",
+  "by": "rules"
+ },
+ "2f976190935c66d6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23481",
+  "by": "rules"
  }
 }
