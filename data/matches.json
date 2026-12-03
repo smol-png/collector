@@ -459828,5 +459828,70 @@
   "market": "Macro",
   "event": "e27342",
   "by": "rules"
+ },
+ "8f1789c073ffbad7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27351",
+  "by": "rules"
+ },
+ "1135b2a9a54d2594": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27169",
+  "by": "rules"
+ },
+ "10f3e3e8c2ee83db": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27352",
+  "by": "rules"
+ },
+ "7030e961eb0669a8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27353",
+  "by": "rules"
+ },
+ "5019b20148c20c60": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e27354",
+  "by": "rules"
+ },
+ "ae0954218270d563": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e27354",
+  "by": "rules"
+ },
+ "8c9eb4afdee2f2e4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27355",
+  "by": "rules"
  }
 }
