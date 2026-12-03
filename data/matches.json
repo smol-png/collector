@@ -456744,5 +456744,27 @@
   "market": "Other",
   "event": "e27186",
   "by": "rules"
+ },
+ "a612b4ef4dd469f4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23478",
+  "by": "rules"
+ },
+ "28e98396e3bec9fe": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27187",
+  "by": "rules"
  }
 }
