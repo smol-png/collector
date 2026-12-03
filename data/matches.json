@@ -457252,5 +457252,32 @@
   "market": "Stocks",
   "event": "e23360",
   "by": "rules"
+ },
+ "ff5d102a292a60b0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e27198",
+  "by": "rules"
+ },
+ "d694a46fc4206898": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 100.0,
+  "market": "Other",
+  "event": "e27207",
+  "by": "rules"
+ },
+ "c625e4850196bb6e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27208",
+  "by": "rules"
  }
 }
