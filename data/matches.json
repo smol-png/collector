@@ -446168,5 +446168,36 @@
   "market": "Other",
   "event": "e26509",
   "by": "rules"
+ },
+ "979570b5a3c73ccc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26510",
+  "by": "rules"
+ },
+ "4c304d549cf76b82": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26511",
+  "by": "rules"
+ },
+ "7d6bcde66c0116eb": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24972",
+  "by": "rules"
  }
 }
