@@ -445904,5 +445904,43 @@
   "market": "AI",
   "event": "e26274",
   "by": "rules"
+ },
+ "6a076a572426a10f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26496",
+  "by": "rules"
+ },
+ "6d19dd1b97c32acc": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e23568",
+  "by": "rules"
+ },
+ "f6cad3b777947be8": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25995",
+  "by": "rules"
+ },
+ "133730c050bc9eff": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26497",
+  "by": "rules"
  }
 }
