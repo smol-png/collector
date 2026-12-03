@@ -458344,5 +458344,37 @@
   "market": "AI",
   "event": "e27274",
   "by": "rules"
+ },
+ "4376fdccf4d2d406": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27018",
+  "by": "rules"
+ },
+ "64696eb31e468a9a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26945",
+  "by": "rules"
+ },
+ "7ba83e3405831b80": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH",
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27275",
+  "by": "rules"
  }
 }
