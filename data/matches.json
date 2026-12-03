@@ -457279,5 +457279,34 @@
   "market": "Other",
   "event": "e27208",
   "by": "rules"
+ },
+ "dcdef05e9f78784b": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e22442",
+  "by": "rules"
+ },
+ "de1fa7c8764f20ac": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22425",
+  "by": "rules"
+ },
+ "7fc88128422c9d65": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27208",
+  "by": "rules"
  }
 }
