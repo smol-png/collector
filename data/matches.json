@@ -448168,5 +448168,17 @@
   "market": "Other",
   "event": "e26612",
   "by": "rules"
+ },
+ "52b8aeea1b97ea5f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26013",
+  "by": "rules"
  }
 }
