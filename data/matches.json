@@ -459372,5 +459372,43 @@
   "market": "Other",
   "event": "e27309",
   "by": "rules"
+ },
+ "5bbed807a6d96b46": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e24934",
+  "by": "rules"
+ },
+ "bd77474cc3a37ba8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27325",
+  "by": "rules"
+ },
+ "a93165978d4db947": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24761",
+  "by": "rules"
+ },
+ "90a9ac48105b3c0a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27326",
+  "by": "rules"
  }
 }
