@@ -457364,5 +457364,54 @@
   "market": "Other",
   "event": "e26027",
   "by": "rules"
+ },
+ "6705d637bacc76f8": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 1100.0,
+  "market": "Other",
+  "event": "e27212",
+  "by": "rules"
+ },
+ "aa46217dd3436d71": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 140000.0,
+  "market": "Other",
+  "event": "e27213",
+  "by": "rules"
+ },
+ "73e5c524386259f6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27214",
+  "by": "rules"
+ },
+ "cc301aa7ee984c0f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27215",
+  "by": "rules"
+ },
+ "d46fc62699be7fb1": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27216",
+  "by": "rules"
  }
 }
