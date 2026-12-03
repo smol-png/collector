@@ -458865,5 +458865,25 @@
   "market": "Crypto",
   "event": "e27297",
   "by": "rules"
+ },
+ "fb16a13ddba429da": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e25080",
+  "by": "rules"
+ },
+ "23853673c94dd1cd": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23478",
+  "by": "rules"
  }
 }
