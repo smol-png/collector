@@ -447942,5 +447942,36 @@
   "market": "Other",
   "event": "e26600",
   "by": "rules"
+ },
+ "e5ffaeee2b308920": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26601",
+  "by": "rules"
+ },
+ "9d418740d444396e": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23478",
+  "by": "rules"
+ },
+ "5f8064419efdf7a6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26602",
+  "by": "rules"
  }
 }
