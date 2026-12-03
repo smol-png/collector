@@ -458552,5 +458552,34 @@
   "market": "Other",
   "event": "e25098",
   "by": "rules"
+ },
+ "c268a77153ede46c": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26796",
+  "by": "rules"
+ },
+ "96d89836139ede3d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26374",
+  "by": "rules"
+ },
+ "6ab831447ebfae61": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 45.0,
+  "market": "Other",
+  "event": "e27286",
+  "by": "rules"
  }
 }
