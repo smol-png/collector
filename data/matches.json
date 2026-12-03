@@ -447662,5 +447662,34 @@
   "market": "Stocks",
   "event": "e16182",
   "by": "rules"
+ },
+ "54ff151b07858bfc": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": 37000.0,
+  "market": "Other",
+  "event": "e26588",
+  "by": "rules"
+ },
+ "3c0df2691eb0dbfa": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26587",
+  "by": "rules"
+ },
+ "1b056ee6639767cf": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 1000.0,
+  "market": "Other",
+  "event": "e26589",
+  "by": "rules"
  }
 }
