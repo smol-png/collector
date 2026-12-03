@@ -459080,5 +459080,110 @@
   "market": "Other",
   "event": "e27309",
   "by": "rules"
+ },
+ "111fb7141de56864": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27310",
+  "by": "rules"
+ },
+ "077fdbca39056566": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27311",
+  "by": "rules"
+ },
+ "5c9dbeb7f3d5a492": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27312",
+  "by": "rules"
+ },
+ "ecf2f285f00be229": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27312",
+  "by": "rules"
+ },
+ "0fb2a1f69e7253d6": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e21991",
+  "by": "rules"
+ },
+ "eb0eea1de6d0dc02": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.7,
+  "market": "Stocks",
+  "event": "e27313",
+  "by": "rules"
+ },
+ "7a590139cf52eaef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23110",
+  "by": "rules"
+ },
+ "858456e21dcade80": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27314",
+  "by": "rules"
+ },
+ "91cac6ed8b331602": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27314",
+  "by": "rules"
+ },
+ "7b5ce07637aa3e5c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e23571",
+  "by": "rules"
+ },
+ "79fcba267c0f5bb0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27315",
+  "by": "rules"
  }
 }
