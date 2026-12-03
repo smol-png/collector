@@ -457808,5 +457808,36 @@
   "market": "AI",
   "event": "e27214",
   "by": "rules"
+ },
+ "13bf7568b40ebb0d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27240",
+  "by": "rules"
+ },
+ "f120972d44d5f746": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27241",
+  "by": "rules"
+ },
+ "cc53cf2f90f2aca0": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 5.0,
+  "market": "Crypto",
+  "event": "e27242",
+  "by": "rules"
  }
 }
