@@ -457886,5 +457886,25 @@
   "market": "AI",
   "event": "e27247",
   "by": "rules"
+ },
+ "fd06357415f423d5": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27248",
+  "by": "rules"
+ },
+ "18bd4b4f9f2a989e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27249",
+  "by": "rules"
  }
 }
