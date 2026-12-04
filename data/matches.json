@@ -462475,5 +462475,28 @@
   "market": "AI",
   "event": "e27496",
   "by": "rules"
+ },
+ "0fa52f75aafd288e": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "AMZN",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27472",
+  "by": "rules"
+ },
+ "8ef70057d3cefc9f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26491",
+  "by": "rules"
  }
 }
