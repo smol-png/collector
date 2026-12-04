@@ -471255,5 +471255,25 @@
   "market": "Other",
   "event": "e24692",
   "by": "rules"
+ },
+ "8415c2469810637b": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27999",
+  "by": "rules"
+ },
+ "83509155d33c6500": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27884",
+  "by": "rules"
  }
 }
