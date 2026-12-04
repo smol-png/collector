@@ -472016,5 +472016,25 @@
   "market": "Crypto",
   "event": "e26185",
   "by": "rules"
+ },
+ "0cae4082dacecc02": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e26185",
+  "by": "rules"
+ },
+ "bddb8ad0828bb7b9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28053",
+  "by": "rules"
  }
 }
