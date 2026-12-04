@@ -483753,5 +483753,25 @@
   "market": "Crypto",
   "event": "e27242",
   "by": "rules"
+ },
+ "242cac764ebd446c": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28725",
+  "by": "rules"
+ },
+ "65c0c2c8925dc01e": {
+  "type": "analysis",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28726",
+  "by": "rules"
  }
 }
