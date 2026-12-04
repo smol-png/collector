@@ -477399,5 +477399,27 @@
   "market": "Macro",
   "event": "e28358",
   "by": "rules"
+ },
+ "4c5b1e9209627082": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28359",
+  "by": "rules"
+ },
+ "c59b8f4dff701136": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27356",
+  "by": "rules"
  }
 }
