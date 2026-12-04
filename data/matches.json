@@ -471994,5 +471994,27 @@
   "market": "Crypto",
   "event": "e28052",
   "by": "rules"
+ },
+ "fbb7a24dd0ed09e5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27002",
+  "by": "rules"
+ },
+ "b81a4b5cf0f0b211": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e26185",
+  "by": "rules"
  }
 }
