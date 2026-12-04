@@ -484454,5 +484454,34 @@
   "market": "Stocks",
   "event": "e26090",
   "by": "rules"
+ },
+ "84103ec801e36a04": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e23658",
+  "by": "rules"
+ },
+ "8c86ab2e2711ddc6": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28763",
+  "by": "rules"
+ },
+ "a53dc4af4a80aac1": {
+  "type": "live",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22846",
+  "by": "rules"
  }
 }
