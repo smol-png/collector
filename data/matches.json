@@ -473654,5 +473654,34 @@
   "market": "Crypto",
   "event": "e26185",
   "by": "rules"
+ },
+ "ec89c6d2e39d091f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e28143",
+  "by": "rules"
+ },
+ "69c8702796ff2533": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23478",
+  "by": "rules"
+ },
+ "3ce725857b70d807": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26809",
+  "by": "rules"
  }
 }
