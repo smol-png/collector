@@ -464850,5 +464850,25 @@
   "market": "Stocks",
   "event": "e22552",
   "by": "rules"
+ },
+ "25fee82abcd144f8": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27619",
+  "by": "rules"
+ },
+ "babe6d45c6df3cc9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27620",
+  "by": "rules"
  }
 }
