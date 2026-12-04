@@ -462390,5 +462390,25 @@
   "market": "Other",
   "event": "e26104",
   "by": "rules"
+ },
+ "283ac5810d3aebbf": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22370",
+  "by": "rules"
+ },
+ "f61ef6f40921ef21": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27490",
+  "by": "rules"
  }
 }
