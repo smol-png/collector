@@ -470552,5 +470552,34 @@
   "market": "Macro",
   "event": "e27957",
   "by": "rules"
+ },
+ "dc9a982c2be61c50": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27958",
+  "by": "rules"
+ },
+ "f3b151c13ac7e36c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27959",
+  "by": "rules"
+ },
+ "8921aea933e61e8f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27960",
+  "by": "rules"
  }
 }
