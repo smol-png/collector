@@ -476739,5 +476739,26 @@
   "market": "Crypto",
   "event": "e28315",
   "by": "rules"
+ },
+ "cedcfc99225589b7": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28316",
+  "by": "rules"
+ },
+ "462fa1a8c0e0edda": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN",
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28317",
+  "by": "rules"
  }
 }
