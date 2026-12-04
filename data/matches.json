@@ -482916,5 +482916,16 @@
   "market": "Stocks",
   "event": "e28043",
   "by": "rules"
+ },
+ "4f58a9c6185eff4f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 200.0,
+  "market": "Crypto",
+  "event": "e23591",
+  "by": "rules"
  }
 }
