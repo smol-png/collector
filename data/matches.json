@@ -471956,5 +471956,43 @@
   "market": "Other",
   "event": "e28048",
   "by": "rules"
+ },
+ "1c8438ad546d0aa6": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e28049",
+  "by": "rules"
+ },
+ "ff96d4e00d9a9fb7": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28050",
+  "by": "rules"
+ },
+ "3ca4004302d90166": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28051",
+  "by": "rules"
+ },
+ "80f97980fecc046e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28052",
+  "by": "rules"
  }
 }
