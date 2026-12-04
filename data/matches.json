@@ -463703,5 +463703,36 @@
   "market": "Other",
   "event": "e27562",
   "by": "rules"
+ },
+ "b3448410961b2f21": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22442",
+  "by": "rules"
+ },
+ "9706081a09b01ba9": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27563",
+  "by": "rules"
+ },
+ "dfdde51c930e5e5c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27431",
+  "by": "rules"
  }
 }
