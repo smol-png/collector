@@ -482100,5 +482100,25 @@
   "market": "Stocks",
   "event": "e21528",
   "by": "rules"
+ },
+ "d3e275582b9d5858": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 15000.0,
+  "market": "Other",
+  "event": "e28623",
+  "by": "rules"
+ },
+ "252b1f5d62044f74": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27847",
+  "by": "rules"
  }
 }
