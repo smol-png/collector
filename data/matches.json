@@ -467043,5 +467043,25 @@
   "market": "Other",
   "event": "e27744",
   "by": "rules"
+ },
+ "91beb71139715e69": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27698",
+  "by": "rules"
+ },
+ "4b24a950a90da120": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2000000.0,
+  "market": "Other",
+  "event": "e27745",
+  "by": "rules"
  }
 }
