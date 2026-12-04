@@ -471331,5 +471331,32 @@
   "market": "Other",
   "event": "e24656",
   "by": "rules"
+ },
+ "0b94077d3f61ae0f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e28004",
+  "by": "rules"
+ },
+ "e2a16b6ca040aaf5": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27999",
+  "by": "rules"
+ },
+ "9cbaec2f70b45039": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28005",
+  "by": "rules"
  }
 }
