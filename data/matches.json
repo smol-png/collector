@@ -479121,5 +479121,97 @@
   "market": "Other",
   "event": "e28461",
   "by": "rules"
+ },
+ "ee0e11e565e91ad0": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e28358",
+  "by": "rules"
+ },
+ "2a7c70fd70bb6091": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27292",
+  "by": "rules"
+ },
+ "b5b2335361619707": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27292",
+  "by": "rules"
+ },
+ "4f3b2488139c3061": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e28462",
+  "by": "rules"
+ },
+ "d16805e780af3808": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28463",
+  "by": "rules"
+ },
+ "8b52d0533dc17283": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28464",
+  "by": "rules"
+ },
+ "0ff1d33aca166615": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.17,
+  "market": "Stocks",
+  "event": "e23827",
+  "by": "rules"
+ },
+ "3ac55042d0b6f838": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e26185",
+  "by": "rules"
+ },
+ "1bdbf57181fd30a9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e28465",
+  "by": "rules"
+ },
+ "bb625fa12aed48e9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28466",
+  "by": "rules"
  }
 }
