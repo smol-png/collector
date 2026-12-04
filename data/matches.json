@@ -481131,5 +481131,27 @@
   "market": "Crypto",
   "event": "e28147",
   "by": "rules"
+ },
+ "de14ea5ddb2daec3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28572",
+  "by": "rules"
+ },
+ "e6ff0a394cf33be1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 4000.0,
+  "market": "Crypto",
+  "event": "e22443",
+  "by": "rules"
  }
 }
