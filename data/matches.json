@@ -482420,5 +482420,26 @@
   "market": "Other",
   "event": "e28278",
   "by": "rules"
+ },
+ "5cc78ed7509f6c9c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSTR",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e22630",
+  "by": "rules"
+ },
+ "41dff1dad0fa4a0c": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e28646",
+  "by": "rules"
  }
 }
