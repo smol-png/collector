@@ -473180,5 +473180,87 @@
   "market": "Crypto",
   "event": "e27356",
   "by": "rules"
+ },
+ "5b9aaf9191ac3a35": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28120",
+  "by": "rules"
+ },
+ "f70e4e4d997a150f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28121",
+  "by": "rules"
+ },
+ "6621eab92a5df8bc": {
+  "type": "live",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27406",
+  "by": "rules"
+ },
+ "5769ea06c0f8e037": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28122",
+  "by": "rules"
+ },
+ "6b06dfd535e8b0fd": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28123",
+  "by": "rules"
+ },
+ "d97efbecb9cc3b98": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28124",
+  "by": "rules"
+ },
+ "bae5f8e3bd91796a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28125",
+  "by": "rules"
+ },
+ "0c8d0015052c45fe": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28125",
+  "by": "rules"
  }
 }
