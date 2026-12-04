@@ -478646,5 +478646,45 @@
   "market": "Stocks",
   "event": "e28432",
   "by": "rules"
+ },
+ "31983868a326ee38": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28122",
+  "by": "rules"
+ },
+ "115846e7d48a022b": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28398",
+  "by": "rules"
+ },
+ "ef054b5249ad4d4a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26748",
+  "by": "rules"
+ },
+ "4ae169aa6178c6ef": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27488",
+  "by": "rules"
  }
 }
