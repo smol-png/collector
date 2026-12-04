@@ -476993,5 +476993,25 @@
   "market": "Stocks",
   "event": "e28327",
   "by": "rules"
+ },
+ "4289d6a1ca6a3d9c": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e28328",
+  "by": "rules"
+ },
+ "3b54435b60ecc07a": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28329",
+  "by": "rules"
  }
 }
