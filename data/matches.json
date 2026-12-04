@@ -475902,5 +475902,25 @@
   "market": "Other",
   "event": "e27681",
   "by": "rules"
+ },
+ "93f05d0d11057950": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27501",
+  "by": "rules"
+ },
+ "5f1d8be7fb17917a": {
+  "type": "roundup",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28268",
+  "by": "rules"
  }
 }
