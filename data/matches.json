@@ -483731,5 +483731,27 @@
   "market": "Other",
   "event": "e28723",
   "by": "rules"
+ },
+ "4f163bd031895e10": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28724",
+  "by": "rules"
+ },
+ "78894c07c0c014d2": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e27242",
+  "by": "rules"
  }
 }
