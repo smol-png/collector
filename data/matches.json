@@ -481267,5 +481267,25 @@
   "market": "Crypto",
   "event": "e26696",
   "by": "rules"
+ },
+ "5e98119e0a3fcfe9": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28541",
+  "by": "rules"
+ },
+ "3a49f211e719322d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28581",
+  "by": "rules"
  }
 }
