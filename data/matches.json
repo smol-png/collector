@@ -471079,5 +471079,35 @@
   "market": "Crypto",
   "event": "e27701",
   "by": "rules"
+ },
+ "f14565822daf4d89": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27991",
+  "by": "rules"
+ },
+ "a092b6cdd5c4f14b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27992",
+  "by": "rules"
+ },
+ "3a6fb76e339b717c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24756",
+  "by": "rules"
  }
 }
