@@ -466850,5 +466850,34 @@
   "market": "Other",
   "event": "e27728",
   "by": "rules"
+ },
+ "ddcadc4fcfd6176c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1000.0,
+  "market": "Other",
+  "event": "e27729",
+  "by": "rules"
+ },
+ "1adeb0577ecaab54": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27721",
+  "by": "rules"
+ },
+ "787b06a9d76f140e": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": 44.0,
+  "market": "Crypto",
+  "event": "e27730",
+  "by": "rules"
  }
 }
