@@ -465070,5 +465070,25 @@
   "market": "Macro",
   "event": "e27627",
   "by": "rules"
+ },
+ "643c71e62eda90e2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27503",
+  "by": "rules"
+ },
+ "c0b5ceb206965527": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27628",
+  "by": "rules"
  }
 }
