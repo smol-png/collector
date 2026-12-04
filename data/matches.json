@@ -462892,5 +462892,25 @@
   "market": "Other",
   "event": "e27516",
   "by": "rules"
+ },
+ "5176410db7b647c1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26499",
+  "by": "rules"
+ },
+ "4fed7d1f5703d29a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27509",
+  "by": "rules"
  }
 }
