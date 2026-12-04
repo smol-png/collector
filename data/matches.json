@@ -476247,5 +476247,34 @@
   "market": "Other",
   "event": "e23438",
   "by": "rules"
+ },
+ "90425aa8aca9d37c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27306",
+  "by": "rules"
+ },
+ "c37f4c7980ee82bd": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28283",
+  "by": "rules"
+ },
+ "343efb41763030b0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28284",
+  "by": "rules"
  }
 }
