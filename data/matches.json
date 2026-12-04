@@ -468379,5 +468379,25 @@
   "market": "Other",
   "event": "e27822",
   "by": "rules"
+ },
+ "72f4c92219045edd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27823",
+  "by": "rules"
+ },
+ "82475b8d72c27ed0": {
+  "type": "explainer",
+  "category": "Markets & prices",
+  "tickers": [
+   "BNB"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e27824",
+  "by": "rules"
  }
 }
