@@ -481180,5 +481180,45 @@
   "market": "Stocks",
   "event": "e28571",
   "by": "rules"
+ },
+ "f1231d3dff817d2a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28542",
+  "by": "rules"
+ },
+ "26ae0f3342ccc58e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28575",
+  "by": "rules"
+ },
+ "5b0854550e0a6bbe": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e28576",
+  "by": "rules"
+ },
+ "0bee6434b7ef70d4": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26447",
+  "by": "rules"
  }
 }
