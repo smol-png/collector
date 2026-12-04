@@ -472267,5 +472267,23 @@
   "market": "Stocks",
   "event": "e28058",
   "by": "rules"
+ },
+ "823cc28250153270": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27032",
+  "by": "rules"
+ },
+ "e070e55c1a7ecc78": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 3000000.0,
+  "market": "AI",
+  "event": "e28059",
+  "by": "rules"
  }
 }
