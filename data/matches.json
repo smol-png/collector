@@ -466020,5 +466020,43 @@
   "market": "Crypto",
   "event": "e27294",
   "by": "rules"
+ },
+ "f8ee1bf997fb56a3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27680",
+  "by": "rules"
+ },
+ "39d96ab93c5e6956": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27681",
+  "by": "rules"
+ },
+ "008a88ee9894ea7d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27682",
+  "by": "rules"
+ },
+ "436ff1b8cd245b07": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27242",
+  "by": "rules"
  }
 }
