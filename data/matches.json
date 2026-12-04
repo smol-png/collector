@@ -481033,5 +481033,27 @@
   "market": "Other",
   "event": "e28565",
   "by": "rules"
+ },
+ "14ff9ab456ced944": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28566",
+  "by": "rules"
+ },
+ "d9611bc05f7521ba": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28424",
+  "by": "rules"
  }
 }
