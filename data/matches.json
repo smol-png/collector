@@ -473457,5 +473457,61 @@
   "market": "Crypto",
   "event": "e28137",
   "by": "rules"
+ },
+ "2ebfd88e97f9c9cf": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28138",
+  "by": "rules"
+ },
+ "4e7b05d93612ad3d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28139",
+  "by": "rules"
+ },
+ "42127a17bbbe8495": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28140",
+  "by": "rules"
+ },
+ "edaef1ccede92e75": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e28141",
+  "by": "rules"
+ },
+ "55dd02a426d8758e": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 45000.0,
+  "market": "Other",
+  "event": "e28127",
+  "by": "rules"
+ },
+ "e6c7813253688abe": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28142",
+  "by": "rules"
  }
 }
