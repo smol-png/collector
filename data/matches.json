@@ -471284,5 +471284,16 @@
   "market": "Other",
   "event": "e28000",
   "by": "rules"
+ },
+ "24342f063734626e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": 6.0,
+  "market": "Crypto",
+  "event": "e28001",
+  "by": "rules"
  }
 }
