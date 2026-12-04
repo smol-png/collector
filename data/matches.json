@@ -475922,5 +475922,25 @@
   "market": "Crypto",
   "event": "e28268",
   "by": "rules"
+ },
+ "b08c6c87a96de967": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28269",
+  "by": "rules"
+ },
+ "5eb47d547ce762e2": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e28270",
+  "by": "rules"
  }
 }
