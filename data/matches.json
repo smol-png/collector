@@ -462305,5 +462305,34 @@
   "market": "Other",
   "event": "e22519",
   "by": "rules"
+ },
+ "aee8ee314e20937e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22370",
+  "by": "rules"
+ },
+ "212a5cf261152325": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24756",
+  "by": "rules"
+ },
+ "53c9c8a2f7053b8a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27486",
+  "by": "rules"
  }
 }
