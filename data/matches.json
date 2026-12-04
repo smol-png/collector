@@ -480518,5 +480518,54 @@
   "market": "Other",
   "event": "e28539",
   "by": "rules"
+ },
+ "1319d1ab05bd868d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28540",
+  "by": "rules"
+ },
+ "3451209c4be289a6": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27104",
+  "by": "rules"
+ },
+ "ac07908ab7c601ea": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28541",
+  "by": "rules"
+ },
+ "ad74a78e2e81bab5": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28542",
+  "by": "rules"
+ },
+ "669ab674268e26c2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26710",
+  "by": "rules"
  }
 }
