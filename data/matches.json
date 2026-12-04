@@ -477954,5 +477954,38 @@
   "market": "Other",
   "event": "e28399",
   "by": "rules"
+ },
+ "c15ee2fb322390a9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27629",
+  "by": "rules"
+ },
+ "72898dbf35f78d9b": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28400",
+  "by": "rules"
+ },
+ "c9543b0626d91c9f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28401",
+  "by": "rules"
  }
 }
