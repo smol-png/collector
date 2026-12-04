@@ -479358,5 +479358,38 @@
   "market": "Other",
   "event": "e28476",
   "by": "rules"
+ },
+ "98fc1f8dbb1788c8": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28477",
+  "by": "rules"
+ },
+ "2e3a85c63a3c0bdd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27311",
+  "by": "rules"
+ },
+ "b1dd3be55af220bc": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26696",
+  "by": "rules"
  }
 }
