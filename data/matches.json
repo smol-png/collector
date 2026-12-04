@@ -479014,5 +479014,45 @@
   "market": "Other",
   "event": "e28456",
   "by": "rules"
+ },
+ "e6e6883a67a38f97": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28457",
+  "by": "rules"
+ },
+ "c3039c92924f8183": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28458",
+  "by": "rules"
+ },
+ "54ed7d8c410384c9": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27836",
+  "by": "rules"
+ },
+ "841bd439a787cad1": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28459",
+  "by": "rules"
  }
 }
