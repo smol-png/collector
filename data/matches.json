@@ -477914,5 +477914,45 @@
   "market": "Other",
   "event": "e28397",
   "by": "rules"
+ },
+ "e83350e79e8a9d02": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28394",
+  "by": "rules"
+ },
+ "5b69dedad30cf85f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28398",
+  "by": "rules"
+ },
+ "426158c42947b91f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28324",
+  "by": "rules"
+ },
+ "18e01d066de0fb4b": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28399",
+  "by": "rules"
  }
 }
