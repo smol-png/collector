@@ -477186,5 +477186,43 @@
   "market": "Other",
   "event": "e28259",
   "by": "rules"
+ },
+ "d0756b03da72341d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27406",
+  "by": "rules"
+ },
+ "0302821701679175": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e28345",
+  "by": "rules"
+ },
+ "0f618a9ede82ad61": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27374",
+  "by": "rules"
+ },
+ "379153c02374f894": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28346",
+  "by": "rules"
  }
 }
