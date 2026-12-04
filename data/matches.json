@@ -478230,5 +478230,28 @@
   "market": "Macro",
   "event": "e28143",
   "by": "rules"
+ },
+ "ec75ad20005261bf": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28307",
+  "by": "rules"
+ },
+ "c0cb4ee470a5904f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e22443",
+  "by": "rules"
  }
 }
