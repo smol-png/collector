@@ -467567,5 +467567,79 @@
   "market": "Stocks",
   "event": "e27779",
   "by": "rules"
+ },
+ "24fe3fc1fa459a72": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 235.0,
+  "market": "Other",
+  "event": "e27780",
+  "by": "rules"
+ },
+ "a419914bb1a76209": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27781",
+  "by": "rules"
+ },
+ "1da103a016955eae": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27782",
+  "by": "rules"
+ },
+ "2d4059b948ad4512": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27783",
+  "by": "rules"
+ },
+ "e20afe727fba0605": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27784",
+  "by": "rules"
+ },
+ "86b6484167f38c47": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27785",
+  "by": "rules"
+ },
+ "327982b493454819": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27786",
+  "by": "rules"
+ },
+ "196afd08b3014ecc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27787",
+  "by": "rules"
  }
 }
