@@ -482120,5 +482120,45 @@
   "market": "AI",
   "event": "e27847",
   "by": "rules"
+ },
+ "8b1ef568c0091dc8": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28541",
+  "by": "rules"
+ },
+ "979f30ee05a525df": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28624",
+  "by": "rules"
+ },
+ "59ec1d92f775a48b": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28625",
+  "by": "rules"
+ },
+ "55fd434276bf7d35": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28626",
+  "by": "rules"
  }
 }
