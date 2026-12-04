@@ -478913,5 +478913,34 @@
   "market": "Prediction markets",
   "event": "e28449",
   "by": "rules"
+ },
+ "2c22c956b6e940bc": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28450",
+  "by": "rules"
+ },
+ "b4c3414b26057533": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28164",
+  "by": "rules"
+ },
+ "b029d5aaac21e27d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e28451",
+  "by": "rules"
  }
 }
