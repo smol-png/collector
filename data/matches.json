@@ -463880,5 +463880,36 @@
   "market": "Stocks",
   "event": "e27567",
   "by": "rules"
+ },
+ "ba6c6779777c35ba": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23345",
+  "by": "rules"
+ },
+ "504cf261b6523dbb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27568",
+  "by": "rules"
+ },
+ "8a05ddab4d59aad4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e16182",
+  "by": "rules"
  }
 }
