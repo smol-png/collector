@@ -479644,5 +479644,26 @@
   "market": "Macro",
   "event": "e28490",
   "by": "rules"
+ },
+ "06a5ebc468b75c5c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 5600000.0,
+  "market": "AI",
+  "event": "e28491",
+  "by": "rules"
+ },
+ "21368baa5770a792": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC",
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28492",
+  "by": "rules"
  }
 }
