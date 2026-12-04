@@ -474071,5 +474071,34 @@
   "market": "Other",
   "event": "e28127",
   "by": "rules"
+ },
+ "2cf41b6d05e3999b": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27874",
+  "by": "rules"
+ },
+ "6f594fac9e6b21d7": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28166",
+  "by": "rules"
+ },
+ "cfbcbca7753c74af": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26701",
+  "by": "rules"
  }
 }
