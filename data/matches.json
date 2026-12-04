@@ -468682,5 +468682,25 @@
   "market": "Other",
   "event": "e27833",
   "by": "rules"
+ },
+ "04fb4e19a5c67978": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27834",
+  "by": "rules"
+ },
+ "5b0ec749d9d34fb1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e27234",
+  "by": "rules"
  }
 }
