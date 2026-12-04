@@ -471828,5 +471828,34 @@
   "market": "AI",
   "event": "e28037",
   "by": "rules"
+ },
+ "339d20e8d8e4dff4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28038",
+  "by": "rules"
+ },
+ "34b197d57d6b62ea": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e27002",
+  "by": "rules"
+ },
+ "41d2bb4463f60be7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28039",
+  "by": "rules"
  }
 }
