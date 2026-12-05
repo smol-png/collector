@@ -487352,5 +487352,27 @@
   "market": "Other",
   "event": "e28902",
   "by": "rules"
+ },
+ "169a0459579fa056": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28903",
+  "by": "rules"
+ },
+ "75d0cb63d2da431d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28904",
+  "by": "rules"
  }
 }
