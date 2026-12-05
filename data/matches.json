@@ -490330,5 +490330,36 @@
   "market": "Other",
   "event": "e29083",
   "by": "rules"
+ },
+ "e703a93ed7e9749c": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29084",
+  "by": "rules"
+ },
+ "3a2ea8502a68db9c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.03,
+  "market": "Other",
+  "event": "e29085",
+  "by": "rules"
+ },
+ "a24b5b4fbc073857": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29086",
+  "by": "rules"
  }
 }
