@@ -488067,5 +488067,46 @@
   "market": "AI",
   "event": "e28948",
   "by": "rules"
+ },
+ "415c60bbcaa8372a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28949",
+  "by": "rules"
+ },
+ "a16881c2a28c7140": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28950",
+  "by": "rules"
+ },
+ "0bec9dd713cdb2ac": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26975",
+  "by": "rules"
+ },
+ "b191d2fa0dbb93ae": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28951",
+  "by": "rules"
  }
 }
