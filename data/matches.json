@@ -490999,5 +490999,25 @@
   "market": "Other",
   "event": "e29129",
   "by": "rules"
+ },
+ "4deb0329eced23e9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29130",
+  "by": "rules"
+ },
+ "a4d6057407927af4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28142",
+  "by": "rules"
  }
 }
