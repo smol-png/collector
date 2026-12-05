@@ -485477,5 +485477,27 @@
   "market": "Crypto",
   "event": "e28807",
   "by": "rules"
+ },
+ "54bd0e4675f54329": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28682",
+  "by": "rules"
+ },
+ "5f6aa9ee40e9489d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28697",
+  "by": "rules"
  }
 }
