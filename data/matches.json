@@ -491019,5 +491019,89 @@
   "market": "Crypto",
   "event": "e28142",
   "by": "rules"
+ },
+ "7cfad7ea8317881b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29094",
+  "by": "rules"
+ },
+ "8cdfbab82d8173aa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28124",
+  "by": "rules"
+ },
+ "2f8a59dd55d2408d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 4.57,
+  "market": "Stocks",
+  "event": "e18711",
+  "by": "rules"
+ },
+ "b1672c3ec6124420": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 41.5,
+  "market": "Stocks",
+  "event": "e27658",
+  "by": "rules"
+ },
+ "fbbe5059b13361d6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.06,
+  "market": "Stocks",
+  "event": "e29131",
+  "by": "rules"
+ },
+ "1d2082d4f0ea5acf": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.03,
+  "market": "Stocks",
+  "event": "e22308",
+  "by": "rules"
+ },
+ "9d21b0d44f6847f0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 20.0,
+  "market": "Stocks",
+  "event": "e29132",
+  "by": "rules"
+ },
+ "50ff31adeebd9aea": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29018",
+  "by": "rules"
+ },
+ "e719d3c51b869d63": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29133",
+  "by": "rules"
  }
 }
