@@ -491403,5 +491403,16 @@
   "market": "Stocks",
   "event": "e29150",
   "by": "rules"
+ },
+ "d0677a9d6645d395": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e29151",
+  "by": "rules"
  }
 }
