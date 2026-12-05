@@ -485350,5 +485350,52 @@
   "market": "Other",
   "event": "e28803",
   "by": "rules"
+ },
+ "f018702c4dc8353c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.1,
+  "market": "Other",
+  "event": "e27363",
+  "by": "rules"
+ },
+ "3076b0a2b7a48090": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23754",
+  "by": "rules"
+ },
+ "7271e2eccb4d131b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28804",
+  "by": "rules"
+ },
+ "765dcd376074819b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2.3,
+  "market": "Stocks",
+  "event": "e27531",
+  "by": "rules"
+ },
+ "6912466cf504fbb9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 5.5,
+  "market": "Stocks",
+  "event": "e22281",
+  "by": "rules"
  }
 }
