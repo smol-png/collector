@@ -485886,5 +485886,25 @@
   "market": "Crypto",
   "event": "e22443",
   "by": "rules"
+ },
+ "1404713d4746a87f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27421",
+  "by": "rules"
+ },
+ "162e786453a57f14": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e26447",
+  "by": "rules"
  }
 }
