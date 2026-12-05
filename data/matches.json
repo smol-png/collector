@@ -492630,5 +492630,26 @@
   "market": "Other",
   "event": "e29200",
   "by": "rules"
+ },
+ "189db1485dff69a7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29201",
+  "by": "rules"
+ },
+ "b49a4f8d5196ed56": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29202",
+  "by": "rules"
  }
 }
