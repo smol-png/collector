@@ -492206,5 +492206,34 @@
   "market": "Other",
   "event": "e29165",
   "by": "rules"
+ },
+ "00dbc63a035aa886": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 1.37,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "3183e91135ac5191": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 0.25,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "7a1b0db755be9f2c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e24756",
+  "by": "rules"
  }
 }
