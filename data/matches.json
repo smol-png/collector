@@ -489707,5 +489707,26 @@
   "market": "Stocks",
   "event": "e28398",
   "by": "rules"
+ },
+ "7879611f291f93ab": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28800",
+  "by": "rules"
+ },
+ "cd4eb2d9f82b2d00": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "COIN",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e26843",
+  "by": "rules"
  }
 }
