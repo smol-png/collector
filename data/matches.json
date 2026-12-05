@@ -491894,5 +491894,45 @@
   "market": "AI",
   "event": "e29172",
   "by": "rules"
+ },
+ "57760a9513e8dc3d": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28625",
+  "by": "rules"
+ },
+ "42d17da7c7e487b2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29174",
+  "by": "rules"
+ },
+ "2e0f51c69a986086": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28853",
+  "by": "rules"
+ },
+ "43d3f46cda7bd1b0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 5000.0,
+  "market": "Crypto",
+  "event": "e27792",
+  "by": "rules"
  }
 }
