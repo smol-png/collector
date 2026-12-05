@@ -486121,5 +486121,25 @@
   "market": "Stocks",
   "event": "e12564",
   "by": "rules"
+ },
+ "e1a2538b89298a3e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28741",
+  "by": "rules"
+ },
+ "c7d3b033591e996b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e27215",
+  "by": "rules"
  }
 }
