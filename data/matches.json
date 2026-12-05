@@ -484483,5 +484483,16 @@
   "market": "Stocks",
   "event": "e22846",
   "by": "rules"
+ },
+ "bda1f780f6468aa9": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28764",
+  "by": "rules"
  }
 }
