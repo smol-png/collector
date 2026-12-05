@@ -491854,5 +491854,25 @@
   "market": "AI",
   "event": "e29142",
   "by": "rules"
+ },
+ "a65a465744a61c2e": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29173",
+  "by": "rules"
+ },
+ "c19c0c56086f5a32": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29142",
+  "by": "rules"
  }
 }
