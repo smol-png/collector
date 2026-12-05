@@ -487278,5 +487278,34 @@
   "market": "Other",
   "event": "e28835",
   "by": "rules"
+ },
+ "e9b50b4a2e759acf": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28898",
+  "by": "rules"
+ },
+ "91bad6afbfb8d19a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.06,
+  "market": "Stocks",
+  "event": "e28789",
+  "by": "rules"
+ },
+ "7c106eead540f1a6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.89,
+  "market": "Stocks",
+  "event": "e22308",
+  "by": "rules"
  }
 }
