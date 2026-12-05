@@ -485397,5 +485397,45 @@
   "market": "Stocks",
   "event": "e22281",
   "by": "rules"
+ },
+ "6b22cfca7f9f3603": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28677",
+  "by": "rules"
+ },
+ "b418e44bcfa889b4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e28805",
+  "by": "rules"
+ },
+ "bd3a13663c032400": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e28682",
+  "by": "rules"
+ },
+ "dacc17addf5380f2": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e26185",
+  "by": "rules"
  }
 }
