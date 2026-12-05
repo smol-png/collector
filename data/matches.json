@@ -490120,5 +490120,17 @@
   "market": "Other",
   "event": "e29071",
   "by": "rules"
+ },
+ "79535cdf5c9acc6e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e28841",
+  "by": "rules"
  }
 }
