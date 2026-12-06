@@ -493993,5 +493993,34 @@
   "market": "Other",
   "event": "e29280",
   "by": "rules"
+ },
+ "f622f46bfde4c44b": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29281",
+  "by": "rules"
+ },
+ "1e5fc82ec9ad295a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.76,
+  "market": "Stocks",
+  "event": "e29282",
+  "by": "rules"
+ },
+ "4cd452e7ba294bee": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 38.0,
+  "market": "Stocks",
+  "event": "e23209",
+  "by": "rules"
  }
 }
