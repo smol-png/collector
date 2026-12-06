@@ -495798,5 +495798,47 @@
   "market": "Stocks",
   "event": "e29375",
   "by": "rules"
+ },
+ "8c72e9aa2777322b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29386",
+  "by": "rules"
+ },
+ "0a05a7d64b9a28e7": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e29375",
+  "by": "rules"
+ },
+ "b789756976423654": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29386",
+  "by": "rules"
+ },
+ "6a0eba179facbd49": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29386",
+  "by": "rules"
  }
 }
