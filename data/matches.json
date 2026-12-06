@@ -497096,5 +497096,43 @@
   "market": "AI",
   "event": "e29479",
   "by": "rules"
+ },
+ "211597d22bb3a650": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e27348",
+  "by": "rules"
+ },
+ "1b5649871e1a3de9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29480",
+  "by": "rules"
+ },
+ "0da5a42c078e699c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29481",
+  "by": "rules"
+ },
+ "3d68f24e5ff602f5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29482",
+  "by": "rules"
  }
 }
