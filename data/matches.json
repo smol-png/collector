@@ -493845,5 +493845,61 @@
   "market": "Other",
   "event": "e29268",
   "by": "rules"
+ },
+ "5680bc889335b796": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29269",
+  "by": "rules"
+ },
+ "19f3f373ae1b4388": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29270",
+  "by": "rules"
+ },
+ "7e7c43274014a494": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29271",
+  "by": "rules"
+ },
+ "3891ea42f517b60e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29272",
+  "by": "rules"
+ },
+ "e3cc046f5a088db7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29273",
+  "by": "rules"
+ },
+ "7485660c3ee20de5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29274",
+  "by": "rules"
  }
 }
