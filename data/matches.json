@@ -496982,5 +496982,34 @@
   "market": "Stocks",
   "event": "e29474",
   "by": "rules"
+ },
+ "c61dd031fcf54320": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e29452",
+  "by": "rules"
+ },
+ "dd6bedce52c85d4d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e29452",
+  "by": "rules"
+ },
+ "3f93fc59bf1fe777": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29386",
+  "by": "rules"
  }
 }
