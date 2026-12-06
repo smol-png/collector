@@ -498247,5 +498247,28 @@
   "market": "Other",
   "event": "e29547",
   "by": "rules"
+ },
+ "980b8a7b21573a55": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29548",
+  "by": "rules"
+ },
+ "3a0b7f42ad0308a3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29549",
+  "by": "rules"
  }
 }
