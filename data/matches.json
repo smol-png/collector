@@ -494691,5 +494691,16 @@
   "market": "Other",
   "event": "e29318",
   "by": "rules"
+ },
+ "cbc24c89c8633870": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29319",
+  "by": "rules"
  }
 }
