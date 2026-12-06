@@ -499473,5 +499473,25 @@
   "market": "Macro",
   "event": "e29465",
   "by": "rules"
+ },
+ "d56e27c23245e308": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29620",
+  "by": "rules"
+ },
+ "312e270ca764cedd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29425",
+  "by": "rules"
  }
 }
