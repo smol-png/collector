@@ -494087,5 +494087,45 @@
   "market": "Other",
   "event": "e29283",
   "by": "rules"
+ },
+ "7de29eacf993c769": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29289",
+  "by": "rules"
+ },
+ "77820673ea36eb3a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.04,
+  "market": "Stocks",
+  "event": "e29290",
+  "by": "rules"
+ },
+ "e78e10c83542d474": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29288",
+  "by": "rules"
+ },
+ "03c05f33638cf2cd": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29288",
+  "by": "rules"
  }
 }
