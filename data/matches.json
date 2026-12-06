@@ -494506,5 +494506,62 @@
   "market": "Other",
   "event": "e29310",
   "by": "rules"
+ },
+ "fc5ccbd05cff7615": {
+  "type": "explainer",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29311",
+  "by": "rules"
+ },
+ "057799d9794c54f0": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.55,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "a315ef936540f7a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 5.66,
+  "market": "Stocks",
+  "event": "e26583",
+  "by": "rules"
+ },
+ "5755ae22d0ae80e7": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 4.08,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "f75812ef983df45d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 5.6,
+  "market": "Stocks",
+  "event": "e26583",
+  "by": "rules"
+ },
+ "17ee99e50c887811": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.74,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
  }
 }
