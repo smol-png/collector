@@ -497473,5 +497473,36 @@
   "market": "AI",
   "event": "e29159",
   "by": "rules"
+ },
+ "f18d72c93b4f6e76": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e23591",
+  "by": "rules"
+ },
+ "14b0a095a7487c5a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29502",
+  "by": "rules"
+ },
+ "a8ef9e1ab748df41": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29503",
+  "by": "rules"
  }
 }
