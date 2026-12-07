@@ -515975,5 +515975,28 @@
   "market": "Stocks",
   "event": "e30594",
   "by": "rules"
+ },
+ "7bf7f69059fe5fe6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30595",
+  "by": "rules"
+ },
+ "448965efd6212bed": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL",
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30596",
+  "by": "rules"
  }
 }
