@@ -514432,5 +514432,44 @@
   "market": "AI",
   "event": "e30509",
   "by": "rules"
+ },
+ "b99fa47b562a3ae3": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e28853",
+  "by": "rules"
+ },
+ "2e1f8df78e224b76": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30510",
+  "by": "rules"
+ },
+ "286b881c81f903a9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30511",
+  "by": "rules"
+ },
+ "0e669c41b873b818": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29134",
+  "by": "rules"
  }
 }
