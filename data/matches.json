@@ -516741,5 +516741,34 @@
   "market": "Prediction markets",
   "event": "e30621",
   "by": "rules"
+ },
+ "600d7689ec43b91f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30637",
+  "by": "rules"
+ },
+ "7ac9eb8e006ce0bf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30638",
+  "by": "rules"
+ },
+ "a8decde100470f9e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30639",
+  "by": "rules"
  }
 }
