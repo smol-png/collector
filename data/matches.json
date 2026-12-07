@@ -509079,5 +509079,34 @@
   "market": "Other",
   "event": "e30150",
   "by": "rules"
+ },
+ "b3cf911d0289ab4b": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30130",
+  "by": "rules"
+ },
+ "0a2b79804906b4ee": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30130",
+  "by": "rules"
+ },
+ "bbd30a0988d84383": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
  }
 }
