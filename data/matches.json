@@ -508415,5 +508415,25 @@
   "market": "AI",
   "event": "e30151",
   "by": "rules"
+ },
+ "2904093f7e0b2c2b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
+ },
+ "97312d991b6a3ec4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30152",
+  "by": "rules"
  }
 }
