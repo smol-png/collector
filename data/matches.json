@@ -520825,5 +520825,27 @@
   "market": "Prediction markets",
   "event": "e30621",
   "by": "rules"
+ },
+ "ba5ca3fa19941b33": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30182",
+  "by": "rules"
+ },
+ "dee4ea7adb26e611": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 714.0,
+  "market": "Crypto",
+  "event": "e30890",
+  "by": "rules"
  }
 }
