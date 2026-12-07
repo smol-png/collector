@@ -507029,5 +507029,25 @@
   "market": "AI",
   "event": "e30066",
   "by": "rules"
+ },
+ "a7e79b1778a9e36c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30067",
+  "by": "rules"
+ },
+ "f1ba3986a747ee12": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30068",
+  "by": "rules"
  }
 }
