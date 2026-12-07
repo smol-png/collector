@@ -500924,5 +500924,25 @@
   "market": "Other",
   "event": "e29465",
   "by": "rules"
+ },
+ "51ea16f19125fdc1": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29345",
+  "by": "rules"
+ },
+ "eba73d2a1f6549ed": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29699",
+  "by": "rules"
  }
 }
