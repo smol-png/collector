@@ -518443,5 +518443,72 @@
   "market": "Other",
   "event": "e30739",
   "by": "rules"
+ },
+ "40d79c922bbe005a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30740",
+  "by": "rules"
+ },
+ "0774e79152bf036f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29688",
+  "by": "rules"
+ },
+ "649de4e2d6e07b5c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30741",
+  "by": "rules"
+ },
+ "04107db05b24fbc8": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30742",
+  "by": "rules"
+ },
+ "7e3ce7e41904af33": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30743",
+  "by": "rules"
+ },
+ "e306a9761fd09ca3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30183",
+  "by": "rules"
+ },
+ "2eb452d8d5f46791": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30744",
+  "by": "rules"
  }
 }
