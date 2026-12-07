@@ -514697,5 +514697,27 @@
   "market": "Other",
   "event": "e30269",
   "by": "rules"
+ },
+ "6cd698c7766f1e1f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30519",
+  "by": "rules"
+ },
+ "af3faaaa561112bc": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30520",
+  "by": "rules"
  }
 }
