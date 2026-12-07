@@ -512789,5 +512789,36 @@
   "market": "Other",
   "event": "e29729",
   "by": "rules"
+ },
+ "d061cc21345905f9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30356",
+  "by": "rules"
+ },
+ "319298f816b30d3f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29872",
+  "by": "rules"
+ },
+ "03bf81caac47e12f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30422",
+  "by": "rules"
  }
 }
