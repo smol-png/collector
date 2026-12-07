@@ -508641,5 +508641,26 @@
   "market": "AI",
   "event": "e30166",
   "by": "rules"
+ },
+ "450534e947b3047d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29558",
+  "by": "rules"
+ },
+ "1a878c097b10a2b7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29872",
+  "by": "rules"
  }
 }
