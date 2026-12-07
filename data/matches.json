@@ -507470,5 +507470,32 @@
   "market": "Other",
   "event": "e30099",
   "by": "rules"
+ },
+ "e681a2db6e759ab9": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30100",
+  "by": "rules"
+ },
+ "7eafdab0837082d9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2000.0,
+  "market": "Other",
+  "event": "e30101",
+  "by": "rules"
+ },
+ "edfea7f10380554a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29446",
+  "by": "rules"
  }
 }
