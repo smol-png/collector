@@ -509425,5 +509425,27 @@
   "market": "Crypto",
   "event": "e30208",
   "by": "rules"
+ },
+ "e4549d0b5faa9854": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30209",
+  "by": "rules"
+ },
+ "996acc278ce8f1b7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30210",
+  "by": "rules"
  }
 }
