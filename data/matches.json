@@ -500339,5 +500339,25 @@
   "market": "Stocks",
   "event": "e29670",
   "by": "rules"
+ },
+ "22039a1c328d452f": {
+  "type": "live",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29670",
+  "by": "rules"
+ },
+ "fc56556611e3fe9d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29671",
+  "by": "rules"
  }
 }
