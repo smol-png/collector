@@ -519460,5 +519460,65 @@
   "market": "AI",
   "event": "e29872",
   "by": "rules"
+ },
+ "e13cbfa61704615a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 250.0,
+  "market": "Stocks",
+  "event": "e30800",
+  "by": "rules"
+ },
+ "f858ef5ca1bc161a": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 81000.0,
+  "market": "AI",
+  "event": "e30801",
+  "by": "rules"
+ },
+ "9509bc2fc5bc3d58": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30802",
+  "by": "rules"
+ },
+ "24aba4d10f49461a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30803",
+  "by": "rules"
+ },
+ "b8e8cca417730169": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30804",
+  "by": "rules"
+ },
+ "5ba1eff05881a19c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30805",
+  "by": "rules"
  }
 }
