@@ -517395,5 +517395,35 @@
   "market": "Other",
   "event": "e30672",
   "by": "rules"
+ },
+ "011811bddf99e541": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30673",
+  "by": "rules"
+ },
+ "3b8933c821061797": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e30674",
+  "by": "rules"
+ },
+ "924601c394ed29e4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "DOGE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30675",
+  "by": "rules"
  }
 }
