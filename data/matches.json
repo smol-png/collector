@@ -502712,5 +502712,25 @@
   "market": "Other",
   "event": "e29550",
   "by": "rules"
+ },
+ "89e15ee6198fa781": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29808",
+  "by": "rules"
+ },
+ "bf76fe049cc2bf6d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29809",
+  "by": "rules"
  }
 }
