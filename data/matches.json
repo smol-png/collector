@@ -516976,5 +516976,17 @@
   "market": "Crypto",
   "event": "e30651",
   "by": "rules"
+ },
+ "fb065c303e383360": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30652",
+  "by": "rules"
  }
 }
