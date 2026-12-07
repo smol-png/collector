@@ -516354,5 +516354,44 @@
   "market": "Other",
   "event": "e30619",
   "by": "rules"
+ },
+ "3e52200995d8057e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30620",
+  "by": "rules"
+ },
+ "6665bab10fe80325": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
+ },
+ "871770113a512955": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e30621",
+  "by": "rules"
+ },
+ "d60b323f715668bc": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e30621",
+  "by": "rules"
  }
 }
