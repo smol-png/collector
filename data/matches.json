@@ -512090,5 +512090,36 @@
   "market": "AI",
   "event": "e30035",
   "by": "rules"
+ },
+ "e0588d6450ccd2d2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30375",
+  "by": "rules"
+ },
+ "3160a0c6a1a309e2": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22446",
+  "by": "rules"
+ },
+ "38f8860904656883": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30376",
+  "by": "rules"
  }
 }
