@@ -507677,5 +507677,52 @@
   "market": "Other",
   "event": "e30113",
   "by": "rules"
+ },
+ "d3b6738c73966eec": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 1200.0,
+  "market": "Other",
+  "event": "e30114",
+  "by": "rules"
+ },
+ "2d61487d79b0ced7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30099",
+  "by": "rules"
+ },
+ "2cb9fd05d7fe63f3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30115",
+  "by": "rules"
+ },
+ "d078c647a072eda8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29450",
+  "by": "rules"
+ },
+ "f0366aedc8fb6e46": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30116",
+  "by": "rules"
  }
 }
