@@ -513925,5 +513925,23 @@
   "market": "Macro",
   "event": "e30481",
   "by": "rules"
+ },
+ "9fe0bd7d2614a009": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 250.0,
+  "market": "Other",
+  "event": "e30476",
+  "by": "rules"
+ },
+ "c6e05318ca489479": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30482",
+  "by": "rules"
  }
 }
