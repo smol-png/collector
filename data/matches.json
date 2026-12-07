@@ -514319,5 +514319,23 @@
   "market": "Stocks",
   "event": "e30485",
   "by": "rules"
+ },
+ "cb7d31d65d538586": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30503",
+  "by": "rules"
+ },
+ "ae1ca6794c976d09": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30495",
+  "by": "rules"
  }
 }
