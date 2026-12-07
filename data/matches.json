@@ -508502,5 +508502,46 @@
   "market": "Stocks",
   "event": "e30148",
   "by": "rules"
+ },
+ "93af882985eccd24": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30156",
+  "by": "rules"
+ },
+ "37b94772b6253727": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30157",
+  "by": "rules"
+ },
+ "00375e6efc342d28": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30158",
+  "by": "rules"
+ },
+ "a2b3883182658c8b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "HYPE",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30159",
+  "by": "rules"
  }
 }
