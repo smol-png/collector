@@ -516819,5 +516819,25 @@
   "market": "AI",
   "event": "e30642",
   "by": "rules"
+ },
+ "425ca5d3dec6faec": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30643",
+  "by": "rules"
+ },
+ "25a8903a4720bb3b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e30159",
+  "by": "rules"
  }
 }
