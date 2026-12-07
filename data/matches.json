@@ -516092,5 +516092,90 @@
   "market": "Other",
   "event": "e30603",
   "by": "rules"
+ },
+ "eb51a954e8643f2c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30604",
+  "by": "rules"
+ },
+ "909d677ad31acc1d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 200.0,
+  "market": "Other",
+  "event": "e30605",
+  "by": "rules"
+ },
+ "79514c89835d6cb4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 29000.0,
+  "market": "AI",
+  "event": "e30606",
+  "by": "rules"
+ },
+ "a22a1db91f850180": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "GOOGL",
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30607",
+  "by": "rules"
+ },
+ "d559d5903cae97de": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30148",
+  "by": "rules"
+ },
+ "cbdc0b4e980bf804": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": 3500000.0,
+  "market": "Stocks",
+  "event": "e30159",
+  "by": "rules"
+ },
+ "7277e9505f0546e9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30428",
+  "by": "rules"
+ },
+ "3064d663906ee462": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29474",
+  "by": "rules"
  }
 }
