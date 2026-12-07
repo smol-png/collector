@@ -515574,5 +515574,17 @@
   "market": "Other",
   "event": "e30570",
   "by": "rules"
+ },
+ "130fc5242d7da7c0": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30159",
+  "by": "rules"
  }
 }
