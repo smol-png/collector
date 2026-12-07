@@ -521412,5 +521412,25 @@
   "market": "Other",
   "event": "e30923",
   "by": "rules"
+ },
+ "c7f3a52c57431e40": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30924",
+  "by": "rules"
+ },
+ "162e34e5c8ae9d42": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29425",
+  "by": "rules"
  }
 }
