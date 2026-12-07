@@ -519270,5 +519270,16 @@
   "market": "Stocks",
   "event": "e30787",
   "by": "rules"
+ },
+ "01ddc1de6a54c03c": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30214",
+  "by": "rules"
  }
 }
