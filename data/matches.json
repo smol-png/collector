@@ -502240,5 +502240,25 @@
   "market": "Other",
   "event": "e29771",
   "by": "rules"
+ },
+ "adb7de5b90fdffd1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29772",
+  "by": "rules"
+ },
+ "a0ff161a5dfb3986": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29773",
+  "by": "rules"
  }
 }
