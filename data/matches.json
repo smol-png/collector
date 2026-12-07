@@ -510697,5 +510697,37 @@
   "market": "Other",
   "event": "e30229",
   "by": "rules"
+ },
+ "578f13f8f7daec9f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30290",
+  "by": "rules"
+ },
+ "888d95fb32c1e2d2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30291",
+  "by": "rules"
+ },
+ "a7c85769e5f3f66d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 293.0,
+  "market": "Crypto",
+  "event": "e30250",
+  "by": "rules"
  }
 }
