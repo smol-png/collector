@@ -514471,5 +514471,34 @@
   "market": "Other",
   "event": "e29134",
   "by": "rules"
+ },
+ "daab52e24cd4d80f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30512",
+  "by": "rules"
+ },
+ "32ab47e8f6b6d865": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30513",
+  "by": "rules"
+ },
+ "368091a136cebfbf": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30514",
+  "by": "rules"
  }
 }
