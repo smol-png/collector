@@ -520231,5 +520231,44 @@
   "market": "Stocks",
   "event": "e30848",
   "by": "rules"
+ },
+ "2b7eeb62d6bf4a3b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30849",
+  "by": "rules"
+ },
+ "135fb32b61ff507b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30850",
+  "by": "rules"
+ },
+ "bbf31278a6c0b7bd": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30851",
+  "by": "rules"
+ },
+ "e0815d2fad0ecd8d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29872",
+  "by": "rules"
  }
 }
