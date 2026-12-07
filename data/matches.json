@@ -508335,5 +508335,67 @@
   "market": "Crypto",
   "event": "e30146",
   "by": "rules"
+ },
+ "34d24d9bdc2f23c1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30147",
+  "by": "rules"
+ },
+ "088e663716441661": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
+ },
+ "f5af7afbf01b82bc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29649",
+  "by": "rules"
+ },
+ "8d4358c5c9281f2c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
+ },
+ "6f18a7aeae4b031e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 4100.0,
+  "market": "Other",
+  "event": "e29842",
+  "by": "rules"
+ },
+ "5c70ea080dbe8785": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30149",
+  "by": "rules"
  }
 }
