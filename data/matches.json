@@ -510213,5 +510213,45 @@
   "market": "Crypto",
   "event": "e30253",
   "by": "rules"
+ },
+ "8a7d182a50063e3e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "AMZN",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30254",
+  "by": "rules"
+ },
+ "b4940d84270e6c84": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30252",
+  "by": "rules"
+ },
+ "97ce1ffbe1a87478": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30255",
+  "by": "rules"
+ },
+ "7039a34f21f63f61": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30256",
+  "by": "rules"
  }
 }
