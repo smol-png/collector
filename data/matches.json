@@ -500594,5 +500594,41 @@
   "market": "Other",
   "event": "e29684",
   "by": "rules"
+ },
+ "e4d9635948b255e7": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29665",
+  "by": "rules"
+ },
+ "04f390523181e9de": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29685",
+  "by": "rules"
+ },
+ "78eac518d2271226": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29686",
+  "by": "rules"
+ },
+ "7ce0128262e483f0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29687",
+  "by": "rules"
  }
 }
