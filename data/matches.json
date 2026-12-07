@@ -506949,5 +506949,36 @@
   "market": "Stocks",
   "event": "e29450",
   "by": "rules"
+ },
+ "33f000a8cc53fdef": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30056",
+  "by": "rules"
+ },
+ "79a3af482145f980": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 140000.0,
+  "market": "Stocks",
+  "event": "e30058",
+  "by": "rules"
+ },
+ "f533e8c64821c4c9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30062",
+  "by": "rules"
  }
 }
