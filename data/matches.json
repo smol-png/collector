@@ -518519,5 +518519,36 @@
   "market": "Stocks",
   "event": "e29872",
   "by": "rules"
+ },
+ "ab87703bedd9bda8": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30515",
+  "by": "rules"
+ },
+ "2acb696a9acd4ba9": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30745",
+  "by": "rules"
+ },
+ "123b86c7ea4f61cf": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29649",
+  "by": "rules"
  }
 }
