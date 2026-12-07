@@ -508207,5 +508207,46 @@
   "market": "Other",
   "event": "e30142",
   "by": "rules"
+ },
+ "aba71668d9924c28": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30131",
+  "by": "rules"
+ },
+ "49e47be050ebcf26": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29558",
+  "by": "rules"
+ },
+ "1070bd481761d5f5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30142",
+  "by": "rules"
+ },
+ "9a0609f86b005e65": {
+  "type": "live",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30143",
+  "by": "rules"
  }
 }
