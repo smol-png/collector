@@ -506051,5 +506051,34 @@
   "market": "Other",
   "event": "e30000",
   "by": "rules"
+ },
+ "1f0fe247239118d5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30001",
+  "by": "rules"
+ },
+ "95f7b83e7470dbde": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30002",
+  "by": "rules"
+ },
+ "c903fdd1938e4744": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30003",
+  "by": "rules"
  }
 }
