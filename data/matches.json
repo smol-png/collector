@@ -518157,5 +518157,25 @@
   "market": "AI",
   "event": "e30717",
   "by": "rules"
+ },
+ "ce8a1caa92c73330": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30718",
+  "by": "rules"
+ },
+ "5ab540e96c00fcdd": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30719",
+  "by": "rules"
  }
 }
