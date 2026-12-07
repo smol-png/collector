@@ -509505,5 +509505,69 @@
   "market": "Other",
   "event": "e29882",
   "by": "rules"
+ },
+ "c55d68d60e085384": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30084",
+  "by": "rules"
+ },
+ "d8145d47ff29f6a7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
+ },
+ "1edb737662a0f165": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29612",
+  "by": "rules"
+ },
+ "4765a2671163572b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29612",
+  "by": "rules"
+ },
+ "c3c78171b2e34c5b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29612",
+  "by": "rules"
+ },
+ "a6b78b823b6b630e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30214",
+  "by": "rules"
  }
 }
