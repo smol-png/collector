@@ -514822,5 +514822,43 @@
   "market": "Other",
   "event": "e30529",
   "by": "rules"
+ },
+ "9e6383fd9e646c3f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30530",
+  "by": "rules"
+ },
+ "7d355c334144dbef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30403",
+  "by": "rules"
+ },
+ "fdd08ab19c2f51dc": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30122",
+  "by": "rules"
+ },
+ "a4c947cd583e47c6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30531",
+  "by": "rules"
  }
 }
