@@ -513997,5 +513997,25 @@
   "market": "Macro",
   "event": "e29568",
   "by": "rules"
+ },
+ "a975c27d3334bcb1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30487",
+  "by": "rules"
+ },
+ "c3e72fa399a8875f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30348",
+  "by": "rules"
  }
 }
