@@ -517219,5 +517219,28 @@
   "market": "Crypto",
   "event": "e30662",
   "by": "rules"
+ },
+ "7bcecd1992262c52": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30364",
+  "by": "rules"
+ },
+ "bbec20a7739afadb": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30663",
+  "by": "rules"
  }
 }
