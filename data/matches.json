@@ -519688,5 +519688,34 @@
   "market": "Crypto",
   "event": "e30819",
   "by": "rules"
+ },
+ "e1035757903d0e8b": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30820",
+  "by": "rules"
+ },
+ "75021d2b8bcd2a70": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30182",
+  "by": "rules"
+ },
+ "05fb656d3b1508bd": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30821",
+  "by": "rules"
  }
 }
