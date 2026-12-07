@@ -517890,5 +517890,61 @@
   "market": "Other",
   "event": "e30705",
   "by": "rules"
+ },
+ "db7b9851d3e4baa6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30706",
+  "by": "rules"
+ },
+ "9006a76204eb00ed": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30660",
+  "by": "rules"
+ },
+ "5188b09de0fc4daa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30707",
+  "by": "rules"
+ },
+ "77d50412531fac85": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29642",
+  "by": "rules"
+ },
+ "5519a2cb76fc6df6": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30708",
+  "by": "rules"
+ },
+ "0681f9645824e048": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30182",
+  "by": "rules"
  }
 }
