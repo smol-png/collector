@@ -514030,5 +514030,26 @@
   "market": "Crypto",
   "event": "e30428",
   "by": "rules"
+ },
+ "2831e766d53aadaa": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30488",
+  "by": "rules"
+ },
+ "f8f72ab6352a8df1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22446",
+  "by": "rules"
  }
 }
