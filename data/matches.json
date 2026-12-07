@@ -515216,5 +515216,58 @@
   "market": "Stocks",
   "event": "e30205",
   "by": "rules"
+ },
+ "fc1b5bfa44364207": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30552",
+  "by": "rules"
+ },
+ "a4aba3e2ca80e7b3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e30553",
+  "by": "rules"
+ },
+ "dad7e09c634d0f52": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30159",
+  "by": "rules"
+ },
+ "c53d3f021fcb167e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22446",
+  "by": "rules"
+ },
+ "b54f3cfdce237a50": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30070",
+  "by": "rules"
  }
 }
