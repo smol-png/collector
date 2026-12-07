@@ -515711,5 +515711,121 @@
   "market": "Stocks",
   "event": "e30148",
   "by": "rules"
+ },
+ "7a583037da78aa29": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30546",
+  "by": "rules"
+ },
+ "41a002e95801c8a2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.06,
+  "market": "Stocks",
+  "event": "e22308",
+  "by": "rules"
+ },
+ "013fe420368643da": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30581",
+  "by": "rules"
+ },
+ "4d0e52fdb79041fb": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30504",
+  "by": "rules"
+ },
+ "cf660580306a989c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30504",
+  "by": "rules"
+ },
+ "df7f41537745adf9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30511",
+  "by": "rules"
+ },
+ "5a749dfe6ae624c6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30511",
+  "by": "rules"
+ },
+ "e2b648db6e8c3cb8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30582",
+  "by": "rules"
+ },
+ "7a6afdcbed21f384": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30583",
+  "by": "rules"
+ },
+ "8b2ac0644f090aaf": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30584",
+  "by": "rules"
+ },
+ "d207f81ca14ed362": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30585",
+  "by": "rules"
+ },
+ "8041ea400ac80df4": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30586",
+  "by": "rules"
  }
 }
