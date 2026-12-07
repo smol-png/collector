@@ -507078,5 +507078,45 @@
   "market": "Stocks",
   "event": "e30071",
   "by": "rules"
+ },
+ "8e406d9a4f00677d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30070",
+  "by": "rules"
+ },
+ "9b44980ded7191db": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30072",
+  "by": "rules"
+ },
+ "817f27966f613453": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29522",
+  "by": "rules"
+ },
+ "7d3ca58101e7661a": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30073",
+  "by": "rules"
  }
 }
