@@ -513141,5 +513141,70 @@
   "market": "Crypto",
   "event": "e30428",
   "by": "rules"
+ },
+ "287cb9184db3b975": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30441",
+  "by": "rules"
+ },
+ "db59b44feddcd37d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29345",
+  "by": "rules"
+ },
+ "ef4964adad9fb7ba": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30442",
+  "by": "rules"
+ },
+ "29c1fa6414c4ee0a": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30017",
+  "by": "rules"
+ },
+ "aeabcfd3f36da47f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e30443",
+  "by": "rules"
+ },
+ "1d63ea7b5f5547f5": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30158",
+  "by": "rules"
+ },
+ "ded75be11a8a817d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30444",
+  "by": "rules"
  }
 }
