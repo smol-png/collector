@@ -516510,5 +516510,25 @@
   "market": "Prediction markets",
   "event": "e30621",
   "by": "rules"
+ },
+ "36886793b5089a5b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29474",
+  "by": "rules"
+ },
+ "1d29ea53d3fde6e4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30625",
+  "by": "rules"
  }
 }
