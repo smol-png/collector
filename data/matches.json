@@ -516710,5 +516710,36 @@
   "market": "Other",
   "event": "e30636",
   "by": "rules"
+ },
+ "758eb14cb878d049": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30159",
+  "by": "rules"
+ },
+ "21c1cd30fe3f8701": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e30159",
+  "by": "rules"
+ },
+ "c0f9e17e7b5b84cf": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e30621",
+  "by": "rules"
  }
 }
