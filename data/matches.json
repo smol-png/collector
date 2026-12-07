@@ -521262,5 +521262,25 @@
   "market": "Crypto",
   "event": "e30629",
   "by": "rules"
+ },
+ "e0ddcc636b806bd4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
+ },
+ "83f0ffab016da087": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30916",
+  "by": "rules"
  }
 }
