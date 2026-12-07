@@ -516559,5 +516559,28 @@
   "market": "Crypto",
   "event": "e30629",
   "by": "rules"
+ },
+ "bac6a1859393c805": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30630",
+  "by": "rules"
+ },
+ "11265608b8b5be2e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30511",
+  "by": "rules"
  }
 }
