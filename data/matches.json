@@ -514364,5 +514364,41 @@
   "market": "Crypto",
   "event": "e30031",
   "by": "rules"
+ },
+ "d6da90ee1a2f54a5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30504",
+  "by": "rules"
+ },
+ "fc2451fced6f9052": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29952",
+  "by": "rules"
+ },
+ "bef05fd35d70813d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30505",
+  "by": "rules"
+ },
+ "96158514bb5ff6d1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30506",
+  "by": "rules"
  }
 }
