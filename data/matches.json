@@ -515877,5 +515877,27 @@
   "market": "Other",
   "event": "e30588",
   "by": "rules"
+ },
+ "5527479e1f77c6f7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30589",
+  "by": "rules"
+ },
+ "3186fec820fbd7a7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30182",
+  "by": "rules"
  }
 }
