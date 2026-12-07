@@ -506671,5 +506671,34 @@
   "market": "Other",
   "event": "e30041",
   "by": "rules"
+ },
+ "5cf3459154eb85fa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30042",
+  "by": "rules"
+ },
+ "221271ab38761296": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30043",
+  "by": "rules"
+ },
+ "fb5d7db5a7a81269": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30044",
+  "by": "rules"
  }
 }
