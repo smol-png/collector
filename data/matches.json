@@ -507118,5 +507118,44 @@
   "market": "Macro",
   "event": "e30073",
   "by": "rules"
+ },
+ "7bc787a58040425a": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30073",
+  "by": "rules"
+ },
+ "897fa0a2e9a61e70": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30074",
+  "by": "rules"
+ },
+ "9aaddce28662fc1a": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30075",
+  "by": "rules"
+ },
+ "04487a52f68afc87": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29917",
+  "by": "rules"
  }
 }
