@@ -519331,5 +519331,45 @@
   "market": "Other",
   "event": "e30789",
   "by": "rules"
+ },
+ "a0b7e8561d50bc22": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30790",
+  "by": "rules"
+ },
+ "5541c922292e67c4": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30182",
+  "by": "rules"
+ },
+ "4267adef83f09ba9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30791",
+  "by": "rules"
+ },
+ "af8ad993180d83a5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30792",
+  "by": "rules"
  }
 }
