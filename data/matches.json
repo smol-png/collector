@@ -518691,5 +518691,36 @@
   "market": "AI",
   "event": "e29581",
   "by": "rules"
+ },
+ "c15df0f119e6f479": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 15000.0,
+  "market": "Crypto",
+  "event": "e29759",
+  "by": "rules"
+ },
+ "a830bdcca98a7c43": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30753",
+  "by": "rules"
+ },
+ "a04cc292fc2e9a72": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 963.0,
+  "market": "Other",
+  "event": "e30754",
+  "by": "rules"
  }
 }
