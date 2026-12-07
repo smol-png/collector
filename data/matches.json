@@ -515827,5 +515827,17 @@
   "market": "Macro",
   "event": "e30586",
   "by": "rules"
+ },
+ "12e8de7ebb0b06dc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30428",
+  "by": "rules"
  }
 }
