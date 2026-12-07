@@ -512898,5 +512898,34 @@
   "market": "Crypto",
   "event": "e30428",
   "by": "rules"
+ },
+ "fc58ff2dd48aae0d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30429",
+  "by": "rules"
+ },
+ "35024bb5dc26d85d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30430",
+  "by": "rules"
+ },
+ "2470c41d1d3c9772": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e30431",
+  "by": "rules"
  }
 }
