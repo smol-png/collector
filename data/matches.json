@@ -513088,5 +513088,35 @@
   "market": "Stocks",
   "event": "e30408",
   "by": "rules"
+ },
+ "c2f71640c56c5493": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30439",
+  "by": "rules"
+ },
+ "7025c47399e26e64": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29244",
+  "by": "rules"
+ },
+ "9d244fe0cac66267": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22446",
+  "by": "rules"
  }
 }
