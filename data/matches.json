@@ -510192,5 +510192,26 @@
   "market": "Other",
   "event": "e30251",
   "by": "rules"
+ },
+ "6eb06248a8a63843": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30252",
+  "by": "rules"
+ },
+ "6ae151a4342d35a3": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 24000.0,
+  "market": "Crypto",
+  "event": "e30253",
+  "by": "rules"
  }
 }
