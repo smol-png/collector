@@ -510747,5 +510747,29 @@
   "market": "Other",
   "event": "e30070",
   "by": "rules"
+ },
+ "57f01118c14d15f9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 24000.0,
+  "market": "Crypto",
+  "event": "e30253",
+  "by": "rules"
+ },
+ "69abb82de45fe921": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
  }
 }
