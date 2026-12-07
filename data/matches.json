@@ -513262,5 +513262,28 @@
   "market": "Crypto",
   "event": "e30404",
   "by": "rules"
+ },
+ "e4dd4867f738a38c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30182",
+  "by": "rules"
+ },
+ "9dd5fc66e4c6b2e9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30159",
+  "by": "rules"
  }
 }
