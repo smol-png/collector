@@ -508700,5 +508700,17 @@
   "market": "Other",
   "event": "e30169",
   "by": "rules"
+ },
+ "1b7f4e8cda0a879a": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30170",
+  "by": "rules"
  }
 }
