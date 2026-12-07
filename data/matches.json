@@ -508619,5 +508619,27 @@
   "market": "Crypto",
   "event": "e30165",
   "by": "rules"
+ },
+ "c5c849bfcbef4222": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
+ },
+ "7c5b62a6122147b4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30166",
+  "by": "rules"
  }
 }
