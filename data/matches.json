@@ -506022,5 +506022,25 @@
   "market": "Other",
   "event": "e29997",
   "by": "rules"
+ },
+ "4be889f9cb3be2cb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29998",
+  "by": "rules"
+ },
+ "26d2563c8e2ccd41": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29999",
+  "by": "rules"
  }
 }
