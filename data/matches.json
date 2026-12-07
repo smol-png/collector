@@ -508005,5 +508005,34 @@
   "market": "Crypto",
   "event": "e30131",
   "by": "rules"
+ },
+ "8d425ecf9348ddb3": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e30134",
+  "by": "rules"
+ },
+ "5677294f960c12b1": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30017",
+  "by": "rules"
+ },
+ "9227caa291e949bf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29438",
+  "by": "rules"
  }
 }
