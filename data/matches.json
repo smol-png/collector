@@ -508712,5 +508712,133 @@
   "market": "Crypto",
   "event": "e30170",
   "by": "rules"
+ },
+ "4a37b0cbab94568e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30171",
+  "by": "rules"
+ },
+ "4f9f26b8d179f23b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30148",
+  "by": "rules"
+ },
+ "fed59c729b08e9b6": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30122",
+  "by": "rules"
+ },
+ "9b28aafc990bfb59": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30172",
+  "by": "rules"
+ },
+ "3d05bbacbb7f4bc2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1000.0,
+  "market": "Other",
+  "event": "e30173",
+  "by": "rules"
+ },
+ "072b5daed6e5f3cd": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29878",
+  "by": "rules"
+ },
+ "d73b2fc537e72110": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30174",
+  "by": "rules"
+ },
+ "088012cc10eeba85": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30175",
+  "by": "rules"
+ },
+ "c9dba61325b24bcc": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30176",
+  "by": "rules"
+ },
+ "3ecdb0dd59519e8c": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30177",
+  "by": "rules"
+ },
+ "43b40fe124cc3f74": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30178",
+  "by": "rules"
+ },
+ "96c03035091f12fc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30178",
+  "by": "rules"
+ },
+ "2b51edfb96bbda14": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30179",
+  "by": "rules"
+ },
+ "9b52f63db853f3d8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30180",
+  "by": "rules"
  }
 }
