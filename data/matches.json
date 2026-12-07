@@ -511253,5 +511253,41 @@
   "market": "Stocks",
   "event": "e30327",
   "by": "rules"
+ },
+ "e42a80de0778bb8c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30328",
+  "by": "rules"
+ },
+ "a6dc69622854b088": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30329",
+  "by": "rules"
+ },
+ "0375c2024aa61346": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 3000.0,
+  "market": "Stocks",
+  "event": "e30330",
+  "by": "rules"
+ },
+ "abf903579b247bb1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30331",
+  "by": "rules"
  }
 }
