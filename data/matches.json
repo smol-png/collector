@@ -520527,5 +520527,36 @@
   "market": "Stocks",
   "event": "e30164",
   "by": "rules"
+ },
+ "e2de734a4744c453": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30870",
+  "by": "rules"
+ },
+ "6186e2c435625736": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30871",
+  "by": "rules"
+ },
+ "a7f2b49f4ce531b3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30787",
+  "by": "rules"
  }
 }
