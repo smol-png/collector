@@ -514289,5 +514289,17 @@
   "market": "Other",
   "event": "e30501",
   "by": "rules"
+ },
+ "295ceee8985559fa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 35.0,
+  "market": "Crypto",
+  "event": "e30315",
+  "by": "rules"
  }
 }
