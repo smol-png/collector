@@ -509884,5 +509884,25 @@
   "market": "Other",
   "event": "e29345",
   "by": "rules"
+ },
+ "59084d28b8bdf515": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30228",
+  "by": "rules"
+ },
+ "9d595197cccac43c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30229",
+  "by": "rules"
  }
 }
