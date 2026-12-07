@@ -509569,5 +509569,25 @@
   "market": "Stocks",
   "event": "e30214",
   "by": "rules"
+ },
+ "1ccb3a787cfef468": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 919.0,
+  "market": "Other",
+  "event": "e29769",
+  "by": "rules"
+ },
+ "841bfcf3d958f426": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30215",
+  "by": "rules"
  }
 }
