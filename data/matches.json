@@ -500738,5 +500738,72 @@
   "market": "Other",
   "event": "e29693",
   "by": "rules"
+ },
+ "fdca9ade0acce2d1": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 10000.0,
+  "market": "Other",
+  "event": "e29685",
+  "by": "rules"
+ },
+ "7f830f3cd66f9436": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": 105.0,
+  "market": "Other",
+  "event": "e29694",
+  "by": "rules"
+ },
+ "4f76cf696b07da10": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": 105.0,
+  "market": "Other",
+  "event": "e29694",
+  "by": "rules"
+ },
+ "8f6cb6c22b2c25ca": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29695",
+  "by": "rules"
+ },
+ "11afa7cb3b4c2b0b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29695",
+  "by": "rules"
+ },
+ "548af86446bb05d0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29696",
+  "by": "rules"
+ },
+ "75247a9451490c3a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29696",
+  "by": "rules"
  }
 }
