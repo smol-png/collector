@@ -512428,5 +512428,43 @@
   "market": "Other",
   "event": "e30399",
   "by": "rules"
+ },
+ "528be3a51476a246": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30400",
+  "by": "rules"
+ },
+ "068cdd4af5aa7cb6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30401",
+  "by": "rules"
+ },
+ "d905fa96379d9eaf": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30402",
+  "by": "rules"
+ },
+ "bd9c3646ea4ec796": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30403",
+  "by": "rules"
  }
 }
