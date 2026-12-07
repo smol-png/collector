@@ -517779,5 +517779,25 @@
   "market": "Other",
   "event": "e30696",
   "by": "rules"
+ },
+ "0939c25bc0f56d17": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 20.0,
+  "market": "Prediction markets",
+  "event": "e30697",
+  "by": "rules"
+ },
+ "d642d5f5ff90e379": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30698",
+  "by": "rules"
  }
 }
