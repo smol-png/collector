@@ -507760,5 +507760,38 @@
   "market": "Other",
   "event": "e28756",
   "by": "rules"
+ },
+ "905605dcfc5299d5": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30119",
+  "by": "rules"
+ },
+ "fda914e634aa359d": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29917",
+  "by": "rules"
+ },
+ "d9c2bb0691bd7122": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC",
+   "DOGE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30120",
+  "by": "rules"
  }
 }
