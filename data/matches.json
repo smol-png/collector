@@ -511900,5 +511900,38 @@
   "market": "Stocks",
   "event": "e30098",
   "by": "rules"
+ },
+ "1efef66bbbe5922d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30284",
+  "by": "rules"
+ },
+ "7c39da938d227079": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e29917",
+  "by": "rules"
+ },
+ "00baf4ba5b48e22b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30363",
+  "by": "rules"
  }
 }
