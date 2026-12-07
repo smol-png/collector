@@ -512208,5 +512208,64 @@
   "market": "Stocks",
   "event": "e29737",
   "by": "rules"
+ },
+ "f688029a3fd240fe": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30381",
+  "by": "rules"
+ },
+ "24fe83d259d79029": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30382",
+  "by": "rules"
+ },
+ "8e613efc5cdd342d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30383",
+  "by": "rules"
+ },
+ "bb0682fedbb797e2": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30384",
+  "by": "rules"
+ },
+ "f9fd2f3cf8cb1d14": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": 845.0,
+  "market": "Crypto",
+  "event": "e30385",
+  "by": "rules"
+ },
+ "012d02eb2b12750c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30386",
+  "by": "rules"
  }
 }
