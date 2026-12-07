@@ -517808,5 +517808,27 @@
   "market": "Other",
   "event": "e30699",
   "by": "rules"
+ },
+ "417d37db6c114761": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30700",
+  "by": "rules"
+ },
+ "fc450a4e38bdafaa": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30701",
+  "by": "rules"
  }
 }
