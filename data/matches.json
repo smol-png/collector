@@ -514511,5 +514511,25 @@
   "market": "Stocks",
   "event": "e30159",
   "by": "rules"
+ },
+ "a5533f8c8d2836c6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29991",
+  "by": "rules"
+ },
+ "4c98a1bb6de95167": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 30.0,
+  "market": "Crypto",
+  "event": "e30315",
+  "by": "rules"
  }
 }
