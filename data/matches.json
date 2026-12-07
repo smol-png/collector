@@ -511169,5 +511169,44 @@
   "market": "Stocks",
   "event": "e30321",
   "by": "rules"
+ },
+ "749d9a578bb1560d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30322",
+  "by": "rules"
+ },
+ "809b516edcc0f7b1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30323",
+  "by": "rules"
+ },
+ "b72642043ec140e2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30324",
+  "by": "rules"
+ },
+ "0b46309749962c05": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30325",
+  "by": "rules"
  }
 }
