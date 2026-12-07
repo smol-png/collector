@@ -521240,5 +521240,27 @@
   "market": "Other",
   "event": "e30914",
   "by": "rules"
+ },
+ "7fc653ae2c97fc20": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30915",
+  "by": "rules"
+ },
+ "651ccaa27a734a21": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 1000000.0,
+  "market": "Crypto",
+  "event": "e30629",
+  "by": "rules"
  }
 }
