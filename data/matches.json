@@ -529742,5 +529742,36 @@
   "market": "Other",
   "event": "e31400",
   "by": "rules"
+ },
+ "c83e8f9ad6a29182": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31400",
+  "by": "rules"
+ },
+ "ea9b7655d414cb48": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30462",
+  "by": "rules"
+ },
+ "5a5eea729e05dd2a": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e31401",
+  "by": "rules"
  }
 }
