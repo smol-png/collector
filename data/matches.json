@@ -539343,5 +539343,34 @@
   "market": "Other",
   "event": "e30522",
   "by": "rules"
+ },
+ "65eb834b039a9fdb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "DOGE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31942",
+  "by": "rules"
+ },
+ "ad68ba856cd5ea95": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31943",
+  "by": "rules"
+ },
+ "32ddf9106fac2ff6": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31944",
+  "by": "rules"
  }
 }
