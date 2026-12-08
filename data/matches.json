@@ -541617,5 +541617,45 @@
   "market": "AI",
   "event": "e26975",
   "by": "rules"
+ },
+ "045481891371b43b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31660",
+  "by": "rules"
+ },
+ "2bf13f1d6949a97c": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32065",
+  "by": "rules"
+ },
+ "803257ce3d06b731": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32066",
+  "by": "rules"
+ },
+ "c4049d5a7ae1bd3c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32067",
+  "by": "rules"
  }
 }
