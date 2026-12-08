@@ -541550,5 +541550,52 @@
   "market": "Other",
   "event": "e32060",
   "by": "rules"
+ },
+ "acdf1a21d7289835": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29952",
+  "by": "rules"
+ },
+ "b562c230f095812e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32061",
+  "by": "rules"
+ },
+ "d4e334ee09e0f096": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32062",
+  "by": "rules"
+ },
+ "b816495a2a8400b4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31640",
+  "by": "rules"
+ },
+ "6112728b2e12e293": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 25000.0,
+  "market": "Other",
+  "event": "e32063",
+  "by": "rules"
  }
 }
