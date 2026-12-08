@@ -535223,5 +535223,16 @@
   "market": "Stocks",
   "event": "e30286",
   "by": "rules"
+ },
+ "eb9a6ad52f9855c2": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31730",
+  "by": "rules"
  }
 }
