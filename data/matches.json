@@ -537833,5 +537833,25 @@
   "market": "Stocks",
   "event": "e31879",
   "by": "rules"
+ },
+ "61eec99396a116ed": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31880",
+  "by": "rules"
+ },
+ "630c7dd7582a26ed": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31881",
+  "by": "rules"
  }
 }
