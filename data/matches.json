@@ -532952,5 +532952,56 @@
   "market": "Crypto",
   "event": "e31593",
   "by": "rules"
+ },
+ "4b1f68a387510fa4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31594",
+  "by": "rules"
+ },
+ "d9576e818ed9f47d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31595",
+  "by": "rules"
+ },
+ "475c6821a75b0c41": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31596",
+  "by": "rules"
+ },
+ "a1ccc95912566b8c": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31597",
+  "by": "rules"
+ },
+ "c5e53cb94ff51cd0": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 30000.0,
+  "market": "Crypto",
+  "event": "e31598",
+  "by": "rules"
  }
 }
