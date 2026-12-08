@@ -531070,5 +531070,26 @@
   "market": "Other",
   "event": "e31481",
   "by": "rules"
+ },
+ "64864188c753e9ca": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "MSTR",
+   "NVDA"
+  ],
+  "usd_m": 26000.0,
+  "market": "Stocks",
+  "event": "e31482",
+  "by": "rules"
+ },
+ "a9fc5c9a6cfce311": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31483",
+  "by": "rules"
  }
 }
