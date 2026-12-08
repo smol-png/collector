@@ -533695,5 +533695,25 @@
   "market": "Other",
   "event": "e31641",
   "by": "rules"
+ },
+ "5aaa13732c6e5b1b": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31642",
+  "by": "rules"
+ },
+ "e6927b743cc661dd": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31643",
+  "by": "rules"
  }
 }
