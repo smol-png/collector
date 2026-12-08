@@ -525780,5 +525780,34 @@
   "market": "Other",
   "event": "e31176",
   "by": "rules"
+ },
+ "480cfebba5abac7e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31182",
+  "by": "rules"
+ },
+ "7c17b4034cef0f43": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30428",
+  "by": "rules"
+ },
+ "90789d11128d6cc5": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e31183",
+  "by": "rules"
  }
 }
