@@ -541096,5 +541096,135 @@
   "market": "AI",
   "event": "e31943",
   "by": "rules"
+ },
+ "280037d5b9991296": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32041",
+  "by": "rules"
+ },
+ "5be2fb13e508e843": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30581",
+  "by": "rules"
+ },
+ "f558f982cf250009": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 200000.0,
+  "market": "Other",
+  "event": "e32042",
+  "by": "rules"
+ },
+ "6be5196d3b439f39": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30581",
+  "by": "rules"
+ },
+ "67bceaef507e76d7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23209",
+  "by": "rules"
+ },
+ "255254e47a9a9e29": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23209",
+  "by": "rules"
+ },
+ "b99776365a546d57": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32043",
+  "by": "rules"
+ },
+ "ae5b4e009a15d0fb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32043",
+  "by": "rules"
+ },
+ "df050838a2dfef70": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29737",
+  "by": "rules"
+ },
+ "eac8bb487c0d6e4f": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29737",
+  "by": "rules"
+ },
+ "a785cd3a781692bc": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32044",
+  "by": "rules"
+ },
+ "3152179d575f1874": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e30080",
+  "by": "rules"
+ },
+ "7b606f49e1165796": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31791",
+  "by": "rules"
+ },
+ "bf3092e4e5dc3bb2": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32045",
+  "by": "rules"
  }
 }
