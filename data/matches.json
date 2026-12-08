@@ -536516,5 +536516,27 @@
   "market": "Other",
   "event": "e31757",
   "by": "rules"
+ },
+ "3ab0d7b1a0fb1ead": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31799",
+  "by": "rules"
+ },
+ "fa3f00b835b2df23": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31800",
+  "by": "rules"
  }
 }
