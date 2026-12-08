@@ -541675,5 +541675,25 @@
   "market": "Crypto",
   "event": "e32069",
   "by": "rules"
+ },
+ "6641ebc872a67c5e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32070",
+  "by": "rules"
+ },
+ "b8086cf1952a539e": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30831",
+  "by": "rules"
  }
 }
