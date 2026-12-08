@@ -533021,5 +533021,37 @@
   "market": "Other",
   "event": "e31600",
   "by": "rules"
+ },
+ "8de327b0de966f63": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31594",
+  "by": "rules"
+ },
+ "f670eacaef3e8018": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31594",
+  "by": "rules"
+ },
+ "935ed00f85d0c55d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "AMZN",
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30254",
+  "by": "rules"
  }
 }
