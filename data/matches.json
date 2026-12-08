@@ -522310,5 +522310,16 @@
   "market": "Stocks",
   "event": "e30022",
   "by": "rules"
+ },
+ "7821a1b286c46ff5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e30986",
+  "by": "rules"
  }
 }
