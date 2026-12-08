@@ -530570,5 +530570,34 @@
   "market": "Other",
   "event": "e31451",
   "by": "rules"
+ },
+ "4b7d2a7fefb199c1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31087",
+  "by": "rules"
+ },
+ "a4abb68c5373f6d0": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29773",
+  "by": "rules"
+ },
+ "c9c636d9a2945d88": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29465",
+  "by": "rules"
  }
 }
