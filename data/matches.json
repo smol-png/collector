@@ -533442,5 +533442,49 @@
   "market": "Other",
   "event": "e31625",
   "by": "rules"
+ },
+ "08e310ec504ea4d8": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31606",
+  "by": "rules"
+ },
+ "cda14279d12e9a83": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31626",
+  "by": "rules"
+ },
+ "a602d3b6427d8a5e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31627",
+  "by": "rules"
+ },
+ "2eeae96b81a715f5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31628",
+  "by": "rules"
  }
 }
