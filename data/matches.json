@@ -534757,5 +534757,27 @@
   "market": "Macro",
   "event": "e31708",
   "by": "rules"
+ },
+ "929090b06ce88b02": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31484",
+  "by": "rules"
+ },
+ "9ea7d9315713eb79": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31660",
+  "by": "rules"
  }
 }
