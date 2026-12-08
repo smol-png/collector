@@ -533596,5 +533596,46 @@
   "market": "Other",
   "event": "e31636",
   "by": "rules"
+ },
+ "ce2e61911228b295": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "AMZN",
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30254",
+  "by": "rules"
+ },
+ "fbb314e2603e236f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31632",
+  "by": "rules"
+ },
+ "f99598f958d2d7ce": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31637",
+  "by": "rules"
+ },
+ "77c1d7bcf1128444": {
+  "type": "live",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31594",
+  "by": "rules"
  }
 }
