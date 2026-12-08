@@ -524502,5 +524502,32 @@
   "market": "Crypto",
   "event": "e29438",
   "by": "rules"
+ },
+ "beb1e890ad145310": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31111",
+  "by": "rules"
+ },
+ "9afd3eb7f9d7f052": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e31106",
+  "by": "rules"
+ },
+ "215e962388b867ad": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1190000.0,
+  "market": "Other",
+  "event": "e31112",
+  "by": "rules"
  }
 }
