@@ -537992,5 +537992,25 @@
   "market": "Stocks",
   "event": "e31453",
   "by": "rules"
+ },
+ "a22d4e878220b10c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31891",
+  "by": "rules"
+ },
+ "21959e4ac0e709ee": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31892",
+  "by": "rules"
  }
 }
