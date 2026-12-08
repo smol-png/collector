@@ -538464,5 +538464,63 @@
   "market": "Other",
   "event": "e31911",
   "by": "rules"
+ },
+ "16764639648d1829": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29425",
+  "by": "rules"
+ },
+ "385fd6a1d53537b5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31894",
+  "by": "rules"
+ },
+ "6a90a327f3f55dec": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31912",
+  "by": "rules"
+ },
+ "a373464a3f259754": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29474",
+  "by": "rules"
+ },
+ "61e279fe82adcf8b": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31913",
+  "by": "rules"
+ },
+ "a3f59615d8f4c783": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31913",
+  "by": "rules"
  }
 }
