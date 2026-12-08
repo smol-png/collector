@@ -541297,5 +541297,69 @@
   "market": "AI",
   "event": "e31079",
   "by": "rules"
+ },
+ "4576d7147973a050": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32050",
+  "by": "rules"
+ },
+ "763e5bd5293a121c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30159",
+  "by": "rules"
+ },
+ "c8cd19f7cd359b91": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31879",
+  "by": "rules"
+ },
+ "1b268d256551c811": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32007",
+  "by": "rules"
+ },
+ "466f54674aa08bf7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32051",
+  "by": "rules"
+ },
+ "9159012a7d270a6d": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32010",
+  "by": "rules"
  }
 }
