@@ -544201,5 +544201,16 @@
   "market": "Other",
   "event": "e32226",
   "by": "rules"
+ },
+ "9b8d8cd31aca8653": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": 1.0,
+  "market": "Crypto",
+  "event": "e32227",
+  "by": "rules"
  }
 }
