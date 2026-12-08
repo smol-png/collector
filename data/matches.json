@@ -545184,5 +545184,43 @@
   "market": "Other",
   "event": "e29632",
   "by": "rules"
+ },
+ "21f84a6e41770576": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32288",
+  "by": "rules"
+ },
+ "8a7606127bde957b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32289",
+  "by": "rules"
+ },
+ "ec48c58083caca5a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32290",
+  "by": "rules"
+ },
+ "4efdfcf23a23330b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e22446",
+  "by": "rules"
  }
 }
