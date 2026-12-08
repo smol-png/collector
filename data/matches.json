@@ -523634,5 +523634,25 @@
   "market": "Stocks",
   "event": "e29775",
   "by": "rules"
+ },
+ "09ca589bb2b524ae": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31060",
+  "by": "rules"
+ },
+ "af2dd803cbbca6aa": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30885",
+  "by": "rules"
  }
 }
