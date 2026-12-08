@@ -533219,5 +533219,36 @@
   "market": "Other",
   "event": "e31612",
   "by": "rules"
+ },
+ "7e86b3ea9ad09dcc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31613",
+  "by": "rules"
+ },
+ "d30822e61690526d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31614",
+  "by": "rules"
+ },
+ "ea73f6db3a4294ea": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31615",
+  "by": "rules"
  }
 }
