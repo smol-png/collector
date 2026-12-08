@@ -535903,5 +535903,61 @@
   "market": "Stocks",
   "event": "e31319",
   "by": "rules"
+ },
+ "e173aac5223e25e7": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31344",
+  "by": "rules"
+ },
+ "f4e19f72ea8691a0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31761",
+  "by": "rules"
+ },
+ "d7684a6246090b17": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31762",
+  "by": "rules"
+ },
+ "48331db6ce051771": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31763",
+  "by": "rules"
+ },
+ "619c7a6303ccb252": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29872",
+  "by": "rules"
+ },
+ "03b2bce8f989dd30": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31764",
+  "by": "rules"
  }
 }
