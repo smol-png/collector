@@ -527330,5 +527330,121 @@
   "market": "Other",
   "event": "e29374",
   "by": "rules"
+ },
+ "1f68a03e0ad0c560": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31263",
+  "by": "rules"
+ },
+ "75cc1ef1b7184e45": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31264",
+  "by": "rules"
+ },
+ "7a7f20ddd0c9f4bb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31264",
+  "by": "rules"
+ },
+ "2a7a945bd6bce326": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31265",
+  "by": "rules"
+ },
+ "f654472da247f123": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": 0.36,
+  "market": "Stocks",
+  "event": "e21685",
+  "by": "rules"
+ },
+ "27319ea8d0ddad80": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30192",
+  "by": "rules"
+ },
+ "472ca2402de4012b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31266",
+  "by": "rules"
+ },
+ "6d311c26aacc92d6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31266",
+  "by": "rules"
+ },
+ "f5fd42a963738bf6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31260",
+  "by": "rules"
+ },
+ "714021ef7661ae73": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31260",
+  "by": "rules"
+ },
+ "e77e43c343c403b8": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31267",
+  "by": "rules"
+ },
+ "d460841905a065b9": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31267",
+  "by": "rules"
  }
 }
