@@ -538984,5 +538984,61 @@
   "market": "Other",
   "event": "e31519",
   "by": "rules"
+ },
+ "e7058ce325482902": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29288",
+  "by": "rules"
+ },
+ "7a7a503e6c6509a6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31930",
+  "by": "rules"
+ },
+ "dc2d8c7cb701589a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31931",
+  "by": "rules"
+ },
+ "e6871e67b9f1f3e4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31859",
+  "by": "rules"
+ },
+ "2821156ce36a628e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31932",
+  "by": "rules"
+ },
+ "bbbd7e2bc54bc7dc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30099",
+  "by": "rules"
  }
 }
