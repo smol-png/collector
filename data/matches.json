@@ -534395,5 +534395,26 @@
   "market": "AI",
   "event": "e31688",
   "by": "rules"
+ },
+ "85eb00bbfd6dd0e2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31689",
+  "by": "rules"
+ },
+ "247e9360062b0291": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31690",
+  "by": "rules"
  }
 }
