@@ -524873,5 +524873,32 @@
   "market": "Stocks",
   "event": "e29604",
   "by": "rules"
+ },
+ "7ce23a58a3be8cd4": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e31010",
+  "by": "rules"
+ },
+ "624bcbac92d77aa9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31128",
+  "by": "rules"
+ },
+ "0c6a58ba663d6463": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31129",
+  "by": "rules"
  }
 }
