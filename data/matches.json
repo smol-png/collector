@@ -525369,5 +525369,32 @@
   "market": "Crypto",
   "event": "e31167",
   "by": "rules"
+ },
+ "c4d8065ea883e232": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31001",
+  "by": "rules"
+ },
+ "552f0492d4c43f03": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e31168",
+  "by": "rules"
+ },
+ "cb31ba06befe4539": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31154",
+  "by": "rules"
  }
 }
