@@ -545119,5 +545119,34 @@
   "market": "Other",
   "event": "e32284",
   "by": "rules"
+ },
+ "25f76c35af662332": {
+  "type": "live",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29662",
+  "by": "rules"
+ },
+ "819d74fbee6ba3d2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32285",
+  "by": "rules"
+ },
+ "03478c433b8d817d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32286",
+  "by": "rules"
  }
 }
