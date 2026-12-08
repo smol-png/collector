@@ -523846,5 +523846,54 @@
   "market": "Other",
   "event": "e31073",
   "by": "rules"
+ },
+ "7ef01323794dcbce": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 15000.0,
+  "market": "Crypto",
+  "event": "e29870",
+  "by": "rules"
+ },
+ "473c9f28cd9721ff": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31026",
+  "by": "rules"
+ },
+ "fbff4477f7507976": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31061",
+  "by": "rules"
+ },
+ "bc4551b7cf94dcdc": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31074",
+  "by": "rules"
+ },
+ "1c9866166fba931b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31075",
+  "by": "rules"
  }
 }
