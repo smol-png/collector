@@ -523099,5 +523099,25 @@
   "market": "Other",
   "event": "e29688",
   "by": "rules"
+ },
+ "ade9db966d683274": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29774",
+  "by": "rules"
+ },
+ "1191778ee5cdabcc": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "LINK"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31035",
+  "by": "rules"
  }
 }
