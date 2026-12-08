@@ -544589,5 +544589,32 @@
   "market": "AI",
   "event": "e32248",
   "by": "rules"
+ },
+ "70272455e35c32a1": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32249",
+  "by": "rules"
+ },
+ "8d80864c1309db5f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32176",
+  "by": "rules"
+ },
+ "5d83e20e4f30b6f0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2000.0,
+  "market": "Other",
+  "event": "e32250",
+  "by": "rules"
  }
 }
