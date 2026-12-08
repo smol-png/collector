@@ -529804,5 +529804,28 @@
   "market": "AI",
   "event": "e31402",
   "by": "rules"
+ },
+ "f7490b2e1d0bf7d9": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30462",
+  "by": "rules"
+ },
+ "ec2e8aca79dc1646": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31403",
+  "by": "rules"
  }
 }
