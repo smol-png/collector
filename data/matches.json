@@ -544643,5 +544643,25 @@
   "market": "Macro",
   "event": "e32252",
   "by": "rules"
+ },
+ "982bad6539f20e20": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29474",
+  "by": "rules"
+ },
+ "b4e8df38692795a8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32253",
+  "by": "rules"
  }
 }
