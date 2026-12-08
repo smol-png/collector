@@ -531259,5 +531259,61 @@
   "market": "AI",
   "event": "e31491",
   "by": "rules"
+ },
+ "3fb5c672d9f4ae38": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31087",
+  "by": "rules"
+ },
+ "be78d521b8e4c132": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31484",
+  "by": "rules"
+ },
+ "f3d9e909fd8477a0": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 80.0,
+  "market": "Other",
+  "event": "e30728",
+  "by": "rules"
+ },
+ "35e1db261f756bf3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31492",
+  "by": "rules"
+ },
+ "35ccd422e816d1b9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31493",
+  "by": "rules"
+ },
+ "b3383f5c0056053d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31494",
+  "by": "rules"
  }
 }
