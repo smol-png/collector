@@ -534654,5 +534654,43 @@
   "market": "Crypto",
   "event": "e31434",
   "by": "rules"
+ },
+ "29ff795a5d1f2ed7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 500.0,
+  "market": "Other",
+  "event": "e31703",
+  "by": "rules"
+ },
+ "329e39f8420e3020": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29446",
+  "by": "rules"
+ },
+ "27f61ebe721651cb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31704",
+  "by": "rules"
+ },
+ "e388b413e538c6f1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31705",
+  "by": "rules"
  }
 }
