@@ -539488,5 +539488,26 @@
   "market": "AI",
   "event": "e31951",
   "by": "rules"
+ },
+ "eefcac290d4ca6f3": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29688",
+  "by": "rules"
+ },
+ "23f52d28c39f96e9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31952",
+  "by": "rules"
  }
 }
