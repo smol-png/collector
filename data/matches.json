@@ -542681,5 +542681,54 @@
   "market": "Macro",
   "event": "e32125",
   "by": "rules"
+ },
+ "ee97e0d1670252a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32108",
+  "by": "rules"
+ },
+ "f0c08eb859879fb1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32108",
+  "by": "rules"
+ },
+ "b9a823a1b7c20f6f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "1985c5b44ae7cb70": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "6145ef676163487c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32054",
+  "by": "rules"
  }
 }
