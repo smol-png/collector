@@ -544520,5 +544520,27 @@
   "market": "Other",
   "event": "e32244",
   "by": "rules"
+ },
+ "dc92f27b43ef7616": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31879",
+  "by": "rules"
+ },
+ "185cf9de2f017a84": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32245",
+  "by": "rules"
  }
 }
