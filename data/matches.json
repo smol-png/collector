@@ -542199,5 +542199,92 @@
   "market": "Other",
   "event": "e32097",
   "by": "rules"
+ },
+ "b52f27797db7735d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29474",
+  "by": "rules"
+ },
+ "6ffcefcdb308ebc6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32098",
+  "by": "rules"
+ },
+ "0dab6679c71e07da": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32099",
+  "by": "rules"
+ },
+ "3ed1d66f7abf2456": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32100",
+  "by": "rules"
+ },
+ "521aad9cc17725a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32101",
+  "by": "rules"
+ },
+ "6bca6369680062e3": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32102",
+  "by": "rules"
+ },
+ "130cf2bb3ad7b8d5": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "c545fb2da0543927": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32103",
+  "by": "rules"
+ },
+ "6e33b2a89c2ff83b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32104",
+  "by": "rules"
  }
 }
