@@ -541695,5 +541695,81 @@
   "market": "Macro",
   "event": "e30831",
   "by": "rules"
+ },
+ "effd01429cc27e13": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32054",
+  "by": "rules"
+ },
+ "532426d7f285959d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32071",
+  "by": "rules"
+ },
+ "f9404b7e3ffb95e4": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31344",
+  "by": "rules"
+ },
+ "2e02bffe5c670d5c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "2d52273dd364cce2": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32072",
+  "by": "rules"
+ },
+ "12c57c9ed06d7aa0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32073",
+  "by": "rules"
+ },
+ "d046a71a22d0762a": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31943",
+  "by": "rules"
+ },
+ "8d5deeec86559934": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32074",
+  "by": "rules"
  }
 }
