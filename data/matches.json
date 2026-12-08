@@ -542132,5 +542132,25 @@
   "market": "Crypto",
   "event": "e32090",
   "by": "rules"
+ },
+ "6995da4b28e507b7": {
+  "type": "explainer",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32091",
+  "by": "rules"
+ },
+ "5354d0fc84569f69": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32092",
+  "by": "rules"
  }
 }
