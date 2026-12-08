@@ -534625,5 +534625,34 @@
   "market": "Other",
   "event": "e31701",
   "by": "rules"
+ },
+ "fbd31b2f5557bd2e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31664",
+  "by": "rules"
+ },
+ "aaa6b5c51bd430e2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31702",
+  "by": "rules"
+ },
+ "2e09c5af341b58fc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31434",
+  "by": "rules"
  }
 }
