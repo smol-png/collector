@@ -534710,5 +534710,34 @@
   "market": "Other",
   "event": "e31626",
   "by": "rules"
+ },
+ "64483c4d9a614888": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31706",
+  "by": "rules"
+ },
+ "d6f896b2d6db886f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31484",
+  "by": "rules"
+ },
+ "887759eb46434f96": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31707",
+  "by": "rules"
  }
 }
