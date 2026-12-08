@@ -537352,5 +537352,25 @@
   "market": "Other",
   "event": "e31855",
   "by": "rules"
+ },
+ "3fdcc72c4b06059f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30541",
+  "by": "rules"
+ },
+ "8e9fe3c13dcce401": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31856",
+  "by": "rules"
  }
 }
