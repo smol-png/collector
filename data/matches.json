@@ -536690,5 +536690,117 @@
   "market": "Stocks",
   "event": "e29394",
   "by": "rules"
+ },
+ "fc19ceba1737b88a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31810",
+  "by": "rules"
+ },
+ "9dd72a059bbc1d81": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30270",
+  "by": "rules"
+ },
+ "72217d74165ab52f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 372000000.0,
+  "market": "AI",
+  "event": "e31811",
+  "by": "rules"
+ },
+ "461aa1ff7244c2b2": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30532",
+  "by": "rules"
+ },
+ "0b8e2d279fd38612": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e30408",
+  "by": "rules"
+ },
+ "c4dd8476a11b6898": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e30408",
+  "by": "rules"
+ },
+ "834eb52be35e5223": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "75439ccbb577055f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31812",
+  "by": "rules"
+ },
+ "0a0bbe6f18933339": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29760",
+  "by": "rules"
+ },
+ "d83aff86762d7078": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30408",
+  "by": "rules"
+ },
+ "220a664ce060a186": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31774",
+  "by": "rules"
+ },
+ "629b5cb2cb22807c": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31809",
+  "by": "rules"
  }
 }
