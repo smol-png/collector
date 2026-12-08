@@ -522741,5 +522741,36 @@
   "market": "AI",
   "event": "e31018",
   "by": "rules"
+ },
+ "6afd00a2b9e83d90": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30920",
+  "by": "rules"
+ },
+ "e27c7c77b7e52c7e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30787",
+  "by": "rules"
+ },
+ "dd72e8031fc4340b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31019",
+  "by": "rules"
  }
 }
