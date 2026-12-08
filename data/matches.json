@@ -538632,5 +538632,25 @@
   "market": "Other",
   "event": "e31675",
   "by": "rules"
+ },
+ "ac3feecc505ef706": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31919",
+  "by": "rules"
+ },
+ "d089c713b74b62d2": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31920",
+  "by": "rules"
  }
 }
