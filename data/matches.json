@@ -533277,5 +533277,17 @@
   "market": "Other",
   "event": "e31616",
   "by": "rules"
+ },
+ "d5f5c86bf428c8fa": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31617",
+  "by": "rules"
  }
 }
