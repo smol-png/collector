@@ -522330,5 +522330,25 @@
   "market": "Other",
   "event": "e29446",
   "by": "rules"
+ },
+ "6eebc44a18ee1c45": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30934",
+  "by": "rules"
+ },
+ "b69f5ead86eb929b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30987",
+  "by": "rules"
  }
 }
