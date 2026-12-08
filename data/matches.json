@@ -533997,5 +533997,34 @@
   "market": "Stocks",
   "event": "e31664",
   "by": "rules"
+ },
+ "5a7f22b22a41f886": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31665",
+  "by": "rules"
+ },
+ "2b90052d7ae50a8f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31666",
+  "by": "rules"
+ },
+ "f24ee9476a6d0518": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31187",
+  "by": "rules"
  }
 }
