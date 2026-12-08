@@ -523748,5 +523748,85 @@
   "market": "Other",
   "event": "e31067",
   "by": "rules"
+ },
+ "635aa8c65e3e944a": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.03,
+  "market": "Stocks",
+  "event": "e29647",
+  "by": "rules"
+ },
+ "548c2591ec32c490": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 2.1,
+  "market": "Crypto",
+  "event": "e31068",
+  "by": "rules"
+ },
+ "cc62436df28a5e8f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.22,
+  "market": "Stocks",
+  "event": "e31069",
+  "by": "rules"
+ },
+ "c08cd5a639bea94b": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31053",
+  "by": "rules"
+ },
+ "4282a9a328bda02a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31053",
+  "by": "rules"
+ },
+ "db5b84f235427ff0": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31070",
+  "by": "rules"
+ },
+ "da718c6387402cac": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31070",
+  "by": "rules"
+ },
+ "7d5525a3c850e11f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31071",
+  "by": "rules"
  }
 }
