@@ -525928,5 +525928,28 @@
   "market": "Crypto",
   "event": "e31188",
   "by": "rules"
+ },
+ "73bfded616ce3ce6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31188",
+  "by": "rules"
+ },
+ "908b8ae2cadfe180": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": 1.0,
+  "market": "Crypto",
+  "event": "e31189",
+  "by": "rules"
  }
 }
