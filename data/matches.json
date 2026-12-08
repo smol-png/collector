@@ -531731,5 +531731,25 @@
   "market": "Other",
   "event": "e31519",
   "by": "rules"
+ },
+ "b186f7030b7c9ea9": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31520",
+  "by": "rules"
+ },
+ "f262e3b82dde2578": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": 168000.0,
+  "market": "Stocks",
+  "event": "e31521",
+  "by": "rules"
  }
 }
