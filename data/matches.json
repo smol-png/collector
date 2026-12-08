@@ -539792,5 +539792,34 @@
   "market": "Prediction markets",
   "event": "e31969",
   "by": "rules"
+ },
+ "ff65c99e0e41440b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31884",
+  "by": "rules"
+ },
+ "838631ae01a958f5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31484",
+  "by": "rules"
+ },
+ "878fbfe15a91e2ee": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29967",
+  "by": "rules"
  }
 }
