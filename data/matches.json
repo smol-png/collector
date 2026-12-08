@@ -533637,5 +533637,27 @@
   "market": "Other",
   "event": "e31594",
   "by": "rules"
+ },
+ "3b4db8df66192919": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC",
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31627",
+  "by": "rules"
+ },
+ "d756100992df21dd": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31638",
+  "by": "rules"
  }
 }
