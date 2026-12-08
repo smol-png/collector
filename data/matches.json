@@ -537533,5 +537533,25 @@
   "market": "Other",
   "event": "e30434",
   "by": "rules"
+ },
+ "7eaea5b1593a4b31": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31866",
+  "by": "rules"
+ },
+ "d27736ad648de8eb": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31867",
+  "by": "rules"
  }
 }
