@@ -538021,5 +538021,47 @@
   "market": "Other",
   "event": "e31893",
   "by": "rules"
+ },
+ "64c82616ebdbe9c5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31859",
+  "by": "rules"
+ },
+ "cdbcfe9c3b363b15": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31894",
+  "by": "rules"
+ },
+ "984366118a7820fe": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31895",
+  "by": "rules"
+ },
+ "7b65c20cca49a914": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e29930",
+  "by": "rules"
  }
 }
