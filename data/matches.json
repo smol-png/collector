@@ -522069,5 +522069,26 @@
   "market": "AI",
   "event": "e30968",
   "by": "rules"
+ },
+ "bcc57be5e3e4cee4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30969",
+  "by": "rules"
+ },
+ "0fab5609e394acb6": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30182",
+  "by": "rules"
  }
 }
