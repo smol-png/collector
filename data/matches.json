@@ -531091,5 +531091,52 @@
   "market": "AI",
   "event": "e31483",
   "by": "rules"
+ },
+ "752b886b880e0512": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30864",
+  "by": "rules"
+ },
+ "6292bede6aaafda7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31484",
+  "by": "rules"
+ },
+ "701e454e9b055b5e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31485",
+  "by": "rules"
+ },
+ "98b13fed3b7c01e6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29380",
+  "by": "rules"
+ },
+ "4760b5b9da768ad8": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29380",
+  "by": "rules"
  }
 }
