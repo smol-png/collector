@@ -537085,5 +537085,52 @@
   "market": "Other",
   "event": "e31838",
   "by": "rules"
+ },
+ "a62c539ba3f0e869": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31839",
+  "by": "rules"
+ },
+ "8ca58960461872ba": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31840",
+  "by": "rules"
+ },
+ "0e2dcc33885c4ef6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31841",
+  "by": "rules"
+ },
+ "f0b74466a7b1d6cc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29872",
+  "by": "rules"
+ },
+ "de653a7d48cfbbff": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31842",
+  "by": "rules"
  }
 }
