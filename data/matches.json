@@ -531796,5 +531796,25 @@
   "market": "Crypto",
   "event": "e31525",
   "by": "rules"
+ },
+ "8b73b529db561509": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30205",
+  "by": "rules"
+ },
+ "fce2f565fa2fb66c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 10000.0,
+  "market": "Other",
+  "event": "e31526",
+  "by": "rules"
  }
 }
