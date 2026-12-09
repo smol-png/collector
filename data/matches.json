@@ -551632,5 +551632,25 @@
   "market": "Other",
   "event": "e32650",
   "by": "rules"
+ },
+ "91d52ed5554721e9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32651",
+  "by": "rules"
+ },
+ "99a006c502eb4784": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32652",
+  "by": "rules"
  }
 }
