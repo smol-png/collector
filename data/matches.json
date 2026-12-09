@@ -568213,5 +568213,43 @@
   "market": "Macro",
   "event": "e33625",
   "by": "rules"
+ },
+ "a4e468c95aa5acf6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32884",
+  "by": "rules"
+ },
+ "862494e3cb88a113": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31605",
+  "by": "rules"
+ },
+ "87831d5609211a84": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33626",
+  "by": "rules"
+ },
+ "eade7b4d07d1b826": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33627",
+  "by": "rules"
  }
 }
