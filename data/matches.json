@@ -548602,5 +548602,16 @@
   "market": "Stocks",
   "event": "e32416",
   "by": "rules"
+ },
+ "19eb092d271733d5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 21.0,
+  "market": "Prediction markets",
+  "event": "e30697",
+  "by": "rules"
  }
 }
