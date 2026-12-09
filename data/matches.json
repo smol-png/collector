@@ -557582,5 +557582,25 @@
   "market": "Other",
   "event": "e32990",
   "by": "rules"
+ },
+ "06dce1b2a0d9e4ab": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "d26742fa8db574f9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30254",
+  "by": "rules"
  }
 }
