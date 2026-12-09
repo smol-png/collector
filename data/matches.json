@@ -552603,5 +552603,25 @@
   "market": "Other",
   "event": "e30831",
   "by": "rules"
+ },
+ "36132bf07b727cfb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32703",
+  "by": "rules"
+ },
+ "7837c8f322d19225": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29952",
+  "by": "rules"
  }
 }
