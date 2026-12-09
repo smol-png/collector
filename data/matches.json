@@ -557887,5 +557887,47 @@
   "market": "Other",
   "event": "e33006",
   "by": "rules"
+ },
+ "7858795e19238356": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32574",
+  "by": "rules"
+ },
+ "f7705e92adb01717": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33007",
+  "by": "rules"
+ },
+ "61b73768cb015ba7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33008",
+  "by": "rules"
+ },
+ "b644d5939202bd3a": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33009",
+  "by": "rules"
  }
 }
