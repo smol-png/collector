@@ -556281,5 +556281,34 @@
   "market": "Stocks",
   "event": "e32916",
   "by": "rules"
+ },
+ "a621f5d53cd62261": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e31174",
+  "by": "rules"
+ },
+ "6e694e6b03d92bd7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32895",
+  "by": "rules"
+ },
+ "5a6320dc1a1916b6": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32916",
+  "by": "rules"
  }
 }
