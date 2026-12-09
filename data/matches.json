@@ -569391,5 +569391,52 @@
   "market": "AI",
   "event": "e33697",
   "by": "rules"
+ },
+ "b35d06a618cd7618": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33698",
+  "by": "rules"
+ },
+ "0d0d8f81f3d58f34": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33699",
+  "by": "rules"
+ },
+ "f17f9bbf035f1f7d": {
+  "type": "analysis",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33700",
+  "by": "rules"
+ },
+ "ab048b99ac225cf1": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e31480",
+  "by": "rules"
+ },
+ "2fa2c13642821f4d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e22446",
+  "by": "rules"
  }
 }
