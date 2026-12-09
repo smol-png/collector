@@ -551948,5 +551948,43 @@
   "market": "Other",
   "event": "e32643",
   "by": "rules"
+ },
+ "8cabb7fe1c3d6b0d": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32574",
+  "by": "rules"
+ },
+ "1b882deb4c78da1c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32665",
+  "by": "rules"
+ },
+ "2cca77d59e0aa40f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32666",
+  "by": "rules"
+ },
+ "d2dd41814b01513a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32667",
+  "by": "rules"
  }
 }
