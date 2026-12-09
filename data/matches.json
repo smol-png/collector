@@ -565978,5 +565978,43 @@
   "market": "Macro",
   "event": "e32229",
   "by": "rules"
+ },
+ "c7fc0fbd8e8e1f14": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33487",
+  "by": "rules"
+ },
+ "0393dc9a524c6ebb": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33488",
+  "by": "rules"
+ },
+ "9f20e6d603d4f3c7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33489",
+  "by": "rules"
+ },
+ "eddf3784b65246a0": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e31401",
+  "by": "rules"
  }
 }
