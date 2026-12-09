@@ -561556,5 +561556,28 @@
   "market": "Macro",
   "event": "e33220",
   "by": "rules"
+ },
+ "23a62c7c718c9e6b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "SOL",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33221",
+  "by": "rules"
+ },
+ "36d2566967f7cc69": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33222",
+  "by": "rules"
  }
 }
