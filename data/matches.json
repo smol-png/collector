@@ -546781,5 +546781,34 @@
   "market": "Macro",
   "event": "e32368",
   "by": "rules"
+ },
+ "c480037f3d18d434": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31594",
+  "by": "rules"
+ },
+ "dc3353fd114ab91c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32369",
+  "by": "rules"
+ },
+ "5abfc67f76b1460e": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e31879",
+  "by": "rules"
  }
 }
