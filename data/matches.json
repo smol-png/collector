@@ -561527,5 +561527,25 @@
   "market": "AI",
   "event": "e33217",
   "by": "rules"
+ },
+ "4454aec3fecd32ce": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33218",
+  "by": "rules"
+ },
+ "43d24bbaa73ee9d6": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33219",
+  "by": "rules"
  }
 }
