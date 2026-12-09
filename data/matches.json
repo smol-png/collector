@@ -546484,5 +546484,81 @@
   "market": "Other",
   "event": "e31594",
   "by": "rules"
+ },
+ "bc22efde5e3785bb": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29662",
+  "by": "rules"
+ },
+ "3338358569d11e15": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2900.0,
+  "market": "Other",
+  "event": "e32230",
+  "by": "rules"
+ },
+ "2d6be942ab1c732e": {
+  "type": "analysis",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29288",
+  "by": "rules"
+ },
+ "a3e47e453c241149": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31859",
+  "by": "rules"
+ },
+ "b6e9933b49fb7e37": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.06,
+  "market": "Stocks",
+  "event": "e29131",
+  "by": "rules"
+ },
+ "2d0b389f0f991459": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.14,
+  "market": "Stocks",
+  "event": "e32355",
+  "by": "rules"
+ },
+ "ce3686b95cbb6258": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.12,
+  "market": "Stocks",
+  "event": "e30413",
+  "by": "rules"
+ },
+ "9637f2a439fb37f0": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32356",
+  "by": "rules"
  }
 }
