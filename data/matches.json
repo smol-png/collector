@@ -554208,5 +554208,34 @@
   "market": "AI",
   "event": "e32801",
   "by": "rules"
+ },
+ "37385853accd1b53": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32802",
+  "by": "rules"
+ },
+ "de97c576ccf56274": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32803",
+  "by": "rules"
+ },
+ "d31532d3725ce23a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": 400.0,
+  "market": "Crypto",
+  "event": "e32148",
+  "by": "rules"
  }
 }
