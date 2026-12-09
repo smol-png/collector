@@ -559679,5 +559679,70 @@
   "market": "Macro",
   "event": "e29465",
   "by": "rules"
+ },
+ "27ede6100cc98a25": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33102",
+  "by": "rules"
+ },
+ "b5e08bbdcd151f84": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 17500.0,
+  "market": "AI",
+  "event": "e33103",
+  "by": "rules"
+ },
+ "3e06cde9e2fb8109": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32379",
+  "by": "rules"
+ },
+ "b4cd4c7c8327b39f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32340",
+  "by": "rules"
+ },
+ "494df2ed1773d46b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33104",
+  "by": "rules"
+ },
+ "6f894d45f1986b53": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33105",
+  "by": "rules"
+ },
+ "7ff8c68ceccb5589": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33106",
+  "by": "rules"
  }
 }
