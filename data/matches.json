@@ -551075,5 +551075,16 @@
   "market": "Other",
   "event": "e32615",
   "by": "rules"
+ },
+ "3a8ef6363fe35bd6": {
+  "type": "analysis",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32616",
+  "by": "rules"
  }
 }
