@@ -555940,5 +555940,23 @@
   "market": "Other",
   "event": "e32897",
   "by": "rules"
+ },
+ "7bcdb208e513c265": {
+  "type": "live",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "4e6a0d12c91a1a66": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32898",
+  "by": "rules"
  }
 }
