@@ -552924,5 +552924,16 @@
   "market": "Stocks",
   "event": "e32173",
   "by": "rules"
+ },
+ "ccfec183146426ac": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": 20.5,
+  "market": "Crypto",
+  "event": "e32722",
+  "by": "rules"
  }
 }
