@@ -568713,5 +568713,25 @@
   "market": "Stocks",
   "event": "e33620",
   "by": "rules"
+ },
+ "bae800c882b1f3fb": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33654",
+  "by": "rules"
+ },
+ "209037e1fefee446": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33655",
+  "by": "rules"
  }
 }
