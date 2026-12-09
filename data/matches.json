@@ -562303,5 +562303,43 @@
   "market": "Stocks",
   "event": "e32173",
   "by": "rules"
+ },
+ "66efbba44ba52005": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32801",
+  "by": "rules"
+ },
+ "d5da1bd14987689d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33263",
+  "by": "rules"
+ },
+ "6b0e471e7b284a6b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33264",
+  "by": "rules"
+ },
+ "bcf84ca893b7dcc4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 1000.0,
+  "market": "AI",
+  "event": "e33265",
+  "by": "rules"
  }
 }
