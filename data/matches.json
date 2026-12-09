@@ -565726,5 +565726,25 @@
   "market": "Macro",
   "event": "e32552",
   "by": "rules"
+ },
+ "9051541143b5ba81": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33399",
+  "by": "rules"
+ },
+ "ca1f3f6df4993a88": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33471",
+  "by": "rules"
  }
 }
