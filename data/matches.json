@@ -557667,5 +557667,25 @@
   "market": "Stocks",
   "event": "e30360",
   "by": "rules"
+ },
+ "935705416d68a6af": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32996",
+  "by": "rules"
+ },
+ "4568d07bb66c5678": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32608",
+  "by": "rules"
  }
 }
