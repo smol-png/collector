@@ -560941,5 +560941,27 @@
   "market": "AI",
   "event": "e33175",
   "by": "rules"
+ },
+ "1d107788f9d2b11a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": 1000000.0,
+  "market": "Stocks",
+  "event": "e33174",
+  "by": "rules"
+ },
+ "d39fd02acb078ee7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e31401",
+  "by": "rules"
  }
 }
