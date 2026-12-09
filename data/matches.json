@@ -567749,5 +567749,34 @@
   "market": "Stocks",
   "event": "e33594",
   "by": "rules"
+ },
+ "8c72dfe86fa91a63": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33595",
+  "by": "rules"
+ },
+ "a505b8294c7e27dc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33596",
+  "by": "rules"
+ },
+ "04bd0fbf2e2f6584": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32168",
+  "by": "rules"
  }
 }
