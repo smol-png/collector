@@ -568302,5 +568302,54 @@
   "market": "Macro",
   "event": "e33617",
   "by": "rules"
+ },
+ "8057553618a3eda3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33630",
+  "by": "rules"
+ },
+ "6a679188e160840d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33631",
+  "by": "rules"
+ },
+ "9ff6856cb3ca0a61": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33518",
+  "by": "rules"
+ },
+ "16befeb0c8d1e83d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33632",
+  "by": "rules"
+ },
+ "b9ec69f0c7b253ee": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.06,
+  "market": "Crypto",
+  "event": "e33633",
+  "by": "rules"
  }
 }
