@@ -564139,5 +564139,45 @@
   "market": "AI",
   "event": "e33385",
   "by": "rules"
+ },
+ "542c1a99ea7d8adc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31514",
+  "by": "rules"
+ },
+ "f111e9e3bfb91216": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33386",
+  "by": "rules"
+ },
+ "1f3ccfcffc79195a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32725",
+  "by": "rules"
+ },
+ "3353b6dd48414d05": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33385",
+  "by": "rules"
  }
 }
