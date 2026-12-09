@@ -564197,5 +564197,36 @@
   "market": "AI",
   "event": "e33388",
   "by": "rules"
+ },
+ "c7f849b9501e91ed": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33389",
+  "by": "rules"
+ },
+ "6941c1cd0337299b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33071",
+  "by": "rules"
+ },
+ "17200806902a7629": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33390",
+  "by": "rules"
  }
 }
