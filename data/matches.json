@@ -548544,5 +548544,63 @@
   "market": "Crypto",
   "event": "e32461",
   "by": "rules"
+ },
+ "df5ffef8dbb77665": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32462",
+  "by": "rules"
+ },
+ "1ece04ae6c1f3572": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32462",
+  "by": "rules"
+ },
+ "e03a56f737c20018": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32463",
+  "by": "rules"
+ },
+ "7f65ecbde3a2eb66": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32463",
+  "by": "rules"
+ },
+ "95706ab875f90dfe": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.58,
+  "market": "Stocks",
+  "event": "e32464",
+  "by": "rules"
+ },
+ "f317b5e6de1bc5b2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 3.04,
+  "market": "Stocks",
+  "event": "e32416",
+  "by": "rules"
  }
 }
