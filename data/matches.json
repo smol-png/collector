@@ -555123,5 +555123,61 @@
   "market": "Other",
   "event": "e29446",
   "by": "rules"
+ },
+ "c7281c62c019a55d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 500.0,
+  "market": "AI",
+  "event": "e32847",
+  "by": "rules"
+ },
+ "cdc7df95f1625a00": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32383",
+  "by": "rules"
+ },
+ "219bcf5f65ed7690": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 450.0,
+  "market": "Other",
+  "event": "e32848",
+  "by": "rules"
+ },
+ "316b7e404a052e95": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32704",
+  "by": "rules"
+ },
+ "c42941a6f164d7c2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 3500.0,
+  "market": "Other",
+  "event": "e32849",
+  "by": "rules"
+ },
+ "4a6b421570d6c2be": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30099",
+  "by": "rules"
  }
 }
