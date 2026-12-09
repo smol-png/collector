@@ -565386,5 +565386,45 @@
   "market": "AI",
   "event": "e33452",
   "by": "rules"
+ },
+ "96b716993f29726f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33453",
+  "by": "rules"
+ },
+ "09e020758d35a764": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33454",
+  "by": "rules"
+ },
+ "7d55f73315840b9e": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "1b5ac67a477ff1da": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 1650.0,
+  "market": "Other",
+  "event": "e32693",
+  "by": "rules"
  }
 }
