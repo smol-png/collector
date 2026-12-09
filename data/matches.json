@@ -568099,5 +568099,43 @@
   "market": "AI",
   "event": "e31084",
   "by": "rules"
+ },
+ "c7cff5b9ba5e27ec": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "ea8095f5f5f1f8d9": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33617",
+  "by": "rules"
+ },
+ "237aea6d0de9d9c8": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33514",
+  "by": "rules"
+ },
+ "54f4bbb5cacad594": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 20000.0,
+  "market": "AI",
+  "event": "e33618",
+  "by": "rules"
  }
 }
