@@ -563229,5 +563229,35 @@
   "market": "Crypto",
   "event": "e33323",
   "by": "rules"
+ },
+ "775dd5550905f20c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33324",
+  "by": "rules"
+ },
+ "b7667b3155a006dc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e33325",
+  "by": "rules"
+ },
+ "a17f04075d37cfe0": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33326",
+  "by": "rules"
  }
 }
