@@ -568362,5 +568362,34 @@
   "market": "AI",
   "event": "e33629",
   "by": "rules"
+ },
+ "63f4e356384ef516": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33634",
+  "by": "rules"
+ },
+ "20e696c7d6494333": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33629",
+  "by": "rules"
+ },
+ "a922c9872fd3349b": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32331",
+  "by": "rules"
  }
 }
