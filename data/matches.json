@@ -547773,5 +547773,23 @@
   "market": "Other",
   "event": "e32423",
   "by": "rules"
+ },
+ "0ffd4c1ff6bc56d5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32424",
+  "by": "rules"
+ },
+ "2231e03ee85472bc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 10000.0,
+  "market": "Other",
+  "event": "e32425",
+  "by": "rules"
  }
 }
