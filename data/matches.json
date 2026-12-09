@@ -552439,5 +552439,25 @@
   "market": "Prediction markets",
   "event": "e31969",
   "by": "rules"
+ },
+ "ffbd3a51b66d4d78": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32696",
+  "by": "rules"
+ },
+ "348ad852bfa89ae7": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32697",
+  "by": "rules"
  }
 }
