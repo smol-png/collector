@@ -565109,5 +565109,73 @@
   "market": "Other",
   "event": "e33441",
   "by": "rules"
+ },
+ "4a99874562e659aa": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32011",
+  "by": "rules"
+ },
+ "357f939a19b0be25": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "fac8254903fa2cfa": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "c6067dd8fb3196c6": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33442",
+  "by": "rules"
+ },
+ "aeeab2927f656c93": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32072",
+  "by": "rules"
+ },
+ "6f1881578561d665": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30741",
+  "by": "rules"
+ },
+ "071c884e6e75d6f5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33443",
+  "by": "rules"
  }
 }
