@@ -547117,5 +547117,106 @@
   "market": "Stocks",
   "event": "e32390",
   "by": "rules"
+ },
+ "4c42da338e108fd9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.14,
+  "market": "Stocks",
+  "event": "e23827",
+  "by": "rules"
+ },
+ "86aa243c505f6135": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2.27,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
+ },
+ "0403f2683255e496": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.15,
+  "market": "Stocks",
+  "event": "e26583",
+  "by": "rules"
+ },
+ "b5d1f91d8cb549b6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32390",
+  "by": "rules"
+ },
+ "26ec067633442c35": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32391",
+  "by": "rules"
+ },
+ "81a421c52a569b6a": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32391",
+  "by": "rules"
+ },
+ "b1ba85a5560da998": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32388",
+  "by": "rules"
+ },
+ "0024d33db010df22": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32388",
+  "by": "rules"
+ },
+ "e8cf0b89628ceadc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.39,
+  "market": "Stocks",
+  "event": "e32392",
+  "by": "rules"
+ },
+ "02694678f7284bcb": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 5.2,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "6757d4cad9e9d12f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.25,
+  "market": "Stocks",
+  "event": "e23571",
+  "by": "rules"
  }
 }
