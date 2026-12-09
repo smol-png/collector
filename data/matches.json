@@ -546084,5 +546084,23 @@
   "market": "Stocks",
   "event": "e12564",
   "by": "rules"
+ },
+ "f6ee8fddfaacd187": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e31050",
+  "by": "rules"
+ },
+ "2ebc35774b1ae91e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32333",
+  "by": "rules"
  }
 }
