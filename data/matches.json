@@ -570456,5 +570456,25 @@
   "market": "Crypto",
   "event": "e33761",
   "by": "rules"
+ },
+ "e78a67287b67884d": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33762",
+  "by": "rules"
+ },
+ "54ed6f09c2e9b677": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33763",
+  "by": "rules"
  }
 }
