@@ -555280,5 +555280,50 @@
   "market": "Stocks",
   "event": "e32836",
   "by": "rules"
+ },
+ "537adf6f2386971e": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32856",
+  "by": "rules"
+ },
+ "d5ad503fdb3f6125": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32857",
+  "by": "rules"
+ },
+ "5a84d9a5c0a28c9d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32307",
+  "by": "rules"
+ },
+ "b36a069aecc3a2e5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32858",
+  "by": "rules"
+ },
+ "083dfe989c2290b0": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32859",
+  "by": "rules"
  }
 }
