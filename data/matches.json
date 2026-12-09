@@ -568945,5 +568945,36 @@
   "market": "Other",
   "event": "e33669",
   "by": "rules"
+ },
+ "81cc4856d0354c98": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33670",
+  "by": "rules"
+ },
+ "b0b49879bc6f5acb": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29425",
+  "by": "rules"
+ },
+ "360854edf96c8c0f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33671",
+  "by": "rules"
  }
 }
