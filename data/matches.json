@@ -566225,5 +566225,34 @@
   "market": "Macro",
   "event": "e32949",
   "by": "rules"
+ },
+ "e1ec28a2029e3b33": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33502",
+  "by": "rules"
+ },
+ "ac977bfda6486483": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33502",
+  "by": "rules"
+ },
+ "9b2eb59c623577f1": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.06,
+  "market": "Crypto",
+  "event": "e33503",
+  "by": "rules"
  }
 }
