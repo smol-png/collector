@@ -566070,5 +566070,25 @@
   "market": "Other",
   "event": "e33493",
   "by": "rules"
+ },
+ "10249b3a054ea0dd": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33474",
+  "by": "rules"
+ },
+ "bd3d329a6734af3e": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33494",
+  "by": "rules"
  }
 }
