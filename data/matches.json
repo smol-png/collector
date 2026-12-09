@@ -560672,5 +560672,25 @@
   "market": "Other",
   "event": "e33162",
   "by": "rules"
+ },
+ "bfa7f452751a8e60": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33163",
+  "by": "rules"
+ },
+ "6b3c0a3cff021a81": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e30934",
+  "by": "rules"
  }
 }
