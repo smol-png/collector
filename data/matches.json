@@ -557929,5 +557929,63 @@
   "market": "Other",
   "event": "e33009",
   "by": "rules"
+ },
+ "db263115a5ff35d6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33010",
+  "by": "rules"
+ },
+ "31bc45b30871786d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33011",
+  "by": "rules"
+ },
+ "8460b85eb35a6d8c": {
+  "type": "explainer",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "13443fad0efeb9c5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e33012",
+  "by": "rules"
+ },
+ "0babec4df5559387": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32987",
+  "by": "rules"
+ },
+ "17bdc45bd3f65d1d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33013",
+  "by": "rules"
  }
 }
