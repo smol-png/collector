@@ -549774,5 +549774,43 @@
   "market": "Crypto",
   "event": "e32528",
   "by": "rules"
+ },
+ "d9bf50297df19eed": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32520",
+  "by": "rules"
+ },
+ "906e9afad3c9910e": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32529",
+  "by": "rules"
+ },
+ "5e1d02ff98819954": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32530",
+  "by": "rules"
+ },
+ "3375b9fcf07ef07f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29474",
+  "by": "rules"
  }
 }
