@@ -546696,5 +546696,27 @@
   "market": "Other",
   "event": "e32363",
   "by": "rules"
+ },
+ "93cef656f431bd35": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32364",
+  "by": "rules"
+ },
+ "a9b81fb415bdd593": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32365",
+  "by": "rules"
  }
 }
