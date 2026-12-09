@@ -566609,5 +566609,17 @@
   "market": "Macro",
   "event": "e33516",
   "by": "rules"
+ },
+ "6b1dc890bf7b0759": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33426",
+  "by": "rules"
  }
 }
