@@ -561307,5 +561307,52 @@
   "market": "Other",
   "event": "e33177",
   "by": "rules"
+ },
+ "e0cad546ee0b142f": {
+  "type": "live",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29670",
+  "by": "rules"
+ },
+ "362453459f303e20": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30462",
+  "by": "rules"
+ },
+ "2a4433add92feb58": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33198",
+  "by": "rules"
+ },
+ "baa64b739092e3bd": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33199",
+  "by": "rules"
+ },
+ "368baaf65f84cc89": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33200",
+  "by": "rules"
  }
 }
