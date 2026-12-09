@@ -550970,5 +550970,41 @@
   "market": "AI",
   "event": "e31027",
   "by": "rules"
+ },
+ "9c11988891dbacd8": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32578",
+  "by": "rules"
+ },
+ "19f980b434840865": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32607",
+  "by": "rules"
+ },
+ "88ff2aaf47676823": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32608",
+  "by": "rules"
+ },
+ "6295a56555ca4fb2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32609",
+  "by": "rules"
  }
 }
