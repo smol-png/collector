@@ -552984,5 +552984,26 @@
   "market": "Crypto",
   "event": "e29583",
   "by": "rules"
+ },
+ "8b2f5536ed794537": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32725",
+  "by": "rules"
+ },
+ "a94fa0438b6edd2b": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC",
+   "DOGE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32726",
+  "by": "rules"
  }
 }
