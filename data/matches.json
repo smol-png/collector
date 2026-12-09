@@ -548107,5 +548107,25 @@
   "market": "Macro",
   "event": "e29465",
   "by": "rules"
+ },
+ "4ee0ba10a2a3a352": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31484",
+  "by": "rules"
+ },
+ "fe07943a2afecfe3": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32442",
+  "by": "rules"
  }
 }
