@@ -563068,5 +563068,36 @@
   "market": "Other",
   "event": "e33313",
   "by": "rules"
+ },
+ "cc28483dbabfa72c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33314",
+  "by": "rules"
+ },
+ "2e14ac76c6129c59": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33300",
+  "by": "rules"
+ },
+ "bf8b02f3fdfc5267": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33315",
+  "by": "rules"
  }
 }
