@@ -559800,5 +559800,36 @@
   "market": "Stocks",
   "event": "e32915",
   "by": "rules"
+ },
+ "82a19cc3e1c8aa7f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33096",
+  "by": "rules"
+ },
+ "a575f36404c90046": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33111",
+  "by": "rules"
+ },
+ "a8ba30f3522b589b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33112",
+  "by": "rules"
  }
 }
