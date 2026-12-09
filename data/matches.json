@@ -562835,5 +562835,23 @@
   "market": "Crypto",
   "event": "e33294",
   "by": "rules"
+ },
+ "e3f61c6dbc65468b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33295",
+  "by": "rules"
+ },
+ "53f8e827920c082e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 10000.0,
+  "market": "Other",
+  "event": "e33296",
+  "by": "rules"
  }
 }
