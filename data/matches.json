@@ -562853,5 +562853,81 @@
   "market": "Other",
   "event": "e33296",
   "by": "rules"
+ },
+ "3825be2f44064dd6": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33297",
+  "by": "rules"
+ },
+ "c1aacb854443acb7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33298",
+  "by": "rules"
+ },
+ "ceb2ca312153118f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33299",
+  "by": "rules"
+ },
+ "0ff18db85c08ed68": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33245",
+  "by": "rules"
+ },
+ "e94ee21d4c6e1717": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33245",
+  "by": "rules"
+ },
+ "6707f03534459d9c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33300",
+  "by": "rules"
+ },
+ "ae8e9cad4557decf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33300",
+  "by": "rules"
+ },
+ "bee5d816ef851034": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33301",
+  "by": "rules"
  }
 }
