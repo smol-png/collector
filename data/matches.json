@@ -557629,5 +557629,43 @@
   "market": "Crypto",
   "event": "e32993",
   "by": "rules"
+ },
+ "d9074152a20f6651": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32994",
+  "by": "rules"
+ },
+ "8301f5a0f11adebc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32995",
+  "by": "rules"
+ },
+ "34016884f19503d7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30254",
+  "by": "rules"
+ },
+ "7bc643227f535e56": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30360",
+  "by": "rules"
  }
 }
