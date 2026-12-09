@@ -568137,5 +568137,25 @@
   "market": "AI",
   "event": "e33618",
   "by": "rules"
+ },
+ "62db44bee5667d26": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33619",
+  "by": "rules"
+ },
+ "b11775788a4026aa": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e33620",
+  "by": "rules"
  }
 }
