@@ -546931,5 +546931,34 @@
   "market": "Other",
   "event": "e32375",
   "by": "rules"
+ },
+ "aa6221a8fb656c5a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32376",
+  "by": "rules"
+ },
+ "89ec5b9c475db086": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32377",
+  "by": "rules"
+ },
+ "7d366282fc5e7696": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e32378",
+  "by": "rules"
  }
 }
