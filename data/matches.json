@@ -546580,5 +546580,16 @@
   "market": "AI",
   "event": "e32358",
   "by": "rules"
+ },
+ "90e960c626f981cf": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29662",
+  "by": "rules"
  }
 }
