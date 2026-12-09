@@ -555260,5 +555260,25 @@
   "market": "AI",
   "event": "e32854",
   "by": "rules"
+ },
+ "2bfba14873043146": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32855",
+  "by": "rules"
+ },
+ "f48ebb6100ee8768": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32836",
+  "by": "rules"
  }
 }
