@@ -562720,5 +562720,55 @@
   "market": "Stocks",
   "event": "e33287",
   "by": "rules"
+ },
+ "6e030039ea70e9cb": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33288",
+  "by": "rules"
+ },
+ "4def1c9b6b9be43d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31605",
+  "by": "rules"
+ },
+ "bcabdc121dca0129": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "COIN",
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33289",
+  "by": "rules"
+ },
+ "0ccc8fc89ac0c1eb": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32673",
+  "by": "rules"
+ },
+ "9ef6cea2b14a25e5": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33290",
+  "by": "rules"
  }
 }
