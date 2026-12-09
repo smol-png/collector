@@ -554805,5 +554805,25 @@
   "market": "Macro",
   "event": "e29465",
   "by": "rules"
+ },
+ "0a08b84d09889d03": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32835",
+  "by": "rules"
+ },
+ "b8632f4d12ff6e2a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 500.0,
+  "market": "Crypto",
+  "event": "e32269",
+  "by": "rules"
  }
 }
