@@ -552623,5 +552623,41 @@
   "market": "Stocks",
   "event": "e29952",
   "by": "rules"
+ },
+ "6761f54b99776d72": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "346cda2087508541": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "9072f8a8b7eecd89": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32704",
+  "by": "rules"
+ },
+ "bd38d2d41f13c601": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32705",
+  "by": "rules"
  }
 }
