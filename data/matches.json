@@ -551515,5 +551515,23 @@
   "market": "Stocks",
   "event": "e29708",
   "by": "rules"
+ },
+ "5fb5c8846fb28064": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32597",
+  "by": "rules"
+ },
+ "e0e31d4617b1525a": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 4400.0,
+  "market": "Other",
+  "event": "e32642",
+  "by": "rules"
  }
 }
