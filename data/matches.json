@@ -553317,5 +553317,45 @@
   "market": "Stocks",
   "event": "e30022",
   "by": "rules"
+ },
+ "394f4f1a717dba64": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32337",
+  "by": "rules"
+ },
+ "d2861c1ba66986b4": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e31401",
+  "by": "rules"
+ },
+ "a19572ef5174d7f2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32748",
+  "by": "rules"
+ },
+ "8c2ee22f176aa3a6": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29662",
+  "by": "rules"
  }
 }
