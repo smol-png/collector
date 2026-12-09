@@ -559237,5 +559237,25 @@
   "market": "Stocks",
   "event": "e31941",
   "by": "rules"
+ },
+ "e37e99e8cf3ebee1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32994",
+  "by": "rules"
+ },
+ "abd89df5521ae943": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33080",
+  "by": "rules"
  }
 }
