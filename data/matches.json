@@ -568251,5 +568251,36 @@
   "market": "Stocks",
   "event": "e33627",
   "by": "rules"
+ },
+ "96e3852e76229d71": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30182",
+  "by": "rules"
+ },
+ "1b253a1d95b47168": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33628",
+  "by": "rules"
+ },
+ "2c2af77e33109ea4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e33620",
+  "by": "rules"
  }
 }
