@@ -565053,5 +565053,43 @@
   "market": "Crypto",
   "event": "e33412",
   "by": "rules"
+ },
+ "dc471f151e3a95fe": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33438",
+  "by": "rules"
+ },
+ "ac87bc826d30ef7c": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33439",
+  "by": "rules"
+ },
+ "87fdfa0f67a29afb": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32552",
+  "by": "rules"
+ },
+ "38a29c9d6b599fba": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32552",
+  "by": "rules"
  }
 }
