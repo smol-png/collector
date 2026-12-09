@@ -559257,5 +559257,35 @@
   "market": "AI",
   "event": "e33080",
   "by": "rules"
+ },
+ "fe0b33f6e62b5c48": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33081",
+  "by": "rules"
+ },
+ "9296ac9b8dc23791": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33082",
+  "by": "rules"
+ },
+ "34fee9cbfa91b1e1": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e29389",
+  "by": "rules"
  }
 }
