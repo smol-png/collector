@@ -559605,5 +559605,23 @@
   "market": "AI",
   "event": "e33097",
   "by": "rules"
+ },
+ "73f1530181bd315f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32442",
+  "by": "rules"
+ },
+ "b92f0fe43b10323b": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33098",
+  "by": "rules"
  }
 }
