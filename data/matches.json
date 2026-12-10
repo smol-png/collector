@@ -575220,5 +575220,23 @@
   "market": "AI",
   "event": "e34029",
   "by": "rules"
+ },
+ "64d6e0eae60c91a4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34031",
+  "by": "rules"
+ },
+ "eaf1aa2eed9208a1": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 50000.0,
+  "market": "AI",
+  "event": "e34032",
+  "by": "rules"
  }
 }
