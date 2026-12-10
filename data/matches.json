@@ -581314,5 +581314,45 @@
   "market": "Other",
   "event": "e34394",
   "by": "rules"
+ },
+ "b0e48a4b4d175379": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29737",
+  "by": "rules"
+ },
+ "56143fc0fce43100": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34395",
+  "by": "rules"
+ },
+ "b5d8f865327557d2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30254",
+  "by": "rules"
+ },
+ "2b033ad3fc808b8d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e34396",
+  "by": "rules"
  }
 }
