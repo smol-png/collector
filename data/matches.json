@@ -591049,5 +591049,25 @@
   "market": "AI",
   "event": "e34945",
   "by": "rules"
+ },
+ "8ab67e2ab376ba46": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34946",
+  "by": "rules"
+ },
+ "062097062905d7ce": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 80.0,
+  "market": "Crypto",
+  "event": "e34947",
+  "by": "rules"
  }
 }
