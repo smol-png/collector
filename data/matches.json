@@ -583557,5 +583557,44 @@
   "market": "Macro",
   "event": "e34537",
   "by": "rules"
+ },
+ "259b9fc510c8dc6a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34434",
+  "by": "rules"
+ },
+ "229e7e204fcb8df7": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34538",
+  "by": "rules"
+ },
+ "67148eb03fa88c8a": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 25000.0,
+  "market": "AI",
+  "event": "e34100",
+  "by": "rules"
+ },
+ "9587f4de5262e7a9": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34520",
+  "by": "rules"
  }
 }
