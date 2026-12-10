@@ -588959,5 +588959,34 @@
   "market": "AI",
   "event": "e34829",
   "by": "rules"
+ },
+ "3fe12d05ee674111": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 100000000.0,
+  "market": "Other",
+  "event": "e34830",
+  "by": "rules"
+ },
+ "b0ee599544c075fd": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34831",
+  "by": "rules"
+ },
+ "ad7f0a98c277e7ab": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 10000.0,
+  "market": "Crypto",
+  "event": "e34832",
+  "by": "rules"
  }
 }
