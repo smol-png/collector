@@ -578464,5 +578464,74 @@
   "market": "Other",
   "event": "e34226",
   "by": "rules"
+ },
+ "9f07b5d4af4c0c0c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34227",
+  "by": "rules"
+ },
+ "070c64f7422bde14": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34228",
+  "by": "rules"
+ },
+ "fbad3e75f2f5a68a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34229",
+  "by": "rules"
+ },
+ "1c87ecc0dc463b30": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34230",
+  "by": "rules"
+ },
+ "e234d257cb1e8093": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN",
+   "SOL",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34231",
+  "by": "rules"
+ },
+ "69fca3dbb95dabb8": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e34232",
+  "by": "rules"
+ },
+ "cb86d07ac6386cf3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34233",
+  "by": "rules"
  }
 }
