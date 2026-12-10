@@ -580698,5 +580698,52 @@
   "market": "Macro",
   "event": "e34357",
   "by": "rules"
+ },
+ "83fd24477efdd2d7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e29561",
+  "by": "rules"
+ },
+ "92c25ccd59fdd66c": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32556",
+  "by": "rules"
+ },
+ "a0422844af5547ad": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34358",
+  "by": "rules"
+ },
+ "2cbda7c96b60321d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34287",
+  "by": "rules"
+ },
+ "40c57188314453f1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e34359",
+  "by": "rules"
  }
 }
