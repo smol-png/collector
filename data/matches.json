@@ -591746,5 +591746,25 @@
   "market": "Other",
   "event": "e34964",
   "by": "rules"
+ },
+ "95e6e2a09cb81e5e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34986",
+  "by": "rules"
+ },
+ "212aedc1aa45db1b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e26975",
+  "by": "rules"
  }
 }
