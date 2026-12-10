@@ -571142,5 +571142,41 @@
   "market": "Crypto",
   "event": "e33799",
   "by": "rules"
+ },
+ "f3a66db89c6a0e4b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33800",
+  "by": "rules"
+ },
+ "33516456f1165c5a": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33801",
+  "by": "rules"
+ },
+ "079260fd948f583f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33802",
+  "by": "rules"
+ },
+ "5f4dd5b12ca39c77": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33803",
+  "by": "rules"
  }
 }
