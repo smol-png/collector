@@ -592923,5 +592923,52 @@
   "market": "AI",
   "event": "e32462",
   "by": "rules"
+ },
+ "e011e15ec1edb0d6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35056",
+  "by": "rules"
+ },
+ "0a2974eca90e5239": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35057",
+  "by": "rules"
+ },
+ "1ee91c282bfd8c72": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35058",
+  "by": "rules"
+ },
+ "dc557df63d5da1fc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35059",
+  "by": "rules"
+ },
+ "5e72b9df770badbb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35060",
+  "by": "rules"
  }
 }
