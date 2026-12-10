@@ -578232,5 +578232,27 @@
   "market": "AI",
   "event": "e34217",
   "by": "rules"
+ },
+ "ce44d5dbb43c2679": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e31079",
+  "by": "rules"
+ },
+ "b8e2dd7b596d598f": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32562",
+  "by": "rules"
  }
 }
