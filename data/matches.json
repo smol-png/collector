@@ -576497,5 +576497,160 @@
   "market": "Stocks",
   "event": "e29872",
   "by": "rules"
+ },
+ "0af7c0128d9a3098": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29716",
+  "by": "rules"
+ },
+ "1453320158e43a10": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29760",
+  "by": "rules"
+ },
+ "b88205a8a42ad444": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34104",
+  "by": "rules"
+ },
+ "b75427a0a32b1ec6": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34105",
+  "by": "rules"
+ },
+ "ba8e5fde0eb0e841": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34106",
+  "by": "rules"
+ },
+ "14bced3ade7a67a0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34107",
+  "by": "rules"
+ },
+ "4d9f66c835f00939": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32699",
+  "by": "rules"
+ },
+ "5df28497ce305fb5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29822",
+  "by": "rules"
+ },
+ "fba6784dc8d4d334": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 250000.0,
+  "market": "Stocks",
+  "event": "e34108",
+  "by": "rules"
+ },
+ "0a69ecb11a1e7ecc": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 250000.0,
+  "market": "Stocks",
+  "event": "e34108",
+  "by": "rules"
+ },
+ "e16a75a5192deebe": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34109",
+  "by": "rules"
+ },
+ "66b8312b0dd6d628": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34109",
+  "by": "rules"
+ },
+ "b1270e62fc9dc682": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34110",
+  "by": "rules"
+ },
+ "6cd2047b3ea38554": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34111",
+  "by": "rules"
+ },
+ "ddbe8da13e809789": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34112",
+  "by": "rules"
+ },
+ "03312d9bd97ea36e": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32398",
+  "by": "rules"
+ },
+ "e3a293ff6ed5cffd": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e29131",
+  "by": "rules"
  }
 }
