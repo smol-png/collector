@@ -588879,5 +588879,45 @@
   "market": "Stocks",
   "event": "e34826",
   "by": "rules"
+ },
+ "ce95b746a6684222": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34229",
+  "by": "rules"
+ },
+ "c1520d4c917f08cf": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33855",
+  "by": "rules"
+ },
+ "b742d551a0f43ef0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34819",
+  "by": "rules"
+ },
+ "62a0f98d9e07338f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33545",
+  "by": "rules"
  }
 }
