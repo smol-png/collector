@@ -589511,5 +589511,32 @@
   "market": "Other",
   "event": "e33648",
   "by": "rules"
+ },
+ "f38e6b05faf9fccc": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e34860",
+  "by": "rules"
+ },
+ "dee126fa7612b8ef": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34861",
+  "by": "rules"
+ },
+ "5d575dd35a8a4444": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34862",
+  "by": "rules"
  }
 }
