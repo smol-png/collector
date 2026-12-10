@@ -577126,5 +577126,25 @@
   "market": "AI",
   "event": "e34145",
   "by": "rules"
+ },
+ "86a948cedca9c10b": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34146",
+  "by": "rules"
+ },
+ "0a5b78b0ec14a5be": {
+  "type": "live",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e29670",
+  "by": "rules"
  }
 }
