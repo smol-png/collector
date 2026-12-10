@@ -591938,5 +591938,25 @@
   "market": "Other",
   "event": "e34999",
   "by": "rules"
+ },
+ "9964df6f28167d36": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35000",
+  "by": "rules"
+ },
+ "b5cd5cba109548f7": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34307",
+  "by": "rules"
  }
 }
