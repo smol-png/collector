@@ -589538,5 +589538,25 @@
   "market": "Other",
   "event": "e34862",
   "by": "rules"
+ },
+ "0984325eaab8ad1d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34377",
+  "by": "rules"
+ },
+ "c87cbf453b101d94": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e26975",
+  "by": "rules"
  }
 }
