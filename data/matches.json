@@ -585411,5 +585411,27 @@
   "market": "Stocks",
   "event": "e34619",
   "by": "rules"
+ },
+ "00e10ba35165d959": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34628",
+  "by": "rules"
+ },
+ "642ad5d0b057acf5": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34629",
+  "by": "rules"
  }
 }
