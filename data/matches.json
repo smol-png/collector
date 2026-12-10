@@ -573431,5 +573431,36 @@
   "market": "Macro",
   "event": "e33919",
   "by": "rules"
+ },
+ "98b11768e606214b": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33914",
+  "by": "rules"
+ },
+ "a47d5aaa85a3bb34": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33914",
+  "by": "rules"
+ },
+ "a7577f82d3c4779c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33920",
+  "by": "rules"
  }
 }
