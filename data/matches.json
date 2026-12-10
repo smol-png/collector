@@ -571763,5 +571763,16 @@
   "market": "Stocks",
   "event": "e33838",
   "by": "rules"
+ },
+ "e20483ba058647ca": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33647",
+  "by": "rules"
  }
 }
