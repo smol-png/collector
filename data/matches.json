@@ -589163,5 +589163,34 @@
   "market": "Stocks",
   "event": "e34844",
   "by": "rules"
+ },
+ "9bc32c99b416dbc5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34840",
+  "by": "rules"
+ },
+ "e5766b35245deb96": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34845",
+  "by": "rules"
+ },
+ "a95608e8bd2b71de": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33584",
+  "by": "rules"
  }
 }
