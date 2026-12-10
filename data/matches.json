@@ -581621,5 +581621,25 @@
   "market": "Crypto",
   "event": "e31864",
   "by": "rules"
+ },
+ "089b57ad41295688": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33647",
+  "by": "rules"
+ },
+ "37477e8915e29e08": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34420",
+  "by": "rules"
  }
 }
