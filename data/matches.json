@@ -571250,5 +571250,16 @@
   "market": "Macro",
   "event": "e29465",
   "by": "rules"
+ },
+ "4fb8616ba69188ce": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33810",
+  "by": "rules"
  }
 }
