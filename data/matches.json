@@ -591213,5 +591213,119 @@
   "market": "AI",
   "event": "e34957",
   "by": "rules"
+ },
+ "38e0229a06f966f5": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34958",
+  "by": "rules"
+ },
+ "f46fe8cc509ac805": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34959",
+  "by": "rules"
+ },
+ "3e865c29b3655fa8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34960",
+  "by": "rules"
+ },
+ "c8f393917d3d98d8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34960",
+  "by": "rules"
+ },
+ "4ebb705f865a52ad": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29972",
+  "by": "rules"
+ },
+ "d55ac3cface3e16f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34961",
+  "by": "rules"
+ },
+ "5db5b05f43324e0d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e29908",
+  "by": "rules"
+ },
+ "6545e09ff55618c3": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34962",
+  "by": "rules"
+ },
+ "517258973ac5b95a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34813",
+  "by": "rules"
+ },
+ "e9ada99839927434": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e32872",
+  "by": "rules"
+ },
+ "02e2d41abbd4c0ef": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e34494",
+  "by": "rules"
+ },
+ "003791411500afce": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34962",
+  "by": "rules"
  }
 }
