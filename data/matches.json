@@ -584786,5 +584786,34 @@
   "market": "Crypto",
   "event": "e32571",
   "by": "rules"
+ },
+ "8d219c59ba3f3051": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": 11000.0,
+  "market": "AI",
+  "event": "e34319",
+  "by": "rules"
+ },
+ "26f3bf243717f219": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34478",
+  "by": "rules"
+ },
+ "e28e996db731d98e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34594",
+  "by": "rules"
  }
 }
