@@ -584918,5 +584918,43 @@
   "market": "Stocks",
   "event": "e34600",
   "by": "rules"
+ },
+ "28b17afbcb46d359": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": 500.0,
+  "market": "Other",
+  "event": "e34601",
+  "by": "rules"
+ },
+ "4a95e88bd3624316": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 30000.0,
+  "market": "Other",
+  "event": "e34598",
+  "by": "rules"
+ },
+ "66e1b89e74482989": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34602",
+  "by": "rules"
+ },
+ "d9a625cd56751596": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30372",
+  "by": "rules"
  }
 }
