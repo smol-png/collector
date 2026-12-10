@@ -593342,5 +593342,23 @@
   "market": "Macro",
   "event": "e35080",
   "by": "rules"
+ },
+ "2a7f491b0eb2057a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e35081",
+  "by": "rules"
+ },
+ "b0b955281d4b13fa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35082",
+  "by": "rules"
  }
 }
