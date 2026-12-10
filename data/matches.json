@@ -589237,5 +589237,52 @@
   "market": "Other",
   "event": "e34848",
   "by": "rules"
+ },
+ "7c66db531a8badaa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34849",
+  "by": "rules"
+ },
+ "3f7494d5a01a9ba1": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34526",
+  "by": "rules"
+ },
+ "0f97914766bf433f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34850",
+  "by": "rules"
+ },
+ "1aedebd3af7c1d79": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33910",
+  "by": "rules"
+ },
+ "5240d62352158a0f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34566",
+  "by": "rules"
  }
 }
