@@ -583140,5 +583140,36 @@
   "market": "Other",
   "event": "e32760",
   "by": "rules"
+ },
+ "dab10f3c94d40d78": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e32949",
+  "by": "rules"
+ },
+ "722ecd536bedccf7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34513",
+  "by": "rules"
+ },
+ "ef58266be9ac61d5": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e29389",
+  "by": "rules"
  }
 }
