@@ -573545,5 +573545,52 @@
   "market": "Macro",
   "event": "e33927",
   "by": "rules"
+ },
+ "20b4c5428fac9f78": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33776",
+  "by": "rules"
+ },
+ "8fdf843ba522f02a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 30.9,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "4f6becfd4525f424": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.13,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
+ },
+ "d9d1263eb9bbc8ae": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e32641",
+  "by": "rules"
+ },
+ "993650a1be5e4c3d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33927",
+  "by": "rules"
  }
 }
