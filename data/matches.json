@@ -589060,5 +589060,25 @@
   "market": "Macro",
   "event": "e34551",
   "by": "rules"
+ },
+ "ee020d78b26907c7": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 952000.0,
+  "market": "Stocks",
+  "event": "e34836",
+  "by": "rules"
+ },
+ "32d9056c26ac50ff": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34837",
+  "by": "rules"
  }
 }
