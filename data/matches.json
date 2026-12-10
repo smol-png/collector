@@ -588342,5 +588342,25 @@
   "market": "AI",
   "event": "e34799",
   "by": "rules"
+ },
+ "16a7a7864f54a4f2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33399",
+  "by": "rules"
+ },
+ "e43f75127a2a3f6b": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34520",
+  "by": "rules"
  }
 }
