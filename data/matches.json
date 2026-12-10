@@ -591833,5 +591833,25 @@
   "market": "Stocks",
   "event": "e34992",
   "by": "rules"
+ },
+ "1e2c6016d65b23b4": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34993",
+  "by": "rules"
+ },
+ "3a0e7ca055a6a91b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34994",
+  "by": "rules"
  }
 }
