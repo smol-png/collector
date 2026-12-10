@@ -588712,5 +588712,36 @@
   "market": "AI",
   "event": "e34788",
   "by": "rules"
+ },
+ "ed5ccc86b5b63915": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e34526",
+  "by": "rules"
+ },
+ "7575934c6931ac3c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34816",
+  "by": "rules"
+ },
+ "53dc4fa6f9e25e29": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34817",
+  "by": "rules"
  }
 }
