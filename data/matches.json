@@ -574862,5 +574862,34 @@
   "market": "Other",
   "event": "e34008",
   "by": "rules"
+ },
+ "a3d1201828dbeb6d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33656",
+  "by": "rules"
+ },
+ "21eb5c635735443b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29852",
+  "by": "rules"
+ },
+ "6ab29914ba07137e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34009",
+  "by": "rules"
  }
 }
