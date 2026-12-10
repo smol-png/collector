@@ -574385,5 +574385,25 @@
   "market": "AI",
   "event": "e33965",
   "by": "rules"
+ },
+ "60fd1f79eb99a4c7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33755",
+  "by": "rules"
+ },
+ "e720af032564cc41": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33977",
+  "by": "rules"
  }
 }
