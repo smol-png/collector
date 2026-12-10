@@ -591596,5 +591596,25 @@
   "market": "AI",
   "event": "e26975",
   "by": "rules"
+ },
+ "4a569c381b9c8580": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34977",
+  "by": "rules"
+ },
+ "5fa275350dd6cfa5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34948",
+  "by": "rules"
  }
 }
