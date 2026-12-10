@@ -586728,5 +586728,25 @@
   "market": "Crypto",
   "event": "e34708",
   "by": "rules"
+ },
+ "040fc6a5c16aab60": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34344",
+  "by": "rules"
+ },
+ "49d31992a7af8867": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34287",
+  "by": "rules"
  }
 }
