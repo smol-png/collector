@@ -586679,5 +586679,54 @@
   "market": "Stocks",
   "event": "e34703",
   "by": "rules"
+ },
+ "7d36e65e71020141": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34704",
+  "by": "rules"
+ },
+ "7062e44cffdd8dd5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 7.5,
+  "market": "Other",
+  "event": "e34705",
+  "by": "rules"
+ },
+ "6020fe2df5bbd167": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34706",
+  "by": "rules"
+ },
+ "59195195a9047174": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34707",
+  "by": "rules"
+ },
+ "42454e702f138dc7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34708",
+  "by": "rules"
  }
 }
