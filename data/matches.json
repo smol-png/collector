@@ -575057,5 +575057,45 @@
   "market": "Other",
   "event": "e34019",
   "by": "rules"
+ },
+ "51dc7275dfb59f0e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33592",
+  "by": "rules"
+ },
+ "79b5bb7876d4f160": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e33696",
+  "by": "rules"
+ },
+ "d31d8f6b32ed2ace": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e33620",
+  "by": "rules"
+ },
+ "8ade1d928e047746": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e33842",
+  "by": "rules"
  }
 }
