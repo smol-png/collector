@@ -584815,5 +584815,25 @@
   "market": "AI",
   "event": "e34594",
   "by": "rules"
+ },
+ "3ad8346be32e5bad": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e34475",
+  "by": "rules"
+ },
+ "46c3b2d16affbb19": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34595",
+  "by": "rules"
  }
 }
