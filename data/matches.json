@@ -588919,5 +588919,45 @@
   "market": "Crypto",
   "event": "e33545",
   "by": "rules"
+ },
+ "4304c46db1732e3b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34827",
+  "by": "rules"
+ },
+ "391e1988f7f27878": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e34526",
+  "by": "rules"
+ },
+ "8b56f7e6c5b75261": {
+  "type": "explainer",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34828",
+  "by": "rules"
+ },
+ "cf4e8e2c1348e93c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34829",
+  "by": "rules"
  }
 }
