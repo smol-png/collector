@@ -577350,5 +577350,16 @@
   "market": "Other",
   "event": "e34158",
   "by": "rules"
+ },
+ "4c06383ababae090": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e31401",
+  "by": "rules"
  }
 }
