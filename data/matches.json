@@ -574479,5 +574479,25 @@
   "market": "AI",
   "event": "e33981",
   "by": "rules"
+ },
+ "004bf0fce60131f1": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33981",
+  "by": "rules"
+ },
+ "db56e01a97e0bc02": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e33982",
+  "by": "rules"
  }
 }
