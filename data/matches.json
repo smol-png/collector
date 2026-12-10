@@ -583722,5 +583722,52 @@
   "market": "AI",
   "event": "e34548",
   "by": "rules"
+ },
+ "21e6c25697cc49fa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34549",
+  "by": "rules"
+ },
+ "ef993b60ff820a55": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34550",
+  "by": "rules"
+ },
+ "0dcf33cd1b74db0c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e32838",
+  "by": "rules"
+ },
+ "0d0cb337146bfff6": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e34551",
+  "by": "rules"
+ },
+ "91c48ae69468f5c8": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e31035",
+  "by": "rules"
  }
 }
