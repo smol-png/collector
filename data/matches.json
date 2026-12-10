@@ -582498,5 +582498,55 @@
   "market": "AI",
   "event": "e34470",
   "by": "rules"
+ },
+ "7f6f75b70a99c396": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e33081",
+  "by": "rules"
+ },
+ "32731213efbf32dc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": 20.0,
+  "market": "AI",
+  "event": "e34471",
+  "by": "rules"
+ },
+ "302f8a829b28ce9d": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34472",
+  "by": "rules"
+ },
+ "fa28689317649070": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34473",
+  "by": "rules"
+ },
+ "a63783012d5c8e21": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e33382",
+  "by": "rules"
  }
 }
