@@ -591994,5 +591994,109 @@
   "market": "Other",
   "event": "e32760",
   "by": "rules"
+ },
+ "03d765759788d941": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e30050",
+  "by": "rules"
+ },
+ "46eca0adf94fd90d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "acaf22ad0f6f414a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35003",
+  "by": "rules"
+ },
+ "735903ed0802be58": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34434",
+  "by": "rules"
+ },
+ "1ef8339400c0955b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": 8500.0,
+  "market": "Macro",
+  "event": "e35004",
+  "by": "rules"
+ },
+ "584a2772c54a5e9a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "c48b6fb892afa6b2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35005",
+  "by": "rules"
+ },
+ "82289eca279a1f95": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "ede020000ba108d6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "aec950284e0819f4": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34163",
+  "by": "rules"
+ },
+ "b3d12e50f2624c97": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34263",
+  "by": "rules"
  }
 }
