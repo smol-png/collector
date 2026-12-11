@@ -609752,5 +609752,43 @@
   "market": "Other",
   "event": "e36066",
   "by": "rules"
+ },
+ "7e29ea73f08ffda6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36067",
+  "by": "rules"
+ },
+ "305618e5935e90db": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36064",
+  "by": "rules"
+ },
+ "504f51ddfa004fb3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36068",
+  "by": "rules"
+ },
+ "582cb0507f1f5675": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35593",
+  "by": "rules"
  }
 }
