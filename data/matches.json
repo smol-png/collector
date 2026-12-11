@@ -612314,5 +612314,25 @@
   "market": "Other",
   "event": "e36212",
   "by": "rules"
+ },
+ "8c467a132a8c8627": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36000",
+  "by": "rules"
+ },
+ "1dbf635109a4e245": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34229",
+  "by": "rules"
  }
 }
