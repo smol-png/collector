@@ -602876,5 +602876,25 @@
   "market": "Macro",
   "event": "e35668",
   "by": "rules"
+ },
+ "7604d0a6712d6c97": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 133.0,
+  "market": "Crypto",
+  "event": "e35669",
+  "by": "rules"
+ },
+ "d48d6fd8d0da719c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35670",
+  "by": "rules"
  }
 }
