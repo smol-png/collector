@@ -599541,5 +599541,16 @@
   "market": "AI",
   "event": "e35458",
   "by": "rules"
+ },
+ "b6ebc3757a964fd3": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e29389",
+  "by": "rules"
  }
 }
