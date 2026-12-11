@@ -610891,5 +610891,34 @@
   "market": "Other",
   "event": "e30448",
   "by": "rules"
+ },
+ "1b375e5cd4adf076": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36125",
+  "by": "rules"
+ },
+ "74ac14216dc2047b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36126",
+  "by": "rules"
+ },
+ "31e0fa80cef970ba": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": 1000000.0,
+  "market": "Crypto",
+  "event": "e36127",
+  "by": "rules"
  }
 }
