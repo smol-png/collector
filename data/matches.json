@@ -614357,5 +614357,64 @@
   "market": "Other",
   "event": "e36336",
   "by": "rules"
+ },
+ "a0154f0759103723": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 15.0,
+  "market": "Stocks",
+  "event": "e33000",
+  "by": "rules"
+ },
+ "0964ca1a1c2de0d0": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34888",
+  "by": "rules"
+ },
+ "3a6bc76ef4e7cc0a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36337",
+  "by": "rules"
+ },
+ "5220d72354390dc0": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36338",
+  "by": "rules"
+ },
+ "b800c2029ce94348": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29446",
+  "by": "rules"
+ },
+ "34ef133177531dea": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e29872",
+  "by": "rules"
  }
 }
