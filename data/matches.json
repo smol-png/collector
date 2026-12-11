@@ -614636,5 +614636,43 @@
   "market": "Other",
   "event": "e36064",
   "by": "rules"
+ },
+ "dd33aa5ce126a36f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36301",
+  "by": "rules"
+ },
+ "cd9312d2bcbcb15e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36273",
+  "by": "rules"
+ },
+ "25a5ad570e0f2eff": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36167",
+  "by": "rules"
+ },
+ "738af86240dbfc10": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e30372",
+  "by": "rules"
  }
 }
