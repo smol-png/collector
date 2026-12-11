@@ -602342,5 +602342,34 @@
   "market": "Stocks",
   "event": "e35630",
   "by": "rules"
+ },
+ "ad08807a0bef95a4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35631",
+  "by": "rules"
+ },
+ "be772ce175201eed": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35632",
+  "by": "rules"
+ },
+ "30e359e64923a5d6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e35633",
+  "by": "rules"
  }
 }
