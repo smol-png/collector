@@ -608855,5 +608855,25 @@
   "market": "Stocks",
   "event": "e35780",
   "by": "rules"
+ },
+ "c77afc94e1c7e774": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e35927",
+  "by": "rules"
+ },
+ "74e62f8f503c9619": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36014",
+  "by": "rules"
  }
 }
