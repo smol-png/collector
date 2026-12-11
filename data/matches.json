@@ -605608,5 +605608,72 @@
   "market": "Stocks",
   "event": "e35186",
   "by": "rules"
+ },
+ "154e201c42ccfb9a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e35840",
+  "by": "rules"
+ },
+ "acd9a2dc68dfa775": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35841",
+  "by": "rules"
+ },
+ "7424541e66ad4928": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35842",
+  "by": "rules"
+ },
+ "4c95ae0e5286acbb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 50.0,
+  "market": "Other",
+  "event": "e35843",
+  "by": "rules"
+ },
+ "aced32f8fb5c5c7b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35844",
+  "by": "rules"
+ },
+ "f36bc5a9585d46bc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35845",
+  "by": "rules"
+ },
+ "62acb7a29b5c2bca": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e29389",
+  "by": "rules"
  }
 }
