@@ -611845,5 +611845,25 @@
   "market": "AI",
   "event": "e34673",
   "by": "rules"
+ },
+ "2e094d10edc2b474": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36183",
+  "by": "rules"
+ },
+ "1d1c2828565d3c03": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 1400.0,
+  "market": "Other",
+  "event": "e35491",
+  "by": "rules"
  }
 }
