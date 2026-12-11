@@ -596326,5 +596326,35 @@
   "market": "Other",
   "event": "e35267",
   "by": "rules"
+ },
+ "b0d1bb06b48e2354": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35268",
+  "by": "rules"
+ },
+ "b0f09884ee5ce7c3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35269",
+  "by": "rules"
+ },
+ "82d813fa4157c596": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34103",
+  "by": "rules"
  }
 }
