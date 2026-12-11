@@ -608514,5 +608514,27 @@
   "market": "AI",
   "event": "e36001",
   "by": "rules"
+ },
+ "9a492558ab3cf3dc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36002",
+  "by": "rules"
+ },
+ "b5b0a475e45f1a12": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36003",
+  "by": "rules"
  }
 }
