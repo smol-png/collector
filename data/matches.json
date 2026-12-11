@@ -609604,5 +609604,52 @@
   "market": "Other",
   "event": "e36054",
   "by": "rules"
+ },
+ "867b80a9d831f764": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": 4.0,
+  "market": "Crypto",
+  "event": "e36055",
+  "by": "rules"
+ },
+ "12d0dc412a9be324": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36056",
+  "by": "rules"
+ },
+ "4fc35dbbf0db3059": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e36057",
+  "by": "rules"
+ },
+ "7d31a7a4799096db": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36058",
+  "by": "rules"
+ },
+ "d769decaa3b51bda": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35653",
+  "by": "rules"
  }
 }
