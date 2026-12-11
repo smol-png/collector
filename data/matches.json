@@ -608128,5 +608128,25 @@
   "market": "Stocks",
   "event": "e35975",
   "by": "rules"
+ },
+ "13a199a4d6e4a58b": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35980",
+  "by": "rules"
+ },
+ "963b027f555e68d2": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 320.0,
+  "market": "Other",
+  "event": "e35981",
+  "by": "rules"
  }
 }
