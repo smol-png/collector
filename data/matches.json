@@ -594982,5 +594982,34 @@
   "market": "Other",
   "event": "e35185",
   "by": "rules"
+ },
+ "045e563b12f28645": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34786",
+  "by": "rules"
+ },
+ "34f47e8f7c5c6f91": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e31963",
+  "by": "rules"
+ },
+ "2264b955d5ccf755": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35186",
+  "by": "rules"
  }
 }
