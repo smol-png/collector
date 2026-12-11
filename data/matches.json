@@ -601465,5 +601465,49 @@
   "market": "Crypto",
   "event": "e35574",
   "by": "rules"
+ },
+ "5e833a3fc11aa93b": {
+  "type": "live",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e35575",
+  "by": "rules"
+ },
+ "fba8dfd3692662c9": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35576",
+  "by": "rules"
+ },
+ "474d249d6684cde1": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35576",
+  "by": "rules"
+ },
+ "6063aefce0030a54": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34616",
+  "by": "rules"
  }
 }
