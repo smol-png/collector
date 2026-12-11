@@ -596938,5 +596938,32 @@
   "market": "Stocks",
   "event": "e29737",
   "by": "rules"
+ },
+ "9f683250a96f64bf": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35087",
+  "by": "rules"
+ },
+ "7b26ff50b1d2184a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35302",
+  "by": "rules"
+ },
+ "da639dd352b0cdc5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35303",
+  "by": "rules"
  }
 }
