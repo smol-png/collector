@@ -609544,5 +609544,16 @@
   "market": "Other",
   "event": "e31834",
   "by": "rules"
+ },
+ "bb02756e48ca43ed": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36052",
+  "by": "rules"
  }
 }
