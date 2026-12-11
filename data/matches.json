@@ -595110,5 +595110,54 @@
   "market": "Other",
   "event": "e35195",
   "by": "rules"
+ },
+ "3f2e5b69a333d5e6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35196",
+  "by": "rules"
+ },
+ "db1b140fdfa4eabb": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e35197",
+  "by": "rules"
+ },
+ "85c08bd6b33cdb47": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35198",
+  "by": "rules"
+ },
+ "45b54bc88059c858": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35199",
+  "by": "rules"
+ },
+ "0818ad9179a421da": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35200",
+  "by": "rules"
  }
 }
