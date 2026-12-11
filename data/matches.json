@@ -609586,5 +609586,23 @@
   "market": "Stocks",
   "event": "e36053",
   "by": "rules"
+ },
+ "4460e4ce747a6fbf": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30408",
+  "by": "rules"
+ },
+ "85ee8356f900df9b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36054",
+  "by": "rules"
  }
 }
