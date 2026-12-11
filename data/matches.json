@@ -598670,5 +598670,25 @@
   "market": "Other",
   "event": "e31035",
   "by": "rules"
+ },
+ "f533f3a830e8ef80": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35405",
+  "by": "rules"
+ },
+ "479dddecc8f8ca6c": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e35406",
+  "by": "rules"
  }
 }
