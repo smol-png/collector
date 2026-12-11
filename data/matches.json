@@ -611385,5 +611385,34 @@
   "market": "AI",
   "event": "e36156",
   "by": "rules"
+ },
+ "ede9a7d2def15fe1": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35305",
+  "by": "rules"
+ },
+ "066ccba32fe30a24": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34141",
+  "by": "rules"
+ },
+ "0e5b27e556030989": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36157",
+  "by": "rules"
  }
 }
