@@ -607412,5 +607412,23 @@
   "market": "Stocks",
   "event": "e35593",
   "by": "rules"
+ },
+ "f698c12fae19c130": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35934",
+  "by": "rules"
+ },
+ "80bb96b1d3f5f6f0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 2000.0,
+  "market": "AI",
+  "event": "e35401",
+  "by": "rules"
  }
 }
