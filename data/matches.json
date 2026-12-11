@@ -605841,5 +605841,43 @@
   "market": "Stocks",
   "event": "e29872",
   "by": "rules"
+ },
+ "8aa586a32834a394": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35857",
+  "by": "rules"
+ },
+ "e0dceaa53797ce42": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e23478",
+  "by": "rules"
+ },
+ "7752970b3a50a761": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35858",
+  "by": "rules"
+ },
+ "5960a9dcf1efd3e8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35305",
+  "by": "rules"
  }
 }
