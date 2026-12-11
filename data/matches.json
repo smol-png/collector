@@ -609555,5 +609555,36 @@
   "market": "AI",
   "event": "e36052",
   "by": "rules"
+ },
+ "cbfdc3d49c0c4e50": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36052",
+  "by": "rules"
+ },
+ "c49071f07e0b2536": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35653",
+  "by": "rules"
+ },
+ "2b8817949f2d6402": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36053",
+  "by": "rules"
  }
 }
