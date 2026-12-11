@@ -599128,5 +599128,34 @@
   "market": "Macro",
   "event": "e35431",
   "by": "rules"
+ },
+ "046f837f5be3a833": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34520",
+  "by": "rules"
+ },
+ "5da5fa9f7221cac0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e35432",
+  "by": "rules"
+ },
+ "2ed125584801d07b": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34915",
+  "by": "rules"
  }
 }
