@@ -605711,5 +605711,34 @@
   "market": "Other",
   "event": "e35849",
   "by": "rules"
+ },
+ "e8ba027f24819aef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35235",
+  "by": "rules"
+ },
+ "90daf0d6ea2bcd98": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32138",
+  "by": "rules"
+ },
+ "ad12f9a82bcb65eb": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35850",
+  "by": "rules"
  }
 }
