@@ -610436,5 +610436,68 @@
   "market": "AI",
   "event": "e36101",
   "by": "rules"
+ },
+ "5dc958a868861ff6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36102",
+  "by": "rules"
+ },
+ "302c4410ee4217d4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36078",
+  "by": "rules"
+ },
+ "345be47e66b29fa4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 4000000.0,
+  "market": "AI",
+  "event": "e36103",
+  "by": "rules"
+ },
+ "0203484963e41462": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e34767",
+  "by": "rules"
+ },
+ "c3cf5dcf416dbdd7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36104",
+  "by": "rules"
+ },
+ "5722132a356e5d62": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 30000.0,
+  "market": "Other",
+  "event": "e34598",
+  "by": "rules"
+ },
+ "5156ec79e511883a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 250000.0,
+  "market": "Stocks",
+  "event": "e34108",
+  "by": "rules"
  }
 }
