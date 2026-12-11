@@ -611816,5 +611816,34 @@
   "market": "Stocks",
   "event": "e36180",
   "by": "rules"
+ },
+ "dcc3de2f41df3100": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36181",
+  "by": "rules"
+ },
+ "2300e47907e0ad32": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36182",
+  "by": "rules"
+ },
+ "e6281774620cf7b4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e34673",
+  "by": "rules"
  }
 }
