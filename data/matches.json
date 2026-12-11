@@ -610398,5 +610398,43 @@
   "market": "Other",
   "event": "e36098",
   "by": "rules"
+ },
+ "2f273fbcce19bce4": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e29465",
+  "by": "rules"
+ },
+ "6b0f4053116240d0": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36099",
+  "by": "rules"
+ },
+ "15936ef0a2b83ccf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36100",
+  "by": "rules"
+ },
+ "fe3c05a3849a1761": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36101",
+  "by": "rules"
  }
 }
