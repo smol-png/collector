@@ -604970,5 +604970,43 @@
   "market": "Other",
   "event": "e35800",
   "by": "rules"
+ },
+ "baee3fadfa6598da": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35716",
+  "by": "rules"
+ },
+ "7f96d322f4b0cfa8": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e34735",
+  "by": "rules"
+ },
+ "91a0df9a68ceffc0": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35801",
+  "by": "rules"
+ },
+ "0e6e97f5777252d9": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35802",
+  "by": "rules"
  }
 }
