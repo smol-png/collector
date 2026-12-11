@@ -597601,5 +597601,25 @@
   "market": "Other",
   "event": "e35353",
   "by": "rules"
+ },
+ "3c5921027a04e03f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35354",
+  "by": "rules"
+ },
+ "564f9e2625d48ead": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e35355",
+  "by": "rules"
  }
 }
