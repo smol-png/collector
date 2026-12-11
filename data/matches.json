@@ -614081,5 +614081,34 @@
   "market": "AI",
   "event": "e36318",
   "by": "rules"
+ },
+ "11c68007c6c010fa": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e36319",
+  "by": "rules"
+ },
+ "2bc7503a0ff99e86": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36226",
+  "by": "rules"
+ },
+ "e2faf5c09294d068": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e35398",
+  "by": "rules"
  }
 }
