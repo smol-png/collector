@@ -612065,5 +612065,27 @@
   "market": "Stocks",
   "event": "e17187",
   "by": "rules"
+ },
+ "f41c95624e342e83": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35304",
+  "by": "rules"
+ },
+ "4a1d5ba7f054a4f8": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36195",
+  "by": "rules"
  }
 }
