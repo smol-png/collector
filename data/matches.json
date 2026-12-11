@@ -605546,5 +605546,25 @@
   "market": "Other",
   "event": "e35837",
   "by": "rules"
+ },
+ "246d0c4ea2824ecc": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35838",
+  "by": "rules"
+ },
+ "9059782e8f638b6d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35799",
+  "by": "rules"
  }
 }
