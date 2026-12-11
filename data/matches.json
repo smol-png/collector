@@ -613326,5 +613326,39 @@
   "market": "Stocks",
   "event": "e36270",
   "by": "rules"
+ },
+ "1ad9219e9e14fdec": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35767",
+  "by": "rules"
+ },
+ "ab6ab288eb17ae7a": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36271",
+  "by": "rules"
+ },
+ "8367d6590f099da7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e34434",
+  "by": "rules"
  }
 }
