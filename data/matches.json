@@ -610100,5 +610100,43 @@
   "market": "Other",
   "event": "e30448",
   "by": "rules"
+ },
+ "651e421d28a7f0e1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36082",
+  "by": "rules"
+ },
+ "2035964b43dc2cb5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36082",
+  "by": "rules"
+ },
+ "f47abf77264319a4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36083",
+  "by": "rules"
+ },
+ "7a33bb8c29506a82": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e35374",
+  "by": "rules"
  }
 }
