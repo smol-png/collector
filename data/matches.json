@@ -598861,5 +598861,135 @@
   "market": "Stocks",
   "event": "e35413",
   "by": "rules"
+ },
+ "e85ab54ecff69cf4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "c6c8e67374510a32": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e29971",
+  "by": "rules"
+ },
+ "55e236307cc07873": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35415",
+  "by": "rules"
+ },
+ "d1fcc73e80c80f7d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e32623",
+  "by": "rules"
+ },
+ "56f8496fec0229a2": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e35416",
+  "by": "rules"
+ },
+ "9ac88001e4a7679d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35417",
+  "by": "rules"
+ },
+ "fe10826279ef901c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35417",
+  "by": "rules"
+ },
+ "6793036f136658f9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35418",
+  "by": "rules"
+ },
+ "5951ae21d6b4877e": {
+  "type": "analysis",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35419",
+  "by": "rules"
+ },
+ "c425924fd5e07a52": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35414",
+  "by": "rules"
+ },
+ "fb879483ec308c70": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35414",
+  "by": "rules"
+ },
+ "c036231808a08e36": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35420",
+  "by": "rules"
+ },
+ "4024334462cf8f55": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35420",
+  "by": "rules"
+ },
+ "0c95e4eca62b300f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35421",
+  "by": "rules"
  }
 }
