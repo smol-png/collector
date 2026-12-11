@@ -613252,5 +613252,34 @@
   "market": "Other",
   "event": "e36264",
   "by": "rules"
+ },
+ "019f3b48b20c2e2b": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36265",
+  "by": "rules"
+ },
+ "1da7eb5e89e12ca8": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36263",
+  "by": "rules"
+ },
+ "5e5e0a196cc84b23": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36226",
+  "by": "rules"
  }
 }
