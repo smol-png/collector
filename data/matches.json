@@ -609021,5 +609021,34 @@
   "market": "Other",
   "event": "e29685",
   "by": "rules"
+ },
+ "479cb582d3c60009": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35718",
+  "by": "rules"
+ },
+ "11ce6498d2a6f613": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36022",
+  "by": "rules"
+ },
+ "a104cee063c7d4f0": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36023",
+  "by": "rules"
  }
 }
