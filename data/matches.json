@@ -611104,5 +611104,34 @@
   "market": "Stocks",
   "event": "e36141",
   "by": "rules"
+ },
+ "438bd9c8400cf8b6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36142",
+  "by": "rules"
+ },
+ "380387885eca8aff": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36143",
+  "by": "rules"
+ },
+ "67117caf119cf56b": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36144",
+  "by": "rules"
  }
 }
