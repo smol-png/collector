@@ -613003,5 +613003,34 @@
   "market": "Other",
   "event": "e36249",
   "by": "rules"
+ },
+ "a28d4d0a59c00c21": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36250",
+  "by": "rules"
+ },
+ "a3a4292ac6114336": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36249",
+  "by": "rules"
+ },
+ "7c094a9d02cb70c6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36251",
+  "by": "rules"
  }
 }
