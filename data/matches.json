@@ -604410,5 +604410,72 @@
   "market": "Stocks",
   "event": "e35756",
   "by": "rules"
+ },
+ "8af7e4e1c40199ee": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34948",
+  "by": "rules"
+ },
+ "dfc606430bf3e5a3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35053",
+  "by": "rules"
+ },
+ "b15bc9f8f3019898": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35757",
+  "by": "rules"
+ },
+ "b1701efe32787b84": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35758",
+  "by": "rules"
+ },
+ "3696455677378d4d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35759",
+  "by": "rules"
+ },
+ "d14de2dfb5945b62": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35760",
+  "by": "rules"
+ },
+ "0bf4f2f764735266": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35761",
+  "by": "rules"
  }
 }
