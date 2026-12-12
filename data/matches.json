@@ -616072,5 +616072,43 @@
   "market": "Crypto",
   "event": "e36442",
   "by": "rules"
+ },
+ "6eba4c2a78a4e38a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36443",
+  "by": "rules"
+ },
+ "cf39988c6c1fac48": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.24,
+  "market": "Stocks",
+  "event": "e36444",
+  "by": "rules"
+ },
+ "2a162c4945a9815f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e36445",
+  "by": "rules"
+ },
+ "63e13e81112a00e0": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 2.39,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
  }
 }
