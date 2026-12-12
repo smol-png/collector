@@ -618506,5 +618506,34 @@
   "market": "Macro",
   "event": "e36608",
   "by": "rules"
+ },
+ "aa9607024b66fb86": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36609",
+  "by": "rules"
+ },
+ "fa52facd93b80805": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36610",
+  "by": "rules"
+ },
+ "e2d62a4cc69ac115": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36611",
+  "by": "rules"
  }
 }
