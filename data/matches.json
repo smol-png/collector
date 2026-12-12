@@ -618780,5 +618780,43 @@
   "market": "Macro",
   "event": "e36629",
   "by": "rules"
+ },
+ "e0b6ac06f7f3fccb": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36626",
+  "by": "rules"
+ },
+ "5089ce6f224ab284": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e36625",
+  "by": "rules"
+ },
+ "f94737c1674a831c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36630",
+  "by": "rules"
+ },
+ "72054ab4c3758915": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36631",
+  "by": "rules"
  }
 }
