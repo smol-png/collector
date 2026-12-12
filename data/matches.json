@@ -620351,5 +620351,25 @@
   "market": "Other",
   "event": "e36734",
   "by": "rules"
+ },
+ "14b636c2dd7ebffa": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36256",
+  "by": "rules"
+ },
+ "96f0a971a182d36c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": 5.2,
+  "market": "Crypto",
+  "event": "e36735",
+  "by": "rules"
  }
 }
