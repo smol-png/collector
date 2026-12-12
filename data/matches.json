@@ -621610,5 +621610,32 @@
   "market": "Crypto",
   "event": "e36820",
   "by": "rules"
+ },
+ "63d4009235ff31c2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36821",
+  "by": "rules"
+ },
+ "dc94c11907750b08": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.47,
+  "market": "Stocks",
+  "event": "e36822",
+  "by": "rules"
+ },
+ "2209a95f361e33e1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36823",
+  "by": "rules"
  }
 }
