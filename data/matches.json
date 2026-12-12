@@ -616958,5 +616958,16 @@
   "market": "Stocks",
   "event": "e32188",
   "by": "rules"
+ },
+ "a3ca8c6022732e78": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36143",
+  "by": "rules"
  }
 }
