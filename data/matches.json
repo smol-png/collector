@@ -615616,5 +615616,25 @@
   "market": "Other",
   "event": "e36345",
   "by": "rules"
+ },
+ "f4cbf3c11db1244c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36416",
+  "by": "rules"
+ },
+ "9b695da35b771a74": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36417",
+  "by": "rules"
  }
 }
