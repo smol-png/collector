@@ -617196,5 +617196,25 @@
   "market": "Other",
   "event": "e36505",
   "by": "rules"
+ },
+ "198469d915c5e168": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 527.0,
+  "market": "Crypto",
+  "event": "e36506",
+  "by": "rules"
+ },
+ "0249e594ca0dce77": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36495",
+  "by": "rules"
  }
 }
