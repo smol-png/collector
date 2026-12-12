@@ -619413,5 +619413,25 @@
   "market": "Macro",
   "event": "e35919",
   "by": "rules"
+ },
+ "f8723cc00a2fbf50": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36675",
+  "by": "rules"
+ },
+ "9ce9dc7d123572cb": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e29389",
+  "by": "rules"
  }
 }
