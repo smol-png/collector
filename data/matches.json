@@ -619532,5 +619532,45 @@
   "market": "Other",
   "event": "e36683",
   "by": "rules"
+ },
+ "c79c55908e85abbc": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36684",
+  "by": "rules"
+ },
+ "4b3dfbe50a8be542": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36685",
+  "by": "rules"
+ },
+ "e00e54d26e34c8e4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36426",
+  "by": "rules"
+ },
+ "3d52c17ceb46a318": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36686",
+  "by": "rules"
  }
 }
