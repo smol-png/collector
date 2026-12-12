@@ -618145,5 +618145,43 @@
   "market": "Other",
   "event": "e36577",
   "by": "rules"
+ },
+ "c837d672742897e1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e36578",
+  "by": "rules"
+ },
+ "33640a908e2ecfd2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36577",
+  "by": "rules"
+ },
+ "657dd566530cf9ee": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36579",
+  "by": "rules"
+ },
+ "0f8c68a6e65c5372": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.04,
+  "market": "Stocks",
+  "event": "e36580",
+  "by": "rules"
  }
 }
