@@ -617999,5 +617999,34 @@
   "market": "Other",
   "event": "e36563",
   "by": "rules"
+ },
+ "bd5ac95a74b845c3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36564",
+  "by": "rules"
+ },
+ "a7a7fe3aadab1b21": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36565",
+  "by": "rules"
+ },
+ "194cebae65ecab99": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e36566",
+  "by": "rules"
  }
 }
