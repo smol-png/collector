@@ -618697,5 +618697,52 @@
   "market": "Other",
   "event": "e36621",
   "by": "rules"
+ },
+ "8962bfd5455ed003": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e36622",
+  "by": "rules"
+ },
+ "32b672a6397cc45f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36623",
+  "by": "rules"
+ },
+ "be229e4ac93480e8": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e36624",
+  "by": "rules"
+ },
+ "49a5cf9eda479b4d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e36625",
+  "by": "rules"
+ },
+ "e7e31b7aba5400e1": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36626",
+  "by": "rules"
  }
 }
