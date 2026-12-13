@@ -626613,5 +626613,25 @@
   "market": "Other",
   "event": "e37179",
   "by": "rules"
+ },
+ "9d3222c4d9ad652f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37180",
+  "by": "rules"
+ },
+ "83066202f8c92a43": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37148",
+  "by": "rules"
  }
 }
