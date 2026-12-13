@@ -625359,5 +625359,25 @@
   "market": "Stocks",
   "event": "e37084",
   "by": "rules"
+ },
+ "37ef145862a636c0": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36937",
+  "by": "rules"
+ },
+ "4796efb13d5e96a1": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37085",
+  "by": "rules"
  }
 }
