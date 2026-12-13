@@ -627657,5 +627657,23 @@
   "market": "Other",
   "event": "e37254",
   "by": "rules"
+ },
+ "b4be707f6e25dd3e": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e37250",
+  "by": "rules"
+ },
+ "0419573ebe639d24": {
+  "type": "live",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37255",
+  "by": "rules"
  }
 }
