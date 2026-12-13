@@ -627466,5 +627466,32 @@
   "market": "Other",
   "event": "e36910",
   "by": "rules"
+ },
+ "5595c5b23c19858c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 200000.0,
+  "market": "AI",
+  "event": "e37241",
+  "by": "rules"
+ },
+ "d546fd80304e0ed5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35605",
+  "by": "rules"
+ },
+ "3bed60ef7f4d73a3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37242",
+  "by": "rules"
  }
 }
