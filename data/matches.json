@@ -623591,5 +623591,36 @@
   "market": "Crypto",
   "event": "e36951",
   "by": "rules"
+ },
+ "c0342d6af0713f7b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30269",
+  "by": "rules"
+ },
+ "b582144b211bfbb9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e30269",
+  "by": "rules"
+ },
+ "65522014fb457230": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.29,
+  "market": "Stocks",
+  "event": "e36598",
+  "by": "rules"
  }
 }
