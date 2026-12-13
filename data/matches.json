@@ -627565,5 +627565,25 @@
   "market": "Other",
   "event": "e37247",
   "by": "rules"
+ },
+ "9801a886072af652": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37248",
+  "by": "rules"
+ },
+ "e7b237d601f3815e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37249",
+  "by": "rules"
  }
 }
