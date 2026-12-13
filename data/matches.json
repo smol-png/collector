@@ -623340,5 +623340,16 @@
   "market": "AI",
   "event": "e36930",
   "by": "rules"
+ },
+ "5747aac3d67555dc": {
+  "type": "explainer",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 2000.0,
+  "market": "Crypto",
+  "event": "e33959",
+  "by": "rules"
  }
 }
