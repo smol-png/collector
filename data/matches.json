@@ -622954,5 +622954,52 @@
   "market": "Other",
   "event": "e36908",
   "by": "rules"
+ },
+ "f9d5ef007905efdc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": 10000.0,
+  "market": "Crypto",
+  "event": "e36909",
+  "by": "rules"
+ },
+ "291ad36c621f21f2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36898",
+  "by": "rules"
+ },
+ "ff29de295bbc4123": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36900",
+  "by": "rules"
+ },
+ "adf7c48c13541194": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36910",
+  "by": "rules"
+ },
+ "fa1fa40d0faeb54d": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36906",
+  "by": "rules"
  }
 }
