@@ -625444,5 +625444,36 @@
   "market": "Other",
   "event": "e37092",
   "by": "rules"
+ },
+ "9a5ea26d129f06ed": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37093",
+  "by": "rules"
+ },
+ "ccfe27a1942180cb": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37093",
+  "by": "rules"
+ },
+ "4daceb3ba35012ef": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e37088",
+  "by": "rules"
  }
 }
