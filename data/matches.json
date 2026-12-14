@@ -641229,5 +641229,65 @@
   "market": "AI",
   "event": "e38096",
   "by": "rules"
+ },
+ "7bc8b3ac78611dab": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38096",
+  "by": "rules"
+ },
+ "ec93cde371e00739": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38097",
+  "by": "rules"
+ },
+ "170f56250059962a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38098",
+  "by": "rules"
+ },
+ "8d46aabd204ca8f4": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38099",
+  "by": "rules"
+ },
+ "1710c78c8540aca1": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38096",
+  "by": "rules"
+ },
+ "dcde19954033ec15": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38067",
+  "by": "rules"
  }
 }
