@@ -643446,5 +643446,32 @@
   "market": "Crypto",
   "event": "e38219",
   "by": "rules"
+ },
+ "a830ea35e800e5c0": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Macro",
+  "event": "e38220",
+  "by": "rules"
+ },
+ "cb8309398eff14b4": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38160",
+  "by": "rules"
+ },
+ "1ff4814cc2dacace": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38221",
+  "by": "rules"
  }
 }
