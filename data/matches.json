@@ -645049,5 +645049,83 @@
   "market": "Stocks",
   "event": "e38307",
   "by": "rules"
+ },
+ "249d805b797ec0b9": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38308",
+  "by": "rules"
+ },
+ "32777227932bd097": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38272",
+  "by": "rules"
+ },
+ "cd30f188b1c9fe50": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35605",
+  "by": "rules"
+ },
+ "69ef79e9c21dc134": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38305",
+  "by": "rules"
+ },
+ "a81a77924029bd5c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38306",
+  "by": "rules"
+ },
+ "e30481f2468dc2e2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37260",
+  "by": "rules"
+ },
+ "61db0d2c0654d034": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL",
+   "GOOGL",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38307",
+  "by": "rules"
+ },
+ "aa0ffbd0ee227e19": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e37956",
+  "by": "rules"
  }
 }
