@@ -639718,5 +639718,25 @@
   "market": "Other",
   "event": "e38004",
   "by": "rules"
+ },
+ "c3fc78d908965034": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37954",
+  "by": "rules"
+ },
+ "fb1ae610c7f05726": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37927",
+  "by": "rules"
  }
 }
