@@ -637171,5 +637171,57 @@
   "market": "Other",
   "event": "e37859",
   "by": "rules"
+ },
+ "1186eb60592763f9": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37322",
+  "by": "rules"
+ },
+ "88240ef4f691e03f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37860",
+  "by": "rules"
+ },
+ "7ba6d810b9afc768": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BNB"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37861",
+  "by": "rules"
+ },
+ "3a0e9bed551f5609": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "AMZN",
+   "META",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37862",
+  "by": "rules"
+ },
+ "d5d6bece01ecab4b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37863",
+  "by": "rules"
  }
 }
