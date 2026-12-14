@@ -640775,5 +640775,34 @@
   "market": "Crypto",
   "event": "e37388",
   "by": "rules"
+ },
+ "56a003f545014797": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38065",
+  "by": "rules"
+ },
+ "512aeff7bfed7fe3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38066",
+  "by": "rules"
+ },
+ "8245a40b82d16e46": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38067",
+  "by": "rules"
  }
 }
