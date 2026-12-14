@@ -632306,5 +632306,26 @@
   "market": "Other",
   "event": "e37115",
   "by": "rules"
+ },
+ "b475417878c671af": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37536",
+  "by": "rules"
+ },
+ "eddbb1843548626b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37537",
+  "by": "rules"
  }
 }
