@@ -631201,5 +631201,52 @@
   "market": "Other",
   "event": "e37231",
   "by": "rules"
+ },
+ "c04c57c6e391e50a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37446",
+  "by": "rules"
+ },
+ "59b9085408bf287e": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37472",
+  "by": "rules"
+ },
+ "b88a6e2cbfa7b2f1": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e37472",
+  "by": "rules"
+ },
+ "3b7119b5d9c5084f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37473",
+  "by": "rules"
+ },
+ "9c59ab21ab49dccf": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37474",
+  "by": "rules"
  }
 }
