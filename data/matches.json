@@ -633532,5 +633532,25 @@
   "market": "Crypto",
   "event": "e37610",
   "by": "rules"
+ },
+ "8246656f9eb1554f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37450",
+  "by": "rules"
+ },
+ "2d4bdc4b975792f6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37356",
+  "by": "rules"
  }
 }
