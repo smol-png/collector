@@ -643816,5 +643816,25 @@
   "market": "Other",
   "event": "e38244",
   "by": "rules"
+ },
+ "1b0801c2be0462d1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 465.0,
+  "market": "Other",
+  "event": "e38245",
+  "by": "rules"
+ },
+ "69edb7ad426cf735": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38166",
+  "by": "rules"
  }
 }
