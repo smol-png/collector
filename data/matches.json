@@ -646442,5 +646442,34 @@
   "market": "Other",
   "event": "e38392",
   "by": "rules"
+ },
+ "d07dd663b1502044": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38393",
+  "by": "rules"
+ },
+ "f82edfd3b9a76d55": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38157",
+  "by": "rules"
+ },
+ "5534652aa02821fa": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38394",
+  "by": "rules"
  }
 }
