@@ -630766,5 +630766,25 @@
   "market": "Stocks",
   "event": "e37450",
   "by": "rules"
+ },
+ "78f60edaa6dd6823": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37450",
+  "by": "rules"
+ },
+ "0df53105cfbec891": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36267",
+  "by": "rules"
  }
 }
