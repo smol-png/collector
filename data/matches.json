@@ -642827,5 +642827,43 @@
   "market": "Other",
   "event": "e38179",
   "by": "rules"
+ },
+ "094377671136cab0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37751",
+  "by": "rules"
+ },
+ "e5e4c2984dc6fef2": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38180",
+  "by": "rules"
+ },
+ "2afdc746b43deb18": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38141",
+  "by": "rules"
+ },
+ "43d9441ebc0f9210": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38166",
+  "by": "rules"
  }
 }
