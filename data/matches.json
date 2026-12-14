@@ -634050,5 +634050,25 @@
   "market": "Macro",
   "event": "e37646",
   "by": "rules"
+ },
+ "6a32388d8e75bfff": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 3600.0,
+  "market": "Other",
+  "event": "e37267",
+  "by": "rules"
+ },
+ "8c904a1233ebedbc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 4000.0,
+  "market": "Stocks",
+  "event": "e37647",
+  "by": "rules"
  }
 }
