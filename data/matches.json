@@ -644258,5 +644258,16 @@
   "market": "Macro",
   "event": "e38267",
   "by": "rules"
+ },
+ "bb6c3d0d64945de4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38210",
+  "by": "rules"
  }
 }
