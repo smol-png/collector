@@ -643341,5 +643341,25 @@
   "market": "Crypto",
   "event": "e38209",
   "by": "rules"
+ },
+ "b64b75b78b7278a1": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38210",
+  "by": "rules"
+ },
+ "6744cd2a5b31e857": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38211",
+  "by": "rules"
  }
 }
