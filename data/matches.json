@@ -644392,5 +644392,43 @@
   "market": "Other",
   "event": "e37938",
   "by": "rules"
+ },
+ "2ef17a1bdad3765a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38274",
+  "by": "rules"
+ },
+ "5ebb25431464b915": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38275",
+  "by": "rules"
+ },
+ "81bdcbb050bcb718": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38276",
+  "by": "rules"
+ },
+ "8a50a1ae9df67808": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37474",
+  "by": "rules"
  }
 }
