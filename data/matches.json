@@ -643473,5 +643473,45 @@
   "market": "Other",
   "event": "e38221",
   "by": "rules"
+ },
+ "99a7a21aa6e28b67": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38222",
+  "by": "rules"
+ },
+ "83de0c7900f99151": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38223",
+  "by": "rules"
+ },
+ "0f461f11870e6d96": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38224",
+  "by": "rules"
+ },
+ "1450dda03eaca348": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 935.0,
+  "market": "AI",
+  "event": "e38225",
+  "by": "rules"
  }
 }
