@@ -643361,5 +643361,25 @@
   "market": "AI",
   "event": "e38211",
   "by": "rules"
+ },
+ "fcc6e54fae737439": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38212",
+  "by": "rules"
+ },
+ "fe3de8fbf6b00016": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 3000000.0,
+  "market": "Stocks",
+  "event": "e38213",
+  "by": "rules"
  }
 }
