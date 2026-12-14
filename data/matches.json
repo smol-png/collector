@@ -643997,5 +643997,27 @@
   "market": "Macro",
   "event": "e38255",
   "by": "rules"
+ },
+ "fdc72723fd549845": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38256",
+  "by": "rules"
+ },
+ "5b510121f86babd9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38257",
+  "by": "rules"
  }
 }
