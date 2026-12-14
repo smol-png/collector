@@ -644960,5 +644960,94 @@
   "market": "Other",
   "event": "e38302",
   "by": "rules"
+ },
+ "17b3c16bfacb95e0": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38294",
+  "by": "rules"
+ },
+ "5bdfa5aa17c63c92": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38303",
+  "by": "rules"
+ },
+ "a33751f850058d04": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38304",
+  "by": "rules"
+ },
+ "ecfb8923bbff60ca": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e38228",
+  "by": "rules"
+ },
+ "1ff991dff1e12998": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38272",
+  "by": "rules"
+ },
+ "8f75d34cac1de03c": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38305",
+  "by": "rules"
+ },
+ "4215fa542e00319b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38306",
+  "by": "rules"
+ },
+ "e339c24eaddb9069": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37260",
+  "by": "rules"
+ },
+ "c75cec6bc9ccdf14": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL",
+   "GOOGL",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38307",
+  "by": "rules"
  }
 }
