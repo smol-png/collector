@@ -636537,5 +636537,25 @@
   "market": "Stocks",
   "event": "e37813",
   "by": "rules"
+ },
+ "ea15de7560cfa1ab": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37814",
+  "by": "rules"
+ },
+ "e3d22b4c309cc7bc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37815",
+  "by": "rules"
  }
 }
