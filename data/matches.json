@@ -636486,5 +636486,16 @@
   "market": "Stocks",
   "event": "e37615",
   "by": "rules"
+ },
+ "a97c491943eda71b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37180",
+  "by": "rules"
  }
 }
