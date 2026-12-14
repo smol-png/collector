@@ -634719,5 +634719,34 @@
   "market": "Stocks",
   "event": "e37689",
   "by": "rules"
+ },
+ "fcc66c84d48b768c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37689",
+  "by": "rules"
+ },
+ "9d8ea7285623d468": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35605",
+  "by": "rules"
+ },
+ "51740855f6563756": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37615",
+  "by": "rules"
  }
 }
