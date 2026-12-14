@@ -634216,5 +634216,43 @@
   "market": "Macro",
   "event": "e37653",
   "by": "rules"
+ },
+ "4813b32a38e4a7e0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37450",
+  "by": "rules"
+ },
+ "d43ec1675de9f0b8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37654",
+  "by": "rules"
+ },
+ "1488d0c2abfa44f0": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": 1500.0,
+  "market": "Other",
+  "event": "e37655",
+  "by": "rules"
+ },
+ "75ff86af7d603610": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37635",
+  "by": "rules"
  }
 }
