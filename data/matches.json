@@ -630142,5 +630142,70 @@
   "market": "Stocks",
   "event": "e37298",
   "by": "rules"
+ },
+ "227d8047c61f4fe0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.55,
+  "market": "Stocks",
+  "event": "e37415",
+  "by": "rules"
+ },
+ "8de75c67e1253827": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37416",
+  "by": "rules"
+ },
+ "ede778ae6a2d6e8e": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37416",
+  "by": "rules"
+ },
+ "1ce49a1d7928605b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "2b3ee191b336b5b7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37298",
+  "by": "rules"
+ },
+ "7560b5acc51513f0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37417",
+  "by": "rules"
+ },
+ "93ed696b14b4b41f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37418",
+  "by": "rules"
  }
 }
