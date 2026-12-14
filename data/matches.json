@@ -632186,5 +632186,17 @@
   "market": "Other",
   "event": "e37517",
   "by": "rules"
+ },
+ "a18d2223a6c84dac": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37532",
+  "by": "rules"
  }
 }
