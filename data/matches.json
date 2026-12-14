@@ -633503,5 +633503,34 @@
   "market": "Crypto",
   "event": "e33959",
   "by": "rules"
+ },
+ "705f8daf0c6485a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37606",
+  "by": "rules"
+ },
+ "d66c9184d5ef8e4e": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37609",
+  "by": "rules"
+ },
+ "d98641d2126e117c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37610",
+  "by": "rules"
  }
 }
