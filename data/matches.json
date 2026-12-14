@@ -636800,5 +636800,35 @@
   "market": "Other",
   "event": "e37834",
   "by": "rules"
+ },
+ "7db3d785d2876139": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37835",
+  "by": "rules"
+ },
+ "3fe2b2e4f30717f9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37831",
+  "by": "rules"
+ },
+ "fc78d1d6d7872458": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 24.0,
+  "market": "Crypto",
+  "event": "e37198",
+  "by": "rules"
  }
 }
