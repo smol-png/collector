@@ -637745,5 +637745,34 @@
   "market": "Other",
   "event": "e37892",
   "by": "rules"
+ },
+ "ff3b14f6442d11a8": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37893",
+  "by": "rules"
+ },
+ "6daa0d879823c3f6": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 500.0,
+  "market": "Stocks",
+  "event": "e37894",
+  "by": "rules"
+ },
+ "2bbedbb2f22ac5dd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37895",
+  "by": "rules"
  }
 }
