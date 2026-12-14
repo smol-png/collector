@@ -639305,5 +639305,65 @@
   "market": "Stocks",
   "event": "e37707",
   "by": "rules"
+ },
+ "3f5fd78d8ad2bbc9": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37981",
+  "by": "rules"
+ },
+ "c3d5861a38033b6f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 60.0,
+  "market": "Stocks",
+  "event": "e37982",
+  "by": "rules"
+ },
+ "2606e9d14a5997d2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37983",
+  "by": "rules"
+ },
+ "eb53972248151d0b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e37984",
+  "by": "rules"
+ },
+ "d38198e8f7f4f463": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37985",
+  "by": "rules"
+ },
+ "f4bd0ff13b0942f7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37986",
+  "by": "rules"
  }
 }
