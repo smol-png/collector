@@ -645369,5 +645369,128 @@
   "market": "Other",
   "event": "e38325",
   "by": "rules"
+ },
+ "d54080fcbe148d5c": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38326",
+  "by": "rules"
+ },
+ "abc24965b9d88fdf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38327",
+  "by": "rules"
+ },
+ "35cae159d63b6365": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e37428",
+  "by": "rules"
+ },
+ "a37e5e2ebc9f6d0f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e38319",
+  "by": "rules"
+ },
+ "c3398b7da3d7a373": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38210",
+  "by": "rules"
+ },
+ "7a69becd8f8f6401": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38210",
+  "by": "rules"
+ },
+ "c7e7ff2ce771bfa8": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38319",
+  "by": "rules"
+ },
+ "667740d772df1804": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38319",
+  "by": "rules"
+ },
+ "5e6ff8e0abecbdf0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38328",
+  "by": "rules"
+ },
+ "24c6daccae109fdf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38329",
+  "by": "rules"
+ },
+ "8b898dcc19230fd6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38330",
+  "by": "rules"
+ },
+ "e401eb41a279281e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 8600.0,
+  "market": "AI",
+  "event": "e38331",
+  "by": "rules"
+ },
+ "9d5f061789376cc4": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38332",
+  "by": "rules"
  }
 }
