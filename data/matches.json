@@ -637258,5 +637258,37 @@
   "market": "Crypto",
   "event": "e33959",
   "by": "rules"
+ },
+ "44c960a692d127d0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37865",
+  "by": "rules"
+ },
+ "8a3ea3686bb6793c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37866",
+  "by": "rules"
+ },
+ "a99e86c36d643016": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "AMZN",
+   "META",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37862",
+  "by": "rules"
  }
 }
