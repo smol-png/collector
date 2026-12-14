@@ -637223,5 +637223,40 @@
   "market": "Other",
   "event": "e37863",
   "by": "rules"
+ },
+ "ebd810fdf88ed85f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 5000.0,
+  "market": "Crypto",
+  "event": "e37864",
+  "by": "rules"
+ },
+ "ac49acb6bc088168": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37536",
+  "by": "rules"
+ },
+ "8da65ec451ade41f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e33959",
+  "by": "rules"
  }
 }
