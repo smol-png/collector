@@ -639365,5 +639365,26 @@
   "market": "Crypto",
   "event": "e37986",
   "by": "rules"
+ },
+ "ae21267f118d5455": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e37581",
+  "by": "rules"
+ },
+ "2b0ce0e808a13c55": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e37864",
+  "by": "rules"
  }
 }
