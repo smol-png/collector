@@ -639021,5 +639021,34 @@
   "market": "AI",
   "event": "e37155",
   "by": "rules"
+ },
+ "1bbf44a4161ae6c4": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37944",
+  "by": "rules"
+ },
+ "8569d75f8156e63d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37967",
+  "by": "rules"
+ },
+ "689510b9142ab4af": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37968",
+  "by": "rules"
  }
 }
