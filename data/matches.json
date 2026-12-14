@@ -647757,5 +647757,34 @@
   "market": "Stocks",
   "event": "e37255",
   "by": "rules"
+ },
+ "56cddedd84e30465": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36887",
+  "by": "rules"
+ },
+ "3a6e9955d5ccf0d8": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38111",
+  "by": "rules"
+ },
+ "0f325a4bb7d32a4b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e38404",
+  "by": "rules"
  }
 }
