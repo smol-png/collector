@@ -634699,5 +634699,25 @@
   "market": "Crypto",
   "event": "e37688",
   "by": "rules"
+ },
+ "c450050d2c5a783e": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37070",
+  "by": "rules"
+ },
+ "dd0617b8a73d1757": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37689",
+  "by": "rules"
  }
 }
