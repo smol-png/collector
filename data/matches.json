@@ -641105,5 +641105,25 @@
   "market": "Other",
   "event": "e38088",
   "by": "rules"
+ },
+ "0427394a14a008ee": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e38089",
+  "by": "rules"
+ },
+ "c397c82526d85fe4": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38090",
+  "by": "rules"
  }
 }
