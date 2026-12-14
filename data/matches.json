@@ -647804,5 +647804,25 @@
   "market": "Crypto",
   "event": "e38471",
   "by": "rules"
+ },
+ "35c8a946ad30aacb": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38133",
+  "by": "rules"
+ },
+ "bcc31a1247fb8eae": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38472",
+  "by": "rules"
  }
 }
