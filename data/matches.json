@@ -644801,5 +644801,25 @@
   "market": "AI",
   "event": "e38295",
   "by": "rules"
+ },
+ "fa94c4736def9f5a": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38296",
+  "by": "rules"
+ },
+ "689e1caf6b6532a3": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 35000.0,
+  "market": "Stocks",
+  "event": "e38297",
+  "by": "rules"
  }
 }
