@@ -641563,5 +641563,34 @@
   "market": "Other",
   "event": "e38108",
   "by": "rules"
+ },
+ "27c8158e4d58aa7f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38109",
+  "by": "rules"
+ },
+ "c0a2dabc32f1e04f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38110",
+  "by": "rules"
+ },
+ "3f4a1c5134b3303c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38096",
+  "by": "rules"
  }
 }
