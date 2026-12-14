@@ -631592,5 +631592,128 @@
   "market": "Other",
   "event": "e37200",
   "by": "rules"
+ },
+ "86cc81e847cb6c30": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37497",
+  "by": "rules"
+ },
+ "62b7333c1711ee37": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37498",
+  "by": "rules"
+ },
+ "38c7d2fd2dfc8f98": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37499",
+  "by": "rules"
+ },
+ "21768fe1f9de2a07": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37428",
+  "by": "rules"
+ },
+ "37d4b17cad09e7a1": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37482",
+  "by": "rules"
+ },
+ "477d821b1c0e28d4": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e37500",
+  "by": "rules"
+ },
+ "f7985788711d49c8": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e37428",
+  "by": "rules"
+ },
+ "4a81c87042c1671f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 13.1,
+  "market": "Stocks",
+  "event": "e37501",
+  "by": "rules"
+ },
+ "64fd35e89d52d706": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 2.7,
+  "market": "Stocks",
+  "event": "e37214",
+  "by": "rules"
+ },
+ "3128085f070396a2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "AI",
+  "event": "e37428",
+  "by": "rules"
+ },
+ "1658e335694c82ea": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37450",
+  "by": "rules"
+ },
+ "650f2d87bd38a8bb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37450",
+  "by": "rules"
+ },
+ "62f0bcb470f54807": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 571.0,
+  "market": "Crypto",
+  "event": "e37502",
+  "by": "rules"
  }
 }
