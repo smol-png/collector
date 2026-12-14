@@ -641197,5 +641197,37 @@
   "market": "Stocks",
   "event": "e38070",
   "by": "rules"
+ },
+ "87dc1b1d77b5ccc5": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 8.2,
+  "market": "AI",
+  "event": "e38095",
+  "by": "rules"
+ },
+ "b3b21c9a6a82a1d8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38096",
+  "by": "rules"
+ },
+ "b5c56c466617b8bd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38096",
+  "by": "rules"
  }
 }
