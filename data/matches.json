@@ -644781,5 +644781,25 @@
   "market": "Other",
   "event": "e38293",
   "by": "rules"
+ },
+ "18d766541d36d0f2": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38294",
+  "by": "rules"
+ },
+ "31c35cda5261dec2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38295",
+  "by": "rules"
  }
 }
