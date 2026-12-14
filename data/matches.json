@@ -637837,5 +637837,134 @@
   "market": "Crypto",
   "event": "e37901",
   "by": "rules"
+ },
+ "dd6f9c2bcb9c8404": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37902",
+  "by": "rules"
+ },
+ "7e09c5045c838543": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37903",
+  "by": "rules"
+ },
+ "01ef73376e49dce5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37904",
+  "by": "rules"
+ },
+ "bfd26c589fbd1e3d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.04,
+  "market": "Stocks",
+  "event": "e32603",
+  "by": "rules"
+ },
+ "846fa36dc179b654": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e23571",
+  "by": "rules"
+ },
+ "8de5a232f94d8973": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 1900.0,
+  "market": "Other",
+  "event": "e37878",
+  "by": "rules"
+ },
+ "f37d5706f93337f3": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e37870",
+  "by": "rules"
+ },
+ "d6cee2eb200dc3f0": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e37870",
+  "by": "rules"
+ },
+ "66f328669fa05901": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37680",
+  "by": "rules"
+ },
+ "cc13f60ead24701c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37905",
+  "by": "rules"
+ },
+ "76c4b9767e3882b4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37906",
+  "by": "rules"
+ },
+ "3c2d3e56b11cdeb7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37907",
+  "by": "rules"
+ },
+ "0fac3518c3c47601": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37907",
+  "by": "rules"
+ },
+ "5e72eeaae5ccf89c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37231",
+  "by": "rules"
  }
 }
