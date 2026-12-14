@@ -630726,5 +630726,25 @@
   "market": "Other",
   "event": "e37452",
   "by": "rules"
+ },
+ "0baa5a8943d60efa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37453",
+  "by": "rules"
+ },
+ "130bfeaae5d052fe": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37454",
+  "by": "rules"
  }
 }
