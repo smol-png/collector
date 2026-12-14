@@ -637653,5 +637653,25 @@
   "market": "Macro",
   "event": "e37870",
   "by": "rules"
+ },
+ "1bfd3a6d13dd6a22": {
+  "type": "live",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36910",
+  "by": "rules"
+ },
+ "de06c3fea5ffcc44": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37887",
+  "by": "rules"
  }
 }
