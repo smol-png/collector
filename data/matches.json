@@ -644139,5 +644139,34 @@
   "market": "AI",
   "event": "e38263",
   "by": "rules"
+ },
+ "d6a7f8472495e2a7": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38264",
+  "by": "rules"
+ },
+ "23b45225ff186b15": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38210",
+  "by": "rules"
+ },
+ "fdec10155e8659c2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38265",
+  "by": "rules"
  }
 }
