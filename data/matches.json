@@ -638056,5 +638056,37 @@
   "market": "Other",
   "event": "e37914",
   "by": "rules"
+ },
+ "6a9acd2abb985d22": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 23.8,
+  "market": "Crypto",
+  "event": "e37198",
+  "by": "rules"
+ },
+ "42d6667573544d2a": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37915",
+  "by": "rules"
+ },
+ "a1e520a3920c9fee": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37916",
+  "by": "rules"
  }
 }
