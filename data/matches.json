@@ -630122,5 +630122,25 @@
   "market": "Other",
   "event": "e37414",
   "by": "rules"
+ },
+ "f8a5d98172c5f8ab": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "1ddccbee42015d6c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37298",
+  "by": "rules"
  }
 }
