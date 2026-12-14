@@ -647550,5 +647550,81 @@
   "market": "Prediction markets",
   "event": "e38404",
   "by": "rules"
+ },
+ "0f2a94aa589e374e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38462",
+  "by": "rules"
+ },
+ "e9efa083722a6257": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38354",
+  "by": "rules"
+ },
+ "d5f3007f403d6e2c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37349",
+  "by": "rules"
+ },
+ "ba62d129ff1d3891": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37349",
+  "by": "rules"
+ },
+ "de0d6718289b4199": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38463",
+  "by": "rules"
+ },
+ "b8eac742f8dad4f4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38464",
+  "by": "rules"
+ },
+ "7c564334cf523f54": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38464",
+  "by": "rules"
+ },
+ "d7a0b7c36fbe4ebc": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37680",
+  "by": "rules"
  }
 }
