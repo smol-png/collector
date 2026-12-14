@@ -644289,5 +644289,45 @@
   "market": "Other",
   "event": "e38055",
   "by": "rules"
+ },
+ "538cfa8370715a69": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38210",
+  "by": "rules"
+ },
+ "c8f553e0a6a34fb8": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38249",
+  "by": "rules"
+ },
+ "8d8ecb003679602f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 42000.0,
+  "market": "Stocks",
+  "event": "e38268",
+  "by": "rules"
+ },
+ "74e28a0a372f838a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38157",
+  "by": "rules"
  }
 }
