@@ -643139,5 +643139,17 @@
   "market": "Other",
   "event": "e38161",
   "by": "rules"
+ },
+ "0d5b6d0b8242107a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38198",
+  "by": "rules"
  }
 }
