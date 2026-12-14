@@ -639765,5 +639765,43 @@
   "market": "Other",
   "event": "e38007",
   "by": "rules"
+ },
+ "fc1112b5bc145acb": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38008",
+  "by": "rules"
+ },
+ "5b3e4557f275068a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38009",
+  "by": "rules"
+ },
+ "d28373faf0e9e298": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38010",
+  "by": "rules"
+ },
+ "53e10a15e80b8451": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37315",
+  "by": "rules"
  }
 }
