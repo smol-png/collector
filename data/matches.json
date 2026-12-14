@@ -638903,5 +638903,34 @@
   "market": "Other",
   "event": "e37962",
   "by": "rules"
+ },
+ "f8dde18c956050a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e34948",
+  "by": "rules"
+ },
+ "59ab0215a33e8f2e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37746",
+  "by": "rules"
+ },
+ "d237904e49353ebc": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": 10000.0,
+  "market": "Crypto",
+  "event": "e37963",
+  "by": "rules"
  }
 }
