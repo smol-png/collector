@@ -645136,5 +645136,34 @@
   "market": "Macro",
   "event": "e38309",
   "by": "rules"
+ },
+ "9a00905f0536d300": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37108",
+  "by": "rules"
+ },
+ "57bdd9b5b50e6190": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": 5000.0,
+  "market": "Stocks",
+  "event": "e37864",
+  "by": "rules"
+ },
+ "62be82a856570c43": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38310",
+  "by": "rules"
  }
 }
