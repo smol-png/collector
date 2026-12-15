@@ -663070,5 +663070,34 @@
   "market": "AI",
   "event": "e39422",
   "by": "rules"
+ },
+ "85c7de2388ae5af1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39423",
+  "by": "rules"
+ },
+ "a160bbdd02a1c869": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38129",
+  "by": "rules"
+ },
+ "b7b90e2fa5d35b06": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39008",
+  "by": "rules"
  }
 }
