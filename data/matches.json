@@ -650208,5 +650208,34 @@
   "market": "Stocks",
   "event": "e38627",
   "by": "rules"
+ },
+ "c2908ab4a6a6cb2e": {
+  "type": "live",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37255",
+  "by": "rules"
+ },
+ "ebd6482eab0ae8b1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 1000.0,
+  "market": "Other",
+  "event": "e38628",
+  "by": "rules"
+ },
+ "4f0f7d37763fffa8": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38627",
+  "by": "rules"
  }
 }
