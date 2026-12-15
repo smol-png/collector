@@ -655367,5 +655367,16 @@
   "market": "Macro",
   "event": "e38934",
   "by": "rules"
+ },
+ "e8c98822d8ddfadf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38893",
+  "by": "rules"
  }
 }
