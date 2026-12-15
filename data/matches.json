@@ -662695,5 +662695,70 @@
   "market": "Other",
   "event": "e39402",
   "by": "rules"
+ },
+ "ab3afccf2e4b77d4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39403",
+  "by": "rules"
+ },
+ "30680140d6ef8c17": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39404",
+  "by": "rules"
+ },
+ "4f0462f5175df909": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39405",
+  "by": "rules"
+ },
+ "4fc168e55a9a615b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39406",
+  "by": "rules"
+ },
+ "0a5e8544766e1b48": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 200.0,
+  "market": "AI",
+  "event": "e39168",
+  "by": "rules"
+ },
+ "f968d3662cade495": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39407",
+  "by": "rules"
+ },
+ "a055b083850fea46": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39408",
+  "by": "rules"
  }
 }
