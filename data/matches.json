@@ -663620,5 +663620,25 @@
   "market": "Other",
   "event": "e38144",
   "by": "rules"
+ },
+ "886e3730daba2b54": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39452",
+  "by": "rules"
+ },
+ "11c89a83326ab0b1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39453",
+  "by": "rules"
  }
 }
