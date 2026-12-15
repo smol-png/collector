@@ -667305,5 +667305,25 @@
   "market": "Stocks",
   "event": "e39682",
   "by": "rules"
+ },
+ "572d19db39e91d5b": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39685",
+  "by": "rules"
+ },
+ "c05d295f1144f2f3": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39218",
+  "by": "rules"
  }
 }
