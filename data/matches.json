@@ -666026,5 +666026,34 @@
   "market": "Crypto",
   "event": "e39601",
   "by": "rules"
+ },
+ "246f989f976b9bd1": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39602",
+  "by": "rules"
+ },
+ "bbbbbfd772e285ac": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 210.0,
+  "market": "Crypto",
+  "event": "e39603",
+  "by": "rules"
+ },
+ "540b93332e84e4be": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39592",
+  "by": "rules"
  }
 }
