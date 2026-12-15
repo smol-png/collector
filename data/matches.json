@@ -663784,5 +663784,34 @@
   "market": "Stocks",
   "event": "e38831",
   "by": "rules"
+ },
+ "0fbbfe44843abe8e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36805",
+  "by": "rules"
+ },
+ "e8147a6e694168fa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39459",
+  "by": "rules"
+ },
+ "e61f7040c8e4f0d6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39262",
+  "by": "rules"
  }
 }
