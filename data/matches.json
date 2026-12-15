@@ -657970,5 +657970,35 @@
   "market": "Crypto",
   "event": "e38898",
   "by": "rules"
+ },
+ "a172a28dbc490e18": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39108",
+  "by": "rules"
+ },
+ "ebe4674c24da7f08": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37862",
+  "by": "rules"
+ },
+ "7259a26d83719ce6": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38943",
+  "by": "rules"
  }
 }
