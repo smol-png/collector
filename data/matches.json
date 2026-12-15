@@ -658342,5 +658342,45 @@
   "market": "Other",
   "event": "e39136",
   "by": "rules"
+ },
+ "30c99f2559ac9608": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35605",
+  "by": "rules"
+ },
+ "3b1dd3a3a9f34e75": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37788",
+  "by": "rules"
+ },
+ "e8585da70bf09ed7": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39137",
+  "by": "rules"
+ },
+ "96c77bcf446744fd": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "LINK"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39138",
+  "by": "rules"
  }
 }
