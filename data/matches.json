@@ -659063,5 +659063,52 @@
   "market": "Other",
   "event": "e39178",
   "by": "rules"
+ },
+ "307de0cd4fa4dfa9": {
+  "type": "live",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e35605",
+  "by": "rules"
+ },
+ "644c86648ff2493c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39176",
+  "by": "rules"
+ },
+ "aedb743fd9021e64": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38901",
+  "by": "rules"
+ },
+ "a8249e04a4735b34": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39179",
+  "by": "rules"
+ },
+ "a5b72636e6ab02ad": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39180",
+  "by": "rules"
  }
 }
