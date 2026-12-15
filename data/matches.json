@@ -655604,5 +655604,25 @@
   "market": "Crypto",
   "event": "e38949",
   "by": "rules"
+ },
+ "0e4a4f5891d3e579": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38950",
+  "by": "rules"
+ },
+ "24b086275d48da8d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36805",
+  "by": "rules"
  }
 }
