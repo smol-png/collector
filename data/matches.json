@@ -651637,5 +651637,25 @@
   "market": "AI",
   "event": "e38694",
   "by": "rules"
+ },
+ "a123ac9dde610974": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38709",
+  "by": "rules"
+ },
+ "3ded9cbb4b956f40": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38674",
+  "by": "rules"
  }
 }
