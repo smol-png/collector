@@ -648750,5 +648750,25 @@
   "market": "Other",
   "event": "e38524",
   "by": "rules"
+ },
+ "ebe645a12fa9a41c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38512",
+  "by": "rules"
+ },
+ "b0a07b70342d23f6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38525",
+  "by": "rules"
  }
 }
