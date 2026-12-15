@@ -648247,5 +648247,25 @@
   "market": "Other",
   "event": "e38496",
   "by": "rules"
+ },
+ "e568a8ea784a8785": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38497",
+  "by": "rules"
+ },
+ "b01c47fd27826002": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38498",
+  "by": "rules"
  }
 }
