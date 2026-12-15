@@ -658900,5 +658900,44 @@
   "market": "Other",
   "event": "e39170",
   "by": "rules"
+ },
+ "107837805a7633b6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37862",
+  "by": "rules"
+ },
+ "aceb6b7e121b493e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39171",
+  "by": "rules"
+ },
+ "1b7d972263897780": {
+  "type": "live",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35605",
+  "by": "rules"
+ },
+ "71b0d41969eeaa28": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e39172",
+  "by": "rules"
  }
 }
