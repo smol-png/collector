@@ -650170,5 +650170,32 @@
   "market": "Stocks",
   "event": "e38222",
   "by": "rules"
+ },
+ "45eae88989ba1338": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38625",
+  "by": "rules"
+ },
+ "4c90acee8f5393a1": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38626",
+  "by": "rules"
+ },
+ "98dfe2f0574af2aa": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37466",
+  "by": "rules"
  }
 }
