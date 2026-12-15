@@ -654251,5 +654251,35 @@
   "market": "Other",
   "event": "e38863",
   "by": "rules"
+ },
+ "eb6a4e94dfa6abba": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38864",
+  "by": "rules"
+ },
+ "97db6fe71cc1cc48": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 10000.0,
+  "market": "Other",
+  "event": "e38746",
+  "by": "rules"
+ },
+ "7649266bc36b0d9d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38686",
+  "by": "rules"
  }
 }
