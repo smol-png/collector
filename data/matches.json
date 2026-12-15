@@ -666613,5 +666613,34 @@
   "market": "AI",
   "event": "e38815",
   "by": "rules"
+ },
+ "809d5b63e164f643": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e35605",
+  "by": "rules"
+ },
+ "ada15a9444ba7041": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39641",
+  "by": "rules"
+ },
+ "86347bc2c5aac572": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39642",
+  "by": "rules"
  }
 }
