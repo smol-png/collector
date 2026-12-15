@@ -650374,5 +650374,25 @@
   "market": "Other",
   "event": "e38569",
   "by": "rules"
+ },
+ "9382af9d0ff0cab1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 38.0,
+  "market": "Crypto",
+  "event": "e38637",
+  "by": "rules"
+ },
+ "483fa529b5b23a61": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38638",
+  "by": "rules"
  }
 }
