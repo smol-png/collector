@@ -666531,5 +666531,36 @@
   "market": "AI",
   "event": "e39634",
   "by": "rules"
+ },
+ "53ce9bd387966820": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39635",
+  "by": "rules"
+ },
+ "3683e871fbfb24e9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39636",
+  "by": "rules"
+ },
+ "ed9cd47036ff368d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39637",
+  "by": "rules"
  }
 }
