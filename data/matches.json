@@ -654204,5 +654204,43 @@
   "market": "Crypto",
   "event": "e38859",
   "by": "rules"
+ },
+ "73ea1721664f4e85": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": 3.0,
+  "market": "Other",
+  "event": "e38860",
+  "by": "rules"
+ },
+ "0ef4b1968b1d9bce": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38861",
+  "by": "rules"
+ },
+ "c765420b94a72bee": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38862",
+  "by": "rules"
+ },
+ "1bc289f6fdf210a3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37918",
+  "by": "rules"
  }
 }
