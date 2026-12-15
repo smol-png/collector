@@ -665280,5 +665280,25 @@
   "market": "AI",
   "event": "e39550",
   "by": "rules"
+ },
+ "597f8f3e2ef68fed": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 2000.0,
+  "market": "Crypto",
+  "event": "e39551",
+  "by": "rules"
+ },
+ "41161afcb390b2ed": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e39552",
+  "by": "rules"
  }
 }
