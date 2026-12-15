@@ -665977,5 +665977,25 @@
   "market": "AI",
   "event": "e39597",
   "by": "rules"
+ },
+ "3a2df51a1c0c6c98": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39598",
+  "by": "rules"
+ },
+ "78c8bd212279acd2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.2,
+  "market": "Crypto",
+  "event": "e39599",
+  "by": "rules"
  }
 }
