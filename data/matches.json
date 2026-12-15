@@ -659271,5 +659271,25 @@
   "market": "Other",
   "event": "e39190",
   "by": "rules"
+ },
+ "5b021b410b0d98df": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 9600.0,
+  "market": "Crypto",
+  "event": "e38830",
+  "by": "rules"
+ },
+ "12fe4caf84acd725": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38901",
+  "by": "rules"
  }
 }
