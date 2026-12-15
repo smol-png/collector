@@ -664961,5 +664961,34 @@
   "market": "AI",
   "event": "e39530",
   "by": "rules"
+ },
+ "f64dae4d387f8c3b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39531",
+  "by": "rules"
+ },
+ "c8830b3aa9a1e2eb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39176",
+  "by": "rules"
+ },
+ "2e2ed5e78f57cbce": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39532",
+  "by": "rules"
  }
 }
