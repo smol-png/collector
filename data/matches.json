@@ -659583,5 +659583,90 @@
   "market": "Other",
   "event": "e39085",
   "by": "rules"
+ },
+ "7532b50eff226f94": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39213",
+  "by": "rules"
+ },
+ "27feefc41ca2aab5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39214",
+  "by": "rules"
+ },
+ "f75c56f193a4a520": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39215",
+  "by": "rules"
+ },
+ "b1dd20094362febb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39216",
+  "by": "rules"
+ },
+ "49ba3314bd029273": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39217",
+  "by": "rules"
+ },
+ "2df739aa7c20efb3": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39218",
+  "by": "rules"
+ },
+ "75de55f2bfd09a43": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39219",
+  "by": "rules"
+ },
+ "e4b33f969e089d0c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39095",
+  "by": "rules"
+ },
+ "d50d4828e3ee09b2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39220",
+  "by": "rules"
  }
 }
