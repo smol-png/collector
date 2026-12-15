@@ -658939,5 +658939,34 @@
   "market": "Macro",
   "event": "e39172",
   "by": "rules"
+ },
+ "96feec770c62215a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39112",
+  "by": "rules"
+ },
+ "a086ee5d49590199": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37118",
+  "by": "rules"
+ },
+ "b4d036dcc54d01ec": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "LINK"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39138",
+  "by": "rules"
  }
 }
