@@ -654855,5 +654855,27 @@
   "market": "Other",
   "event": "e38900",
   "by": "rules"
+ },
+ "32b65a4f3419deb1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38901",
+  "by": "rules"
+ },
+ "60bd6ce13c0e4de9": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e38902",
+  "by": "rules"
  }
 }
