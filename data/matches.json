@@ -662108,5 +662108,36 @@
   "market": "Other",
   "event": "e39365",
   "by": "rules"
+ },
+ "36b1722398fc97a7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39366",
+  "by": "rules"
+ },
+ "5ad3bdbf447a779f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": 2600.0,
+  "market": "Stocks",
+  "event": "e37198",
+  "by": "rules"
+ },
+ "0f7c1168824b88e9": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 9600.0,
+  "market": "Crypto",
+  "event": "e38830",
+  "by": "rules"
  }
 }
