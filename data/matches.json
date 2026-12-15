@@ -661771,5 +661771,34 @@
   "market": "Stocks",
   "event": "e39345",
   "by": "rules"
+ },
+ "fc7e5bf2b50e8752": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39346",
+  "by": "rules"
+ },
+ "7953246d9178afba": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39112",
+  "by": "rules"
+ },
+ "309b6ab5be0644e8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39347",
+  "by": "rules"
  }
 }
