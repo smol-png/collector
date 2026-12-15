@@ -656726,5 +656726,26 @@
   "market": "Other",
   "event": "e39030",
   "by": "rules"
+ },
+ "d26027d775d15d06": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39031",
+  "by": "rules"
+ },
+ "195431da5283c1ce": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38753",
+  "by": "rules"
  }
 }
