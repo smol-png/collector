@@ -656774,5 +656774,44 @@
   "market": "Other",
   "event": "e36805",
   "by": "rules"
+ },
+ "47654d6da62f4a08": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39033",
+  "by": "rules"
+ },
+ "e0fd490a8379fac7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39034",
+  "by": "rules"
+ },
+ "9becc19498ff1d01": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE",
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39035",
+  "by": "rules"
+ },
+ "717af0a7749bd4b6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37567",
+  "by": "rules"
  }
 }
