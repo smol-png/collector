@@ -666266,5 +666266,27 @@
   "market": "Other",
   "event": "e39614",
   "by": "rules"
+ },
+ "35da2fcaf88306c0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39615",
+  "by": "rules"
+ },
+ "b96cdfb21aeda360": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39611",
+  "by": "rules"
  }
 }
