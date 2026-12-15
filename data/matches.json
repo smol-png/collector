@@ -661487,5 +661487,44 @@
   "market": "Other",
   "event": "e39324",
   "by": "rules"
+ },
+ "7caf0128f520d018": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39325",
+  "by": "rules"
+ },
+ "620dc3e1bec63b12": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39326",
+  "by": "rules"
+ },
+ "2090bcc2fbaad16d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39327",
+  "by": "rules"
+ },
+ "31d93ba24ab278cd": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39328",
+  "by": "rules"
  }
 }
