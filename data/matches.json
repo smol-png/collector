@@ -662610,5 +662610,25 @@
   "market": "Other",
   "event": "e39394",
   "by": "rules"
+ },
+ "d05f8e29a211f269": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39395",
+  "by": "rules"
+ },
+ "27df92e7308d997d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39396",
+  "by": "rules"
  }
 }
