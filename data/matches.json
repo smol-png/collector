@@ -662139,5 +662139,61 @@
   "market": "Crypto",
   "event": "e38830",
   "by": "rules"
+ },
+ "77bbedf57c055e58": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39321",
+  "by": "rules"
+ },
+ "562dfb0a2173c2cf": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39339",
+  "by": "rules"
+ },
+ "9c0353cb43fff7cf": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39367",
+  "by": "rules"
+ },
+ "cc3f9acb0b9b7509": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39368",
+  "by": "rules"
+ },
+ "0560d922990d479c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37039",
+  "by": "rules"
+ },
+ "0aaccac853b1f6af": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39369",
+  "by": "rules"
  }
 }
