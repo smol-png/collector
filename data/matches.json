@@ -666172,5 +666172,43 @@
   "market": "AI",
   "event": "e39608",
   "by": "rules"
+ },
+ "075a302ba85929fa": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39609",
+  "by": "rules"
+ },
+ "d27197a57d4890ea": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39610",
+  "by": "rules"
+ },
+ "ed06e9fcd428f082": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37567",
+  "by": "rules"
+ },
+ "50308eca5ab0efdd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39611",
+  "by": "rules"
  }
 }
