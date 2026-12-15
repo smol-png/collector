@@ -657554,5 +657554,34 @@
   "market": "Other",
   "event": "e39025",
   "by": "rules"
+ },
+ "dc1f58a094610fb3": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39073",
+  "by": "rules"
+ },
+ "3a5bab5096ba0d93": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38679",
+  "by": "rules"
+ },
+ "bf457d7bb0599c3c": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 289.0,
+  "market": "Crypto",
+  "event": "e39074",
+  "by": "rules"
  }
 }
