@@ -655700,5 +655700,23 @@
   "market": "Stocks",
   "event": "e38956",
   "by": "rules"
+ },
+ "8da03c27c81e8b4d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38957",
+  "by": "rules"
+ },
+ "537015fa46ff73d9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38958",
+  "by": "rules"
  }
 }
