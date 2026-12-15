@@ -659973,5 +659973,34 @@
   "market": "Other",
   "event": "e39240",
   "by": "rules"
+ },
+ "6c8098c0467c0b48": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 2.0,
+  "market": "Other",
+  "event": "e38301",
+  "by": "rules"
+ },
+ "33e2caa5f5685df2": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39241",
+  "by": "rules"
+ },
+ "09350efc1a7c5ff5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37918",
+  "by": "rules"
  }
 }
