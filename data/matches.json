@@ -656248,5 +656248,43 @@
   "market": "Other",
   "event": "e38992",
   "by": "rules"
+ },
+ "74326931a19e7a4d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38993",
+  "by": "rules"
+ },
+ "10b6cf2d96b87ad5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38994",
+  "by": "rules"
+ },
+ "e6f4312d84b47218": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e38995",
+  "by": "rules"
+ },
+ "ee343252306d611a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35605",
+  "by": "rules"
  }
 }
