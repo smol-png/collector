@@ -657226,5 +657226,64 @@
   "market": "AI",
   "event": "e36721",
   "by": "rules"
+ },
+ "81b046b8f1257ae0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39057",
+  "by": "rules"
+ },
+ "c041a27037cda813": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39058",
+  "by": "rules"
+ },
+ "52ba14c6677da0d1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39059",
+  "by": "rules"
+ },
+ "5e5590fe0198df87": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39060",
+  "by": "rules"
+ },
+ "e4c79e7a657eaa7b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e39061",
+  "by": "rules"
+ },
+ "6f880cbf807a84b8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38949",
+  "by": "rules"
  }
 }
