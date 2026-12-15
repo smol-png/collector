@@ -668790,5 +668790,54 @@
   "market": "Other",
   "event": "e39782",
   "by": "rules"
+ },
+ "d664448067b32ca2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38128",
+  "by": "rules"
+ },
+ "0b589a6009e39bc4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39783",
+  "by": "rules"
+ },
+ "786989f50721c69f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37567",
+  "by": "rules"
+ },
+ "37a986b01c2245b8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39635",
+  "by": "rules"
+ },
+ "f43c54c0eee9fd4a": {
+  "type": "analysis",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39784",
+  "by": "rules"
  }
 }
