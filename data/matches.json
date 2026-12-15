@@ -658412,5 +658412,25 @@
   "market": "Other",
   "event": "e36910",
   "by": "rules"
+ },
+ "945273aa37bfa61f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39141",
+  "by": "rules"
+ },
+ "aa00e66fd40b2a2f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39142",
+  "by": "rules"
  }
 }
