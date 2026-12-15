@@ -663218,5 +663218,45 @@
   "market": "Other",
   "event": "e39432",
   "by": "rules"
+ },
+ "66f4160b61c45360": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39433",
+  "by": "rules"
+ },
+ "395771af4c176c18": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39434",
+  "by": "rules"
+ },
+ "9556ec3f41711420": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39008",
+  "by": "rules"
+ },
+ "20aa46bd64f8677a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39008",
+  "by": "rules"
  }
 }
