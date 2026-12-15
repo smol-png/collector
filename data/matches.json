@@ -652305,5 +652305,32 @@
   "market": "Other",
   "event": "e37662",
   "by": "rules"
+ },
+ "674c4c6a4f1a3c1f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e38730",
+  "by": "rules"
+ },
+ "0a7409900a3637e2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38743",
+  "by": "rules"
+ },
+ "ade1bb8419081c8e": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 9000.0,
+  "market": "Crypto",
+  "event": "e37908",
+  "by": "rules"
  }
 }
