@@ -658018,5 +658018,43 @@
   "market": "Other",
   "event": "e39110",
   "by": "rules"
+ },
+ "ca0c1a19810d5700": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e37984",
+  "by": "rules"
+ },
+ "a2a70da7b3a6b2e6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38833",
+  "by": "rules"
+ },
+ "e7c6a1c4b1731d33": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39111",
+  "by": "rules"
+ },
+ "18e9a77c8ec389e3": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39112",
+  "by": "rules"
  }
 }
