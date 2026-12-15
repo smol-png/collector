@@ -666958,5 +666958,38 @@
   "market": "Macro",
   "event": "e39105",
   "by": "rules"
+ },
+ "69ff12a3fda3fbac": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39638",
+  "by": "rules"
+ },
+ "b1c894e8bb39644e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39661",
+  "by": "rules"
+ },
+ "6c9f9c5b18dd9483": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39662",
+  "by": "rules"
  }
 }
