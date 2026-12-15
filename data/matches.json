@@ -660191,5 +660191,25 @@
   "market": "Other",
   "event": "e39254",
   "by": "rules"
+ },
+ "94ee1acd12f5662b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39243",
+  "by": "rules"
+ },
+ "56ea1e0614f8568f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39255",
+  "by": "rules"
  }
 }
