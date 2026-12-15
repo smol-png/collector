@@ -668335,5 +668335,25 @@
   "market": "Other",
   "event": "e38061",
   "by": "rules"
+ },
+ "da83e8fb66fb46b3": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39754",
+  "by": "rules"
+ },
+ "c61857e725c08229": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39755",
+  "by": "rules"
  }
 }
