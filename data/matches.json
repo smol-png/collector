@@ -665997,5 +665997,34 @@
   "market": "Crypto",
   "event": "e39599",
   "by": "rules"
+ },
+ "ab658d964d5baa77": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39600",
+  "by": "rules"
+ },
+ "be4b837544c42981": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39592",
+  "by": "rules"
+ },
+ "a60d1f40c5114843": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39601",
+  "by": "rules"
  }
 }
