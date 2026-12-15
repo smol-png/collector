@@ -656304,5 +656304,52 @@
   "market": "Stocks",
   "event": "e37615",
   "by": "rules"
+ },
+ "670aecfc016e25a3": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38996",
+  "by": "rules"
+ },
+ "f1781bfd90f3082d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38997",
+  "by": "rules"
+ },
+ "87f66ed0ec12a73d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 80000.0,
+  "market": "Other",
+  "event": "e38998",
+  "by": "rules"
+ },
+ "3bedd8c06e6a5fe4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38999",
+  "by": "rules"
+ },
+ "972fe8157f7eaa19": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39000",
+  "by": "rules"
  }
 }
