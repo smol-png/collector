@@ -659695,5 +659695,34 @@
   "market": "Crypto",
   "event": "e39222",
   "by": "rules"
+ },
+ "b0d23c357ac1ba5e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37805",
+  "by": "rules"
+ },
+ "6ccfd16eb74dbf8f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": 300.0,
+  "market": "Stocks",
+  "event": "e39223",
+  "by": "rules"
+ },
+ "018fe0681c86feae": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39224",
+  "by": "rules"
  }
 }
