@@ -655387,5 +655387,34 @@
   "market": "Other",
   "event": "e38935",
   "by": "rules"
+ },
+ "33a47cbf2d6a217c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38907",
+  "by": "rules"
+ },
+ "893c19c616e22799": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38936",
+  "by": "rules"
+ },
+ "2a550aec6476b37c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38937",
+  "by": "rules"
  }
 }
