@@ -666228,5 +666228,43 @@
   "market": "Other",
   "event": "e39612",
   "by": "rules"
+ },
+ "7713e63a66804487": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39611",
+  "by": "rules"
+ },
+ "028e73084320bbd1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39613",
+  "by": "rules"
+ },
+ "f91c2f6c6b494c91": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39614",
+  "by": "rules"
+ },
+ "8e9463ba2cdf1b71": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39614",
+  "by": "rules"
  }
 }
