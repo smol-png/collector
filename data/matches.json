@@ -660693,5 +660693,34 @@
   "market": "Other",
   "event": "e39279",
   "by": "rules"
+ },
+ "81d5c5fc6fede3a4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 600.0,
+  "market": "Other",
+  "event": "e39280",
+  "by": "rules"
+ },
+ "11589280ff9590ef": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39105",
+  "by": "rules"
+ },
+ "b53ef53db26dceca": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39281",
+  "by": "rules"
  }
 }
