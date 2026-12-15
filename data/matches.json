@@ -665673,5 +665673,26 @@
   "market": "Other",
   "event": "e39575",
   "by": "rules"
+ },
+ "3769fc6784d16e94": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39576",
+  "by": "rules"
+ },
+ "0ac7b3141b64346d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39577",
+  "by": "rules"
  }
 }
