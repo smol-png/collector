@@ -663813,5 +663813,50 @@
   "market": "Stocks",
   "event": "e39262",
   "by": "rules"
+ },
+ "296023a32b8e5277": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39460",
+  "by": "rules"
+ },
+ "9582a3e729f66e80": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39461",
+  "by": "rules"
+ },
+ "93d9daa7fafbbe70": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39462",
+  "by": "rules"
+ },
+ "2007c45c24ccbdce": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39463",
+  "by": "rules"
+ },
+ "f158955420fd5c2d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 10000.0,
+  "market": "Other",
+  "event": "e39400",
+  "by": "rules"
  }
 }
