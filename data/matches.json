@@ -668384,5 +668384,27 @@
   "market": "Stocks",
   "event": "e39614",
   "by": "rules"
+ },
+ "d50d0bf4e7ac1cdd": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39758",
+  "by": "rules"
+ },
+ "2abe60ba5f7afb73": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39759",
+  "by": "rules"
  }
 }
