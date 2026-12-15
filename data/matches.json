@@ -653831,5 +653831,32 @@
   "market": "Macro",
   "event": "e38829",
   "by": "rules"
+ },
+ "f6ba94bd572b1c28": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 9600.0,
+  "market": "Crypto",
+  "event": "e38830",
+  "by": "rules"
+ },
+ "092021a7e6629b8f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38831",
+  "by": "rules"
+ },
+ "ad41b2c076097e74": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38832",
+  "by": "rules"
  }
 }
