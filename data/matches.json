@@ -679095,5 +679095,34 @@
   "market": "Other",
   "event": "e39311",
   "by": "rules"
+ },
+ "f16b5ee84436f68d": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40393",
+  "by": "rules"
+ },
+ "1b2ae332353a9f3c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": 300.0,
+  "market": "Stocks",
+  "event": "e39223",
+  "by": "rules"
+ },
+ "27d0dec0b1a1eef1": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40394",
+  "by": "rules"
  }
 }
