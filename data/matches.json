@@ -674842,5 +674842,25 @@
   "market": "Other",
   "event": "e40130",
   "by": "rules"
+ },
+ "07a0f6a35ce2732d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40103",
+  "by": "rules"
+ },
+ "f8376d1eb4430cb3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e39974",
+  "by": "rules"
  }
 }
