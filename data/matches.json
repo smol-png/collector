@@ -682824,5 +682824,32 @@
   "market": "Other",
   "event": "e40575",
   "by": "rules"
+ },
+ "288a62c588ccc52b": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40617",
+  "by": "rules"
+ },
+ "2f3af43911ad0666": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40625",
+  "by": "rules"
+ },
+ "41ca7ea092af0fbc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 4800.0,
+  "market": "AI",
+  "event": "e40626",
+  "by": "rules"
  }
 }
