@@ -673924,5 +673924,32 @@
   "market": "AI",
   "event": "e40075",
   "by": "rules"
+ },
+ "04136e3bf07342a8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40076",
+  "by": "rules"
+ },
+ "dc9529d69a08096f": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40077",
+  "by": "rules"
+ },
+ "5008cfac27faebd2": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e40078",
+  "by": "rules"
  }
 }
