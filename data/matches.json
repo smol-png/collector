@@ -683871,5 +683871,63 @@
   "market": "Other",
   "event": "e40472",
   "by": "rules"
+ },
+ "b34af7b8b8132f03": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40293",
+  "by": "rules"
+ },
+ "f7bb36fa38a220a0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40682",
+  "by": "rules"
+ },
+ "8de172f70649a909": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 133000.0,
+  "market": "Other",
+  "event": "e40683",
+  "by": "rules"
+ },
+ "a952793ce4e71e20": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40675",
+  "by": "rules"
+ },
+ "e6f2e5bb380c7895": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30269",
+  "by": "rules"
+ },
+ "f09561defe5b763a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "LTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40684",
+  "by": "rules"
  }
 }
