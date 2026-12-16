@@ -676876,5 +676876,47 @@
   "market": "Other",
   "event": "e40254",
   "by": "rules"
+ },
+ "025afa735a923bbc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40246",
+  "by": "rules"
+ },
+ "b905d983011e3664": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38517",
+  "by": "rules"
+ },
+ "9bea50c852a7cba1": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39297",
+  "by": "rules"
+ },
+ "41726e28ed3223e9": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39297",
+  "by": "rules"
  }
 }
