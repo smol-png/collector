@@ -685921,5 +685921,61 @@
   "market": "Crypto",
   "event": "e40781",
   "by": "rules"
+ },
+ "c1cf2e6385a127e3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40581",
+  "by": "rules"
+ },
+ "2abe421ab3d967e4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40782",
+  "by": "rules"
+ },
+ "fc809b490038f03c": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40783",
+  "by": "rules"
+ },
+ "0df6fc8f27a175a3": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40784",
+  "by": "rules"
+ },
+ "ddb0ec594f478e16": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40784",
+  "by": "rules"
+ },
+ "14b381ff572e718a": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37956",
+  "by": "rules"
  }
 }
