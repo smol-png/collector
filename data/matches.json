@@ -687695,5 +687695,18 @@
   "market": "Other",
   "event": "e40878",
   "by": "rules"
+ },
+ "62e3b78a66dea4d4": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "AAPL",
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40879",
+  "by": "rules"
  }
 }
