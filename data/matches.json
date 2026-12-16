@@ -682661,5 +682661,34 @@
   "market": "Other",
   "event": "e40612",
   "by": "rules"
+ },
+ "0634273169cadd3e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40613",
+  "by": "rules"
+ },
+ "6734b30796368cc6": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40614",
+  "by": "rules"
+ },
+ "c152449c7c0b0cf6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40615",
+  "by": "rules"
  }
 }
