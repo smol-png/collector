@@ -680148,5 +680148,26 @@
   "market": "AI",
   "event": "e40460",
   "by": "rules"
+ },
+ "2c3c2d81142c8122": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40082",
+  "by": "rules"
+ },
+ "ca001619760ead7c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40375",
+  "by": "rules"
  }
 }
