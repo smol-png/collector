@@ -679540,5 +679540,48 @@
   "market": "AI",
   "event": "e40417",
   "by": "rules"
+ },
+ "93b598882edd59d2": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40397",
+  "by": "rules"
+ },
+ "340ff9bdf1e5aab7": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40418",
+  "by": "rules"
+ },
+ "fe87312cc9bd47f7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40419",
+  "by": "rules"
+ },
+ "fb72740620308624": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40342",
+  "by": "rules"
  }
 }
