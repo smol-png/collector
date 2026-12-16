@@ -686935,5 +686935,54 @@
   "market": "AI",
   "event": "e40839",
   "by": "rules"
+ },
+ "10aa4969a0da2ce7": {
+  "type": "explainer",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40840",
+  "by": "rules"
+ },
+ "1be4dcd35b54b4a9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1000.0,
+  "market": "AI",
+  "event": "e40694",
+  "by": "rules"
+ },
+ "2c0556f3c9663ab9": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40539",
+  "by": "rules"
+ },
+ "4c5d49d1e95af56b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40841",
+  "by": "rules"
+ },
+ "7416b620b2690745": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40835",
+  "by": "rules"
  }
 }
