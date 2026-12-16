@@ -671703,5 +671703,81 @@
   "market": "Other",
   "event": "e39959",
   "by": "rules"
+ },
+ "6d7cd22277c1914f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e39960",
+  "by": "rules"
+ },
+ "32405a809f511ba1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.09,
+  "market": "Stocks",
+  "event": "e31171",
+  "by": "rules"
+ },
+ "472167b1fe8eac40": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.05,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
+ },
+ "ba94f66cec0676d8": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37387",
+  "by": "rules"
+ },
+ "7c6ce0183bd75e14": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37387",
+  "by": "rules"
+ },
+ "acd456977d3c4459": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 8.05,
+  "market": "Stocks",
+  "event": "e39961",
+  "by": "rules"
+ },
+ "91eff772c5e02d22": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e39857",
+  "by": "rules"
+ },
+ "846e30659aa7e723": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e39857",
+  "by": "rules"
  }
 }
