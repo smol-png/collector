@@ -690808,5 +690808,25 @@
   "market": "Other",
   "event": "e41055",
   "by": "rules"
+ },
+ "5d58e24352410f08": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41040",
+  "by": "rules"
+ },
+ "c98b3fde36161905": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41056",
+  "by": "rules"
  }
 }
