@@ -680898,5 +680898,43 @@
   "market": "AI",
   "event": "e40511",
   "by": "rules"
+ },
+ "c62d18b8836afe2a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40512",
+  "by": "rules"
+ },
+ "e671da846df64f6d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e40513",
+  "by": "rules"
+ },
+ "b1f4e7d31a7a9dc7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e36267",
+  "by": "rules"
+ },
+ "2a793780ebecd595": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40514",
+  "by": "rules"
  }
 }
