@@ -670904,5 +670904,27 @@
   "market": "Stocks",
   "event": "e38373",
   "by": "rules"
+ },
+ "aeb79fca826160d9": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 200.0,
+  "market": "Stocks",
+  "event": "e39909",
+  "by": "rules"
+ },
+ "62c10f5c2b52a762": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38627",
+  "by": "rules"
  }
 }
