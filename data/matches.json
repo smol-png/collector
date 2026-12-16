@@ -691063,5 +691063,43 @@
   "market": "AI",
   "event": "e40888",
   "by": "rules"
+ },
+ "f5251b92870d68ff": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41064",
+  "by": "rules"
+ },
+ "1d8aac00dcbebbbd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40888",
+  "by": "rules"
+ },
+ "d6010e392fe550d9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1000.0,
+  "market": "AI",
+  "event": "e40694",
+  "by": "rules"
+ },
+ "788fe44d747b74ad": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40934",
+  "by": "rules"
  }
 }
