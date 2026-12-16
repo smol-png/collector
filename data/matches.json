@@ -682719,5 +682719,61 @@
   "market": "Crypto",
   "event": "e39697",
   "by": "rules"
+ },
+ "f8c4525044237b99": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40617",
+  "by": "rules"
+ },
+ "a957293df66a9f9d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40618",
+  "by": "rules"
+ },
+ "6c86712c63642a55": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40619",
+  "by": "rules"
+ },
+ "e43237c495066991": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 8500.0,
+  "market": "Stocks",
+  "event": "e40620",
+  "by": "rules"
+ },
+ "bd4bb7e7b206283d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 4900000.0,
+  "market": "AI",
+  "event": "e40621",
+  "by": "rules"
+ },
+ "82e328e9eed6122a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40622",
+  "by": "rules"
  }
 }
