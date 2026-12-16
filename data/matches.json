@@ -685301,5 +685301,34 @@
   "market": "Other",
   "event": "e38121",
   "by": "rules"
+ },
+ "bf339615e82860bf": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 200.0,
+  "market": "Stocks",
+  "event": "e39909",
+  "by": "rules"
+ },
+ "2f512526815e2a0c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40749",
+  "by": "rules"
+ },
+ "b59334d861f27ed3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 17000.0,
+  "market": "AI",
+  "event": "e40751",
+  "by": "rules"
  }
 }
