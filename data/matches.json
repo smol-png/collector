@@ -684332,5 +684332,43 @@
   "market": "Stocks",
   "event": "e38933",
   "by": "rules"
+ },
+ "3793118b1e05673c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40700",
+  "by": "rules"
+ },
+ "09d95ffcc2d823b5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40701",
+  "by": "rules"
+ },
+ "53bec144961eb45b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38624",
+  "by": "rules"
+ },
+ "1039741294b7a4ac": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40702",
+  "by": "rules"
  }
 }
