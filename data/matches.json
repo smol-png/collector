@@ -690283,5 +690283,52 @@
   "market": "AI",
   "event": "e41024",
   "by": "rules"
+ },
+ "1d22f6ec38f3d2c4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41025",
+  "by": "rules"
+ },
+ "c705810680ff68e1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.1,
+  "market": "Prediction markets",
+  "event": "e41023",
+  "by": "rules"
+ },
+ "9c2052c2d039a14b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39697",
+  "by": "rules"
+ },
+ "c4a7dd898142f333": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41026",
+  "by": "rules"
+ },
+ "a10e8a6fc15e8b32": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41027",
+  "by": "rules"
  }
 }
