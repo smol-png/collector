@@ -684388,5 +684388,34 @@
   "market": "AI",
   "event": "e40703",
   "by": "rules"
+ },
+ "dae8ea6b9afeb229": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40575",
+  "by": "rules"
+ },
+ "42d6b10f518b324d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e39772",
+  "by": "rules"
+ },
+ "c3bb9faf73283a6e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40704",
+  "by": "rules"
  }
 }
