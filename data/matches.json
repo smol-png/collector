@@ -679634,5 +679634,74 @@
   "market": "Other",
   "event": "e40423",
   "by": "rules"
+ },
+ "9908c469edddacfa": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35605",
+  "by": "rules"
+ },
+ "34b0f218a8a5b1b7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40424",
+  "by": "rules"
+ },
+ "05a3bf6df9e10faf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40425",
+  "by": "rules"
+ },
+ "e1a3de25093d5a25": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40418",
+  "by": "rules"
+ },
+ "7c0ee26c2e95e793": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40426",
+  "by": "rules"
+ },
+ "b5d11e64035290d9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40427",
+  "by": "rules"
+ },
+ "854fbf40fa708e83": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40428",
+  "by": "rules"
  }
 }
