@@ -681903,5 +681903,32 @@
   "market": "Stocks",
   "event": "e40553",
   "by": "rules"
+ },
+ "0ddd10049f188c68": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37200",
+  "by": "rules"
+ },
+ "9d2d225980d683ce": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e40577",
+  "by": "rules"
+ },
+ "b2bc0e064d074388": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39957",
+  "by": "rules"
  }
 }
