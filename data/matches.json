@@ -684312,5 +684312,25 @@
   "market": "Other",
   "event": "e40698",
   "by": "rules"
+ },
+ "199b57e1039364bf": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40699",
+  "by": "rules"
+ },
+ "be06227fc6143e1f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38933",
+  "by": "rules"
  }
 }
