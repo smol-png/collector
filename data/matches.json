@@ -683208,5 +683208,34 @@
   "market": "Other",
   "event": "e40644",
   "by": "rules"
+ },
+ "3317ba7cca20f2f7": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e40645",
+  "by": "rules"
+ },
+ "fa0905eaa448050d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40646",
+  "by": "rules"
+ },
+ "afb813a4fa5066ca": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40647",
+  "by": "rules"
  }
 }
