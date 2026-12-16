@@ -673476,5 +673476,34 @@
   "market": "Other",
   "event": "e35403",
   "by": "rules"
+ },
+ "34d7e57f6f4e7064": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40056",
+  "by": "rules"
+ },
+ "d34712a71eb84d8d": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40057",
+  "by": "rules"
+ },
+ "3a14ce3bfe8ad10b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e39968",
+  "by": "rules"
  }
 }
