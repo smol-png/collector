@@ -673832,5 +673832,25 @@
   "market": "Other",
   "event": "e39902",
   "by": "rules"
+ },
+ "0081012f4f463aa7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40000",
+  "by": "rules"
+ },
+ "7c5f93387a3f87aa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40071",
+  "by": "rules"
  }
 }
