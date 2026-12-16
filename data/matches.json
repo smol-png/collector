@@ -685456,5 +685456,35 @@
   "market": "Other",
   "event": "e40660",
   "by": "rules"
+ },
+ "93574898cd5f8382": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e35605",
+  "by": "rules"
+ },
+ "da85d37bbfb05447": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40757",
+  "by": "rules"
+ },
+ "ae68d7372b795789": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40758",
+  "by": "rules"
  }
 }
