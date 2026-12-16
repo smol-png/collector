@@ -688000,5 +688000,36 @@
   "market": "Other",
   "event": "e40794",
   "by": "rules"
+ },
+ "2231477082de9510": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39788",
+  "by": "rules"
+ },
+ "997497d218bf92c9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39434",
+  "by": "rules"
+ },
+ "ce4c9618df46a44a": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40894",
+  "by": "rules"
  }
 }
