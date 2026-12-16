@@ -691462,5 +691462,108 @@
   "market": "Other",
   "event": "e38118",
   "by": "rules"
+ },
+ "32aa29190030e745": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41100",
+  "by": "rules"
+ },
+ "24814a10da2d50ee": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40947",
+  "by": "rules"
+ },
+ "96dbee3cedf52407": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40998",
+  "by": "rules"
+ },
+ "9733cbc21f9a470a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40998",
+  "by": "rules"
+ },
+ "75924a7c60eb4038": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41101",
+  "by": "rules"
+ },
+ "169f1ec7af032d97": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41102",
+  "by": "rules"
+ },
+ "08129560c22f9056": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.41,
+  "market": "Stocks",
+  "event": "e41103",
+  "by": "rules"
+ },
+ "98814a49d477b4c4": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.05,
+  "market": "Stocks",
+  "event": "e32603",
+  "by": "rules"
+ },
+ "aceeb82edd596356": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 300.0,
+  "market": "Other",
+  "event": "e41104",
+  "by": "rules"
+ },
+ "bba345e827053070": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 8.12,
+  "market": "Other",
+  "event": "e41105",
+  "by": "rules"
+ },
+ "0a057c715a8cadbe": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.05,
+  "market": "Other",
+  "event": "e41106",
+  "by": "rules"
  }
 }
