@@ -689224,5 +689224,25 @@
   "market": "Crypto",
   "event": "e40953",
   "by": "rules"
+ },
+ "b4f5c04bb96c8007": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38278",
+  "by": "rules"
+ },
+ "d43be64154ad111a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40815",
+  "by": "rules"
  }
 }
