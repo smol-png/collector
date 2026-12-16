@@ -678733,5 +678733,35 @@
   "market": "AI",
   "event": "e40372",
   "by": "rules"
+ },
+ "b1a709d57051efbe": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40373",
+  "by": "rules"
+ },
+ "dd71ceec7b556871": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40374",
+  "by": "rules"
+ },
+ "8e047ad582786a20": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40375",
+  "by": "rules"
  }
 }
