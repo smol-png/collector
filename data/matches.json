@@ -685108,5 +685108,61 @@
   "market": "Macro",
   "event": "e40738",
   "by": "rules"
+ },
+ "ee2eed296efe0667": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39863",
+  "by": "rules"
+ },
+ "f5774f5419736eed": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40739",
+  "by": "rules"
+ },
+ "a3e73c7df93040ef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40740",
+  "by": "rules"
+ },
+ "6daf727ac14eaa3f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40741",
+  "by": "rules"
+ },
+ "18c24bbeeda03a3a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40742",
+  "by": "rules"
+ },
+ "9bb485c11500f997": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40743",
+  "by": "rules"
  }
 }
