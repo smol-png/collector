@@ -690980,5 +690980,34 @@
   "market": "Other",
   "event": "e41068",
   "by": "rules"
+ },
+ "91be8593a6baef56": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41069",
+  "by": "rules"
+ },
+ "c320e5b0039832ac": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41070",
+  "by": "rules"
+ },
+ "a146236b22099176": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40681",
+  "by": "rules"
  }
 }
