@@ -676140,5 +676140,63 @@
   "market": "Other",
   "event": "e37607",
   "by": "rules"
+ },
+ "3c59811ff61e5137": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40206",
+  "by": "rules"
+ },
+ "6ac0249f988419fd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40207",
+  "by": "rules"
+ },
+ "7144cfe5a403387e": {
+  "type": "explainer",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40208",
+  "by": "rules"
+ },
+ "18af81544fb202c0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40209",
+  "by": "rules"
+ },
+ "30d84699d581916b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40155",
+  "by": "rules"
+ },
+ "d66ae6d9dffdf2f8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40210",
+  "by": "rules"
  }
 }
