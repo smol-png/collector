@@ -684153,5 +684153,43 @@
   "market": "Other",
   "event": "e40344",
   "by": "rules"
+ },
+ "148664355bc78a6c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40679",
+  "by": "rules"
+ },
+ "b941f261c5005897": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40472",
+  "by": "rules"
+ },
+ "f7388ef25940164d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40686",
+  "by": "rules"
+ },
+ "3ef81587315b005d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40675",
+  "by": "rules"
  }
 }
