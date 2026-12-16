@@ -690599,5 +690599,34 @@
   "market": "Other",
   "event": "e41043",
   "by": "rules"
+ },
+ "84d9d48a830ac02f": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41044",
+  "by": "rules"
+ },
+ "780eb7501c9b74c2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41045",
+  "by": "rules"
+ },
+ "c7f5bb6d8943b033": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41046",
+  "by": "rules"
  }
 }
