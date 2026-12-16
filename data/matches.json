@@ -690505,5 +690505,45 @@
   "market": "Other",
   "event": "e41036",
   "by": "rules"
+ },
+ "79fbb64b4fc8a92d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41013",
+  "by": "rules"
+ },
+ "72ec73cd5f7899cb": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 200.0,
+  "market": "Stocks",
+  "event": "e41037",
+  "by": "rules"
+ },
+ "93d58f27f71aa847": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41038",
+  "by": "rules"
+ },
+ "c9f152094e5019a2": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 8500.0,
+  "market": "Stocks",
+  "event": "e40553",
+  "by": "rules"
  }
 }
