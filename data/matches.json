@@ -675853,5 +675853,34 @@
   "market": "Other",
   "event": "e40185",
   "by": "rules"
+ },
+ "a082d39983d04bc8": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40186",
+  "by": "rules"
+ },
+ "43137304e453715c": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40187",
+  "by": "rules"
+ },
+ "6748fbcfa316312d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37903",
+  "by": "rules"
  }
 }
