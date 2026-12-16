@@ -683179,5 +683179,34 @@
   "market": "Crypto",
   "event": "e33959",
   "by": "rules"
+ },
+ "0add4846a4774e5b": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40598",
+  "by": "rules"
+ },
+ "eee588f4921a57e9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40643",
+  "by": "rules"
+ },
+ "b7a509ea17b36679": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40644",
+  "by": "rules"
  }
 }
