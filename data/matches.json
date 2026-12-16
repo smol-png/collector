@@ -689204,5 +689204,25 @@
   "market": "AI",
   "event": "e40951",
   "by": "rules"
+ },
+ "23cc335a97f558df": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40952",
+  "by": "rules"
+ },
+ "e05167c9adb144d9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40953",
+  "by": "rules"
  }
 }
