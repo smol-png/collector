@@ -679583,5 +679583,27 @@
   "market": "AI",
   "event": "e40342",
   "by": "rules"
+ },
+ "8d58c5fe29107b33": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40420",
+  "by": "rules"
+ },
+ "b5a683d7a5bf76fa": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e39327",
+  "by": "rules"
  }
 }
