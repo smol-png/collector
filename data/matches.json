@@ -670962,5 +670962,41 @@
   "market": "Other",
   "event": "e39912",
   "by": "rules"
+ },
+ "8cb37863f4e3856b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39905",
+  "by": "rules"
+ },
+ "14d1870c343641d0": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 4.65,
+  "market": "Stocks",
+  "event": "e39823",
+  "by": "rules"
+ },
+ "6974a4357fbe725a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 3.6,
+  "market": "Stocks",
+  "event": "e39913",
+  "by": "rules"
+ },
+ "030bacc8331d74bd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 13300.0,
+  "market": "AI",
+  "event": "e39914",
+  "by": "rules"
  }
 }
