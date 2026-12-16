@@ -673183,5 +673183,16 @@
   "market": "Stocks",
   "event": "e40040",
   "by": "rules"
+ },
+ "8c324add3110d5b5": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e33959",
+  "by": "rules"
  }
 }
