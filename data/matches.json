@@ -688143,5 +688143,34 @@
   "market": "Stocks",
   "event": "e40423",
   "by": "rules"
+ },
+ "a497dad7e2d41f26": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": 16.0,
+  "market": "Crypto",
+  "event": "e38541",
+  "by": "rules"
+ },
+ "c3bc1631c5b7d2aa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40878",
+  "by": "rules"
+ },
+ "89c9229eddde3bbd": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40899",
+  "by": "rules"
  }
 }
