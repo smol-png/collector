@@ -681854,5 +681854,54 @@
   "market": "Other",
   "event": "e40573",
   "by": "rules"
+ },
+ "3a9649bd14b424d4": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 8500.0,
+  "market": "Stocks",
+  "event": "e40553",
+  "by": "rules"
+ },
+ "939d27f64c839178": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40574",
+  "by": "rules"
+ },
+ "3c6387cfc131d2a8": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40575",
+  "by": "rules"
+ },
+ "3c6c5fa7655b4d4d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40576",
+  "by": "rules"
+ },
+ "15a684c40d15ed49": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 8500.0,
+  "market": "Stocks",
+  "event": "e40553",
+  "by": "rules"
  }
 }
