@@ -680504,5 +680504,32 @@
   "market": "Macro",
   "event": "e40487",
   "by": "rules"
+ },
+ "ae7568680d09a5df": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37387",
+  "by": "rules"
+ },
+ "0388aebfa800a1d7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40488",
+  "by": "rules"
+ },
+ "6d8767120fa9b3bf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 236000.0,
+  "market": "Other",
+  "event": "e40422",
+  "by": "rules"
  }
 }
