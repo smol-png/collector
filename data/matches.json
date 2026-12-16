@@ -688049,5 +688049,25 @@
   "market": "Other",
   "event": "e40895",
   "by": "rules"
+ },
+ "47aec49fe5ea2459": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 200.0,
+  "market": "Stocks",
+  "event": "e39909",
+  "by": "rules"
+ },
+ "81f9b54d7d07731e": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40368",
+  "by": "rules"
  }
 }
