@@ -691701,5 +691701,26 @@
   "market": "Stocks",
   "event": "e41114",
   "by": "rules"
+ },
+ "3459c1d54b013f4b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": 25000.0,
+  "market": "AI",
+  "event": "e39759",
+  "by": "rules"
+ },
+ "d38c56044690d09c": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41115",
+  "by": "rules"
  }
 }
