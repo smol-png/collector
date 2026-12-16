@@ -686904,5 +686904,36 @@
   "market": "Other",
   "event": "e40836",
   "by": "rules"
+ },
+ "acb314802e2397a0": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40837",
+  "by": "rules"
+ },
+ "8e7fb6198086e88b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40838",
+  "by": "rules"
+ },
+ "14f7234dcc963f72": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40839",
+  "by": "rules"
  }
 }
