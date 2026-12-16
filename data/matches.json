@@ -683679,5 +683679,45 @@
   "market": "Other",
   "event": "e40669",
   "by": "rules"
+ },
+ "2b864cd9edb7096f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40670",
+  "by": "rules"
+ },
+ "b1879d053cdea178": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40252",
+  "by": "rules"
+ },
+ "b7a6c91ba344bea8": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40671",
+  "by": "rules"
+ },
+ "7873419cfcd3d25b": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40664",
+  "by": "rules"
  }
 }
