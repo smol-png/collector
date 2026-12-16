@@ -674267,5 +674267,25 @@
   "market": "Other",
   "event": "e40095",
   "by": "rules"
+ },
+ "d49b003118ebb27d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e40096",
+  "by": "rules"
+ },
+ "a0b51b33f148418c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40097",
+  "by": "rules"
  }
 }
