@@ -684227,5 +684227,45 @@
   "market": "Other",
   "event": "e39370",
   "by": "rules"
+ },
+ "4c87bc2c082efcca": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40696",
+  "by": "rules"
+ },
+ "4eb0f54605200c00": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": 83.0,
+  "market": "Other",
+  "event": "e40575",
+  "by": "rules"
+ },
+ "bdda9b3727bb5666": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39788",
+  "by": "rules"
+ },
+ "83726b1f9143780d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39354",
+  "by": "rules"
  }
 }
