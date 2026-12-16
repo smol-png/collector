@@ -682896,5 +682896,16 @@
   "market": "Stocks",
   "event": "e37615",
   "by": "rules"
+ },
+ "86f0783893458dda": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40630",
+  "by": "rules"
  }
 }
