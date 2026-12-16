@@ -681733,5 +681733,52 @@
   "market": "Stocks",
   "event": "e40553",
   "by": "rules"
+ },
+ "e44e140d30830596": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40561",
+  "by": "rules"
+ },
+ "6d3ac33bbf7fbb52": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40562",
+  "by": "rules"
+ },
+ "c5274c9db04caed7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40563",
+  "by": "rules"
+ },
+ "25499050c7877ef5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40564",
+  "by": "rules"
+ },
+ "d00e407b709c6d47": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40565",
+  "by": "rules"
  }
 }
