@@ -678763,5 +678763,34 @@
   "market": "Crypto",
   "event": "e40375",
   "by": "rules"
+ },
+ "0ba828d62b3fd159": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39295",
+  "by": "rules"
+ },
+ "e0d4d8fc8d3a4930": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37719",
+  "by": "rules"
+ },
+ "bd0a326e41e3157c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40376",
+  "by": "rules"
  }
 }
