@@ -684781,5 +684781,43 @@
   "market": "Macro",
   "event": "e40727",
   "by": "rules"
+ },
+ "0dce6dddcbe304b8": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40314",
+  "by": "rules"
+ },
+ "bd917bcf86112ccb": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 15.0,
+  "market": "Other",
+  "event": "e40359",
+  "by": "rules"
+ },
+ "d8928aa1369e9b05": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40728",
+  "by": "rules"
+ },
+ "4ad9985f4c0dbe67": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39990",
+  "by": "rules"
  }
 }
