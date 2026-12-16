@@ -675760,5 +675760,17 @@
   "market": "Stocks",
   "event": "e40168",
   "by": "rules"
+ },
+ "d8d98d28d757e077": {
+  "type": "explainer",
+  "category": "Politics",
+  "tickers": [
+   "BTC",
+   "LTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e37436",
+  "by": "rules"
  }
 }
