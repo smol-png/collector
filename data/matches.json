@@ -688436,5 +688436,45 @@
   "market": "AI",
   "event": "e40910",
   "by": "rules"
+ },
+ "b281a9030b44f5f1": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40911",
+  "by": "rules"
+ },
+ "73c7f6f4a55ca031": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40912",
+  "by": "rules"
+ },
+ "9cdfc44ea6195eec": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40913",
+  "by": "rules"
+ },
+ "b4f95f979604a3bb": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40418",
+  "by": "rules"
  }
 }
