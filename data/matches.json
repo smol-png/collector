@@ -692935,5 +692935,20 @@
   "market": "Other",
   "event": "e40500",
   "by": "rules"
+ },
+ "41e8b4437f399b8e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "AMZN",
+   "GOOGL",
+   "META",
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37862",
+  "by": "rules"
  }
 }
