@@ -684819,5 +684819,81 @@
   "market": "Other",
   "event": "e39990",
   "by": "rules"
+ },
+ "760a4617ba781bcf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37446",
+  "by": "rules"
+ },
+ "08588743af5c03e4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 133000.0,
+  "market": "Other",
+  "event": "e40629",
+  "by": "rules"
+ },
+ "b16bc00482ef58b7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e29394",
+  "by": "rules"
+ },
+ "0aeed90d883a993c": {
+  "type": "analysis",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40729",
+  "by": "rules"
+ },
+ "244c7e8f7ed3d935": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 2000.0,
+  "market": "Other",
+  "event": "e40518",
+  "by": "rules"
+ },
+ "669e956038c2bff8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 36400.0,
+  "market": "Other",
+  "event": "e39434",
+  "by": "rules"
+ },
+ "a332d5169b27f5c3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 5.0,
+  "market": "Other",
+  "event": "e40730",
+  "by": "rules"
+ },
+ "b4646a7d617a5a21": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": 3.5,
+  "market": "Crypto",
+  "event": "e40685",
+  "by": "rules"
  }
 }
