@@ -680774,5 +680774,17 @@
   "market": "Stocks",
   "event": "e40503",
   "by": "rules"
+ },
+ "04bffecb7b81c17a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37862",
+  "by": "rules"
  }
 }
