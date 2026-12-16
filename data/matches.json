@@ -681401,5 +681401,25 @@
   "market": "Crypto",
   "event": "e40539",
   "by": "rules"
+ },
+ "40d2387cfb6bf31b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40540",
+  "by": "rules"
+ },
+ "4a606c00aac7320c": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40539",
+  "by": "rules"
  }
 }
