@@ -683237,5 +683237,25 @@
   "market": "Other",
   "event": "e40647",
   "by": "rules"
+ },
+ "1d1b43071895fe1a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40260",
+  "by": "rules"
+ },
+ "6db752421e230378": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": 18000.0,
+  "market": "Stocks",
+  "event": "e40648",
+  "by": "rules"
  }
 }
