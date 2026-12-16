@@ -677708,5 +677708,34 @@
   "market": "Crypto",
   "event": "e40314",
   "by": "rules"
+ },
+ "2c296f0d16c13444": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39592",
+  "by": "rules"
+ },
+ "f7620d70e6597137": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40277",
+  "by": "rules"
+ },
+ "fac3859aad73ed57": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "LINK"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40261",
+  "by": "rules"
  }
 }
