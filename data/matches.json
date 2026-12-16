@@ -688855,5 +688855,34 @@
   "market": "Stocks",
   "event": "e40553",
   "by": "rules"
+ },
+ "f00ee5ae5c6e8b1a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38885",
+  "by": "rules"
+ },
+ "69b2204a9ff8a9e3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 8500.0,
+  "market": "Stocks",
+  "event": "e40553",
+  "by": "rules"
+ },
+ "d55b7162404ad80b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40932",
+  "by": "rules"
  }
 }
