@@ -686486,5 +686486,47 @@
   "market": "Other",
   "event": "e40814",
   "by": "rules"
+ },
+ "61b9f16818a62b05": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40815",
+  "by": "rules"
+ },
+ "5620eed44f3166d1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40816",
+  "by": "rules"
+ },
+ "b269dcedc7abda20": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.06,
+  "market": "Crypto",
+  "event": "e38299",
+  "by": "rules"
+ },
+ "f81141cce662a596": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40252",
+  "by": "rules"
  }
 }
