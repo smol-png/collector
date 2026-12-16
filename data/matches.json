@@ -689173,5 +689173,25 @@
   "market": "Crypto",
   "event": "e40307",
   "by": "rules"
+ },
+ "1eea80c998e5d101": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40949",
+  "by": "rules"
+ },
+ "3baa79cfc52f937d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40950",
+  "by": "rules"
  }
 }
