@@ -679001,5 +679001,54 @@
   "market": "AI",
   "event": "e40387",
   "by": "rules"
+ },
+ "535a42eec950973a": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40346",
+  "by": "rules"
+ },
+ "74b6e956d3b46848": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40388",
+  "by": "rules"
+ },
+ "8d21bbcd9e1e0a4a": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40143",
+  "by": "rules"
+ },
+ "d600ed406e56b804": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e38384",
+  "by": "rules"
+ },
+ "a264c81a940dc8af": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40389",
+  "by": "rules"
  }
 }
