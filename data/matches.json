@@ -683746,5 +683746,25 @@
   "market": "Other",
   "event": "e40674",
   "by": "rules"
+ },
+ "e0b20fe203e30aff": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e30269",
+  "by": "rules"
+ },
+ "106d666054c521f8": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40675",
+  "by": "rules"
  }
 }
