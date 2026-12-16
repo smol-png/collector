@@ -680804,5 +680804,36 @@
   "market": "Other",
   "event": "e40483",
   "by": "rules"
+ },
+ "ad3c54a9751dccd4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40505",
+  "by": "rules"
+ },
+ "65ac4e005a31e6a3": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40506",
+  "by": "rules"
+ },
+ "d6f7df95b6e6145d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40507",
+  "by": "rules"
  }
 }
