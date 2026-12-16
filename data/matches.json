@@ -677901,5 +677901,27 @@
   "market": "Other",
   "event": "e37719",
   "by": "rules"
+ },
+ "b509ef108aac310c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40324",
+  "by": "rules"
+ },
+ "046f12618548f7e8": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "AAPL",
+   "COIN",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40325",
+  "by": "rules"
  }
 }
