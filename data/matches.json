@@ -671966,5 +671966,52 @@
   "market": "Other",
   "event": "e35605",
   "by": "rules"
+ },
+ "c64d4dc47b7764be": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e39972",
+  "by": "rules"
+ },
+ "910e963c51a62c80": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38481",
+  "by": "rules"
+ },
+ "667cd0f7a58eafd1": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38481",
+  "by": "rules"
+ },
+ "4ee1cb434439b55f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38756",
+  "by": "rules"
+ },
+ "3ca648bb8114f171": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 22600.0,
+  "market": "Other",
+  "event": "e39857",
+  "by": "rules"
  }
 }
