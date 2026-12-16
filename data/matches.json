@@ -692414,5 +692414,43 @@
   "market": "Crypto",
   "event": "e41163",
   "by": "rules"
+ },
+ "ccb52caddbf177cc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41164",
+  "by": "rules"
+ },
+ "e5f56a034bb0aad3": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41165",
+  "by": "rules"
+ },
+ "e3a5e8accf5f9fbb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41166",
+  "by": "rules"
+ },
+ "b42571e0297cc619": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41167",
+  "by": "rules"
  }
 }
