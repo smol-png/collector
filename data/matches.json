@@ -671937,5 +671937,25 @@
   "market": "Crypto",
   "event": "e39970",
   "by": "rules"
+ },
+ "1715833d161c9b1f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e39592",
+  "by": "rules"
+ },
+ "cefac65301c08e01": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39971",
+  "by": "rules"
  }
 }
