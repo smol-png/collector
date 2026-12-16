@@ -673640,5 +673640,17 @@
   "market": "Other",
   "event": "e40059",
   "by": "rules"
+ },
+ "22513d5e2b35ed26": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40064",
+  "by": "rules"
  }
 }
