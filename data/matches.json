@@ -683593,5 +683593,46 @@
   "market": "AI",
   "event": "e40663",
   "by": "rules"
+ },
+ "410322bd51817360": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40664",
+  "by": "rules"
+ },
+ "a55728176176502a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40623",
+  "by": "rules"
+ },
+ "6b016da76e47d8ea": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "HYPE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40665",
+  "by": "rules"
+ },
+ "ae3a25a6ac86ede4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "DOGE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40666",
+  "by": "rules"
  }
 }
