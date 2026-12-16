@@ -679703,5 +679703,26 @@
   "market": "Other",
   "event": "e40428",
   "by": "rules"
+ },
+ "5b06247de955529c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40429",
+  "by": "rules"
+ },
+ "68d80117292a6233": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "AAPL",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40418",
+  "by": "rules"
  }
 }
