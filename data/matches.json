@@ -672375,5 +672375,52 @@
   "market": "Stocks",
   "event": "e39996",
   "by": "rules"
+ },
+ "2b2d38cae888e0e8": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39416",
+  "by": "rules"
+ },
+ "c7da7d78b445dfa8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.27,
+  "market": "Stocks",
+  "event": "e17187",
+  "by": "rules"
+ },
+ "725d65ca20ab386b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.03,
+  "market": "Stocks",
+  "event": "e38849",
+  "by": "rules"
+ },
+ "9c6fa3bd6950aaae": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 2.74,
+  "market": "Stocks",
+  "event": "e39997",
+  "by": "rules"
+ },
+ "d6f340ace4d4768f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 10.0,
+  "market": "Stocks",
+  "event": "e38670",
+  "by": "rules"
  }
 }
