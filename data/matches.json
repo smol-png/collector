@@ -691619,5 +691619,47 @@
   "market": "Other",
   "event": "e41110",
   "by": "rules"
+ },
+ "41c99d132f70be9c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41111",
+  "by": "rules"
+ },
+ "18ce5a3cd20bbf8f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1000.0,
+  "market": "AI",
+  "event": "e40694",
+  "by": "rules"
+ },
+ "757b8a541b09f4cd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1000.0,
+  "market": "AI",
+  "event": "e40694",
+  "by": "rules"
+ },
+ "61f00474259d6b69": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1000.0,
+  "market": "AI",
+  "event": "e40694",
+  "by": "rules"
  }
 }
