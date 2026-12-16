@@ -689533,5 +689533,36 @@
   "market": "AI",
   "event": "e40973",
   "by": "rules"
+ },
+ "d86ae2d68d0e010a": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40974",
+  "by": "rules"
+ },
+ "12b6d6353a32ed55": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40975",
+  "by": "rules"
+ },
+ "224e4e86a8d6f731": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40872",
+  "by": "rules"
  }
 }
