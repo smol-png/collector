@@ -694395,5 +694395,44 @@
   "market": "AI",
   "event": "e41284",
   "by": "rules"
+ },
+ "7e2f46a770d7f432": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41237",
+  "by": "rules"
+ },
+ "3e1f26020d48634d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 827.0,
+  "market": "Other",
+  "event": "e41285",
+  "by": "rules"
+ },
+ "23a251e9f05101c4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41277",
+  "by": "rules"
+ },
+ "a3b296248ff8ab67": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41286",
+  "by": "rules"
  }
 }
