@@ -706471,5 +706471,54 @@
   "market": "AI",
   "event": "e41978",
   "by": "rules"
+ },
+ "96c6620efef45eb9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41957",
+  "by": "rules"
+ },
+ "06bbc4ebbbe9fbab": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38206",
+  "by": "rules"
+ },
+ "d2a83886715055c4": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41979",
+  "by": "rules"
+ },
+ "726027ac052826fd": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40057",
+  "by": "rules"
+ },
+ "5acbf5393d1f54c6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41980",
+  "by": "rules"
  }
 }
