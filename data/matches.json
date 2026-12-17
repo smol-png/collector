@@ -715794,5 +715794,25 @@
   "market": "Stocks",
   "event": "e39856",
   "by": "rules"
+ },
+ "ee9c5cc614367c65": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42474",
+  "by": "rules"
+ },
+ "733cd64511e5c5a9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42489",
+  "by": "rules"
  }
 }
