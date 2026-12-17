@@ -695253,5 +695253,79 @@
   "market": "AI",
   "event": "e37466",
   "by": "rules"
+ },
+ "08b4481cffa1c8f7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.2,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
+ },
+ "be9c8c22d6e14298": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 45.4,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "de33a16b76b95dc1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38756",
+  "by": "rules"
+ },
+ "cdd986a16b0aaf5e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41331",
+  "by": "rules"
+ },
+ "ad0c3d8abc1fef2a": {
+  "type": "explainer",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41332",
+  "by": "rules"
+ },
+ "6e111dcb2cbf3528": {
+  "type": "explainer",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41332",
+  "by": "rules"
+ },
+ "98f984f73ab2a392": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 86.0,
+  "market": "Stocks",
+  "event": "e41333",
+  "by": "rules"
+ },
+ "625d8a7e46ce725f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.05,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
  }
 }
