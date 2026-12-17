@@ -700184,5 +700184,61 @@
   "market": "Other",
   "event": "e41607",
   "by": "rules"
+ },
+ "3c5ac172e2ec76b8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41608",
+  "by": "rules"
+ },
+ "e6a9d4ff6b29d45f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41609",
+  "by": "rules"
+ },
+ "8701ab342bea524c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41610",
+  "by": "rules"
+ },
+ "ce0f69737f4fce92": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41611",
+  "by": "rules"
+ },
+ "1319b985418acdbe": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40057",
+  "by": "rules"
+ },
+ "5fc84790d4f91e56": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41612",
+  "by": "rules"
  }
 }
