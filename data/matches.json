@@ -701883,5 +701883,108 @@
   "market": "Macro",
   "event": "e41701",
   "by": "rules"
+ },
+ "e529a8ab677e9ed5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41635",
+  "by": "rules"
+ },
+ "714f389f36b6632c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37385",
+  "by": "rules"
+ },
+ "eecbcfd686caf469": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41705",
+  "by": "rules"
+ },
+ "f454e6864770c8d8": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41705",
+  "by": "rules"
+ },
+ "71c5a37918eef18c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41706",
+  "by": "rules"
+ },
+ "8b308b3049a8f6bc": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40326",
+  "by": "rules"
+ },
+ "272d6f1c5397021c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41707",
+  "by": "rules"
+ },
+ "dd256d0c3cc66f05": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41707",
+  "by": "rules"
+ },
+ "94e423f7fb9de464": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.06,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
+ },
+ "909f5599c4df2b28": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 2.8,
+  "market": "Stocks",
+  "event": "e32603",
+  "by": "rules"
+ },
+ "81b63d9f3dd5534a": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41708",
+  "by": "rules"
  }
 }
