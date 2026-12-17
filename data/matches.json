@@ -706796,5 +706796,34 @@
   "market": "Other",
   "event": "e41991",
   "by": "rules"
+ },
+ "2c243da12f1b58da": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41992",
+  "by": "rules"
+ },
+ "2bd089d31b52df4c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38206",
+  "by": "rules"
+ },
+ "bc7a247c1aa28f3b": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": 1000.0,
+  "market": "Crypto",
+  "event": "e41993",
+  "by": "rules"
  }
 }
