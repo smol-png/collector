@@ -708226,5 +708226,43 @@
   "market": "AI",
   "event": "e42071",
   "by": "rules"
+ },
+ "2a9f7768ae35bda6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42072",
+  "by": "rules"
+ },
+ "4234005d3a0adf7e": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41923",
+  "by": "rules"
+ },
+ "d865e1e6c43782db": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42073",
+  "by": "rules"
+ },
+ "38e1c6e32313fb16": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42074",
+  "by": "rules"
  }
 }
