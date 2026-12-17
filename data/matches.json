@@ -713117,5 +713117,27 @@
   "market": "Other",
   "event": "e42338",
   "by": "rules"
+ },
+ "b1d56f01dc98f63d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42339",
+  "by": "rules"
+ },
+ "6bb644081cc8f5d5": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42340",
+  "by": "rules"
  }
 }
