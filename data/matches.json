@@ -704149,5 +704149,57 @@
   "market": "AI",
   "event": "e41842",
   "by": "rules"
+ },
+ "0a7e703f3a2c8302": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40734",
+  "by": "rules"
+ },
+ "238d7c85997f551a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37862",
+  "by": "rules"
+ },
+ "bcba538af04db0f4": {
+  "type": "explainer",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41843",
+  "by": "rules"
+ },
+ "d4dbe7b4a7642b68": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41439",
+  "by": "rules"
+ },
+ "486141e828bf1c89": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41844",
+  "by": "rules"
  }
 }
