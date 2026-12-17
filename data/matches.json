@@ -706767,5 +706767,25 @@
   "market": "Stocks",
   "event": "e41988",
   "by": "rules"
+ },
+ "2203060e02a09b41": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41989",
+  "by": "rules"
+ },
+ "f2a1f8e619cde608": {
+  "type": "roundup",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41990",
+  "by": "rules"
  }
 }
