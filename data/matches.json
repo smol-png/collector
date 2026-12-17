@@ -703663,5 +703663,52 @@
   "market": "AI",
   "event": "e41806",
   "by": "rules"
+ },
+ "d817acbe292bb6ad": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41807",
+  "by": "rules"
+ },
+ "f5fb8ecf96515f3a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38206",
+  "by": "rules"
+ },
+ "facdcc90b3d0b563": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41808",
+  "by": "rules"
+ },
+ "d9f1d28500665f29": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41809",
+  "by": "rules"
+ },
+ "66131d6523a4c55d": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38609",
+  "by": "rules"
  }
 }
