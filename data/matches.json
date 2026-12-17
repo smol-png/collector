@@ -712068,5 +712068,28 @@
   "market": "Crypto",
   "event": "e42273",
   "by": "rules"
+ },
+ "23c0abaee38bbcd8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH",
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42052",
+  "by": "rules"
+ },
+ "c7a696943c88d26c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40709",
+  "by": "rules"
  }
 }
