@@ -707363,5 +707363,34 @@
   "market": "Other",
   "event": "e39788",
   "by": "rules"
+ },
+ "10a65c3ba33fbd86": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42021",
+  "by": "rules"
+ },
+ "489019b9f36169d1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 600.0,
+  "market": "AI",
+  "event": "e41918",
+  "by": "rules"
+ },
+ "be8e2979902d808d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42022",
+  "by": "rules"
  }
 }
