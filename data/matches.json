@@ -699870,5 +699870,27 @@
   "market": "AI",
   "event": "e37903",
   "by": "rules"
+ },
+ "9fca88744b52e31a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41571",
+  "by": "rules"
+ },
+ "a502548eff66bc55": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41588",
+  "by": "rules"
  }
 }
