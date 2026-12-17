@@ -697827,5 +697827,25 @@
   "market": "Other",
   "event": "e39304",
   "by": "rules"
+ },
+ "28e68b0006c2ccc0": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41463",
+  "by": "rules"
+ },
+ "250453ecadab4b64": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41163",
+  "by": "rules"
  }
 }
