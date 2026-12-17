@@ -693753,5 +693753,118 @@
   "market": "Crypto",
   "event": "e41118",
   "by": "rules"
+ },
+ "038d546f173ba091": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41247",
+  "by": "rules"
+ },
+ "08e4d0aa01308116": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.18,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
+ },
+ "513fec316b77ff79": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.2,
+  "market": "Stocks",
+  "event": "e41211",
+  "by": "rules"
+ },
+ "4d56ec5505c6c38c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.25,
+  "market": "Stocks",
+  "event": "e41248",
+  "by": "rules"
+ },
+ "e02250d873bdd5f1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e40145",
+  "by": "rules"
+ },
+ "de8666664c98d2f9": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41249",
+  "by": "rules"
+ },
+ "80f6d619dadf585f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41249",
+  "by": "rules"
+ },
+ "f2ea68ff38a7ef42": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 6.0,
+  "market": "Stocks",
+  "event": "e41250",
+  "by": "rules"
+ },
+ "c574fc195bd8ece0": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41237",
+  "by": "rules"
+ },
+ "4ed55f0c338600f2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": 12.0,
+  "market": "Stocks",
+  "event": "e41251",
+  "by": "rules"
+ },
+ "e9be8208217353df": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2.0,
+  "market": "Stocks",
+  "event": "e41252",
+  "by": "rules"
+ },
+ "56cfba8ce75bcd8c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.14,
+  "market": "Stocks",
+  "event": "e36359",
+  "by": "rules"
  }
 }
