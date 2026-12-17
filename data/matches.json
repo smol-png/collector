@@ -713274,5 +713274,36 @@
   "market": "Stocks",
   "event": "e42350",
   "by": "rules"
+ },
+ "8c2ee4ccbd106a24": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42351",
+  "by": "rules"
+ },
+ "da2acfd9d4cc5111": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42352",
+  "by": "rules"
+ },
+ "3c75b1511626a8ce": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 36000.0,
+  "market": "Stocks",
+  "event": "e42353",
+  "by": "rules"
  }
 }
