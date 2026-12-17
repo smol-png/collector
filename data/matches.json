@@ -710675,5 +710675,25 @@
   "market": "Crypto",
   "event": "e42198",
   "by": "rules"
+ },
+ "378c5e419978885e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 13000.0,
+  "market": "Stocks",
+  "event": "e42199",
+  "by": "rules"
+ },
+ "17367caf9d999959": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42200",
+  "by": "rules"
  }
 }
