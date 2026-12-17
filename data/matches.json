@@ -700823,5 +700823,54 @@
   "market": "Crypto",
   "event": "e40348",
   "by": "rules"
+ },
+ "f3ecdba35e4ef4d8": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 10000.0,
+  "market": "Other",
+  "event": "e41642",
+  "by": "rules"
+ },
+ "93dee5b1cff292fd": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41643",
+  "by": "rules"
+ },
+ "a26948f970266bc8": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41644",
+  "by": "rules"
+ },
+ "517d545f34b9a7a8": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 1000.0,
+  "market": "Stocks",
+  "event": "e41641",
+  "by": "rules"
+ },
+ "bc2a59a223adbfff": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40057",
+  "by": "rules"
  }
 }
