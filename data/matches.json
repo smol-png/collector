@@ -705144,5 +705144,45 @@
   "market": "Other",
   "event": "e41900",
   "by": "rules"
+ },
+ "1b9cc4287c1b4aa5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40425",
+  "by": "rules"
+ },
+ "3d3ac8319fc37fd4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41901",
+  "by": "rules"
+ },
+ "6192e5477570c0e6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "DOGE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41902",
+  "by": "rules"
+ },
+ "5227278b5cf1c509": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41386",
+  "by": "rules"
  }
 }
