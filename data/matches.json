@@ -703157,5 +703157,36 @@
   "market": "Stocks",
   "event": "e41773",
   "by": "rules"
+ },
+ "409f313ad62bac45": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38609",
+  "by": "rules"
+ },
+ "43ebfa8f6b6cf4e6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38206",
+  "by": "rules"
+ },
+ "0436ab18940ad404": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e38299",
+  "by": "rules"
  }
 }
