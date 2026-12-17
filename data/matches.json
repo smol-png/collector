@@ -708903,5 +708903,43 @@
   "market": "Other",
   "event": "e42066",
   "by": "rules"
+ },
+ "644ada6c2bcc4b2f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41782",
+  "by": "rules"
+ },
+ "b66b2aa38abe20b5": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41713",
+  "by": "rules"
+ },
+ "b4cdaecaffae163f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42105",
+  "by": "rules"
+ },
+ "2f98a7516acded9b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40582",
+  "by": "rules"
  }
 }
