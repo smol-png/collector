@@ -695691,5 +695691,41 @@
   "market": "AI",
   "event": "e41354",
   "by": "rules"
+ },
+ "28feef9599d6b321": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41355",
+  "by": "rules"
+ },
+ "28f7dca6ee4b59b6": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 100000000.0,
+  "market": "AI",
+  "event": "e41354",
+  "by": "rules"
+ },
+ "d6dc9cd157bdc0b2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41356",
+  "by": "rules"
+ },
+ "6a004bf1a78e042b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40937",
+  "by": "rules"
  }
 }
