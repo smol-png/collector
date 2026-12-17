@@ -710617,5 +710617,43 @@
   "market": "Other",
   "event": "e42193",
   "by": "rules"
+ },
+ "04037096c389cc7d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42194",
+  "by": "rules"
+ },
+ "aeb31ad884fb72eb": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42195",
+  "by": "rules"
+ },
+ "b1300e1f59748af7": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41195",
+  "by": "rules"
+ },
+ "644b1af467e1da3f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42196",
+  "by": "rules"
  }
 }
