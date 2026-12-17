@@ -694365,5 +694365,17 @@
   "market": "Macro",
   "event": "e40657",
   "by": "rules"
+ },
+ "c98afa468903536c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41237",
+  "by": "rules"
  }
 }
