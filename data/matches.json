@@ -700680,5 +700680,25 @@
   "market": "Stocks",
   "event": "e41631",
   "by": "rules"
+ },
+ "e22a3b8887d176a5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e37746",
+  "by": "rules"
+ },
+ "8901879f8b7fc330": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41632",
+  "by": "rules"
  }
 }
