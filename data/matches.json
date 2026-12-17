@@ -701135,5 +701135,25 @@
   "market": "Stocks",
   "event": "e41662",
   "by": "rules"
+ },
+ "24d42d85d9e383b0": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": 1000000.0,
+  "market": "Stocks",
+  "event": "e41663",
+  "by": "rules"
+ },
+ "6d92b0c9ec15011e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 21000.0,
+  "market": "AI",
+  "event": "e41664",
+  "by": "rules"
  }
 }
