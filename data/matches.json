@@ -714770,5 +714770,34 @@
   "market": "AI",
   "event": "e38421",
   "by": "rules"
+ },
+ "a57113e26ef1c978": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e40938",
+  "by": "rules"
+ },
+ "9c01546ab64316c4": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42429",
+  "by": "rules"
+ },
+ "29a1ee99d13565bc": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42430",
+  "by": "rules"
  }
 }
