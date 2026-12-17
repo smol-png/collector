@@ -701664,5 +701664,63 @@
   "market": "Other",
   "event": "e41694",
   "by": "rules"
+ },
+ "cbfb8c689c59119a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41695",
+  "by": "rules"
+ },
+ "b1644953e3321b43": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41696",
+  "by": "rules"
+ },
+ "9da4c75f2e60878b": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41697",
+  "by": "rules"
+ },
+ "2f74f63432ce2b33": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41607",
+  "by": "rules"
+ },
+ "7ceb7ff120ae238e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41698",
+  "by": "rules"
+ },
+ "6e62899998220761": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41699",
+  "by": "rules"
  }
 }
