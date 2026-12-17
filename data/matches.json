@@ -707228,5 +707228,32 @@
   "market": "Other",
   "event": "e41894",
   "by": "rules"
+ },
+ "05e980ae6cdf4308": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41701",
+  "by": "rules"
+ },
+ "8be9d482793d3ce9": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41452",
+  "by": "rules"
+ },
+ "4e27ab03eb69ce9c": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38609",
+  "by": "rules"
  }
 }
