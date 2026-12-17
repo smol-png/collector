@@ -715205,5 +715205,34 @@
   "market": "Stocks",
   "event": "e42456",
   "by": "rules"
+ },
+ "5a3beb9741d0aeca": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42458",
+  "by": "rules"
+ },
+ "72e52e42a2f6e147": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42459",
+  "by": "rules"
+ },
+ "9a37922206acc80a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42460",
+  "by": "rules"
  }
 }
