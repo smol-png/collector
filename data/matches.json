@@ -712035,5 +712035,27 @@
   "market": "Other",
   "event": "e42271",
   "by": "rules"
+ },
+ "999429addac1696a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37567",
+  "by": "rules"
+ },
+ "6a5370d63d9c7ece": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42272",
+  "by": "rules"
  }
 }
