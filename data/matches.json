@@ -702224,5 +702224,45 @@
   "market": "Crypto",
   "event": "e41720",
   "by": "rules"
+ },
+ "7392953d39bab7b0": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38609",
+  "by": "rules"
+ },
+ "cb166d1ba7eeba3d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41721",
+  "by": "rules"
+ },
+ "3fdad7166635dfa4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41719",
+  "by": "rules"
+ },
+ "a33f672fab0d977e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41722",
+  "by": "rules"
  }
 }
