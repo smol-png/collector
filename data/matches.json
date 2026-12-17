@@ -700792,5 +700792,36 @@
   "market": "Other",
   "event": "e41639",
   "by": "rules"
+ },
+ "9b079f6b0183f725": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41640",
+  "by": "rules"
+ },
+ "1c8ff34bf4a430ce": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 1000.0,
+  "market": "Stocks",
+  "event": "e41641",
+  "by": "rules"
+ },
+ "adbafe02ef8a5a49": {
+  "type": "live",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e40348",
+  "by": "rules"
  }
 }
