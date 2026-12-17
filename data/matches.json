@@ -703197,5 +703197,36 @@
   "market": "Other",
   "event": "e41774",
   "by": "rules"
+ },
+ "a544541e0621a4dd": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41648",
+  "by": "rules"
+ },
+ "f8abd81967ac5b59": {
+  "type": "live",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39389",
+  "by": "rules"
+ },
+ "d90a8e9d56d62a6d": {
+  "type": "live",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39389",
+  "by": "rules"
  }
 }
