@@ -707098,5 +707098,34 @@
   "market": "Crypto",
   "event": "e41982",
   "by": "rules"
+ },
+ "046c963f8b5af776": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41923",
+  "by": "rules"
+ },
+ "9af4842ee31e8bd1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42006",
+  "by": "rules"
+ },
+ "6b87e0e94c084b1e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42007",
+  "by": "rules"
  }
 }
