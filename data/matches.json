@@ -707201,5 +707201,32 @@
   "market": "Stocks",
   "event": "e42013",
   "by": "rules"
+ },
+ "da76145ce824cc31": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42014",
+  "by": "rules"
+ },
+ "d52ab99950a2e11b": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42015",
+  "by": "rules"
+ },
+ "f964ba9294c219c1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41894",
+  "by": "rules"
  }
 }
