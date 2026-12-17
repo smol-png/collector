@@ -694105,5 +694105,17 @@
   "market": "Other",
   "event": "e41267",
   "by": "rules"
+ },
+ "78da516a5c76679c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41237",
+  "by": "rules"
  }
 }
