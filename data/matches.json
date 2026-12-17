@@ -711017,5 +711017,25 @@
   "market": "Other",
   "event": "e40798",
   "by": "rules"
+ },
+ "ab0c787e9c4a7c7a": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41724",
+  "by": "rules"
+ },
+ "5b6a5c14730c7575": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "LINK"
+  ],
+  "usd_m": 36000.0,
+  "market": "Crypto",
+  "event": "e42219",
+  "by": "rules"
  }
 }
