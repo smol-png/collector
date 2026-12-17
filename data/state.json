@@ -1,55 +1,55 @@
 {
  "_gdelt": {
-  "cursor": 27,
-  "pause_until": "2026-12-17T12:16:47Z"
+  "cursor": 29,
+  "pause_until": "2026-12-17T12:31:47Z"
  },
  "aljazeera": {
   "etag": "W/\"914ad955e49a8a3c113e9ff3a175c761\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:00:21 GMT",
   "newest_item": "2026-12-17T11:44:57Z"
  },
  "axios": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:00:07 GMT",
   "newest_item": "2026-12-17T12:00:07Z"
  },
  "bbc-business": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:12:46Z"
  },
  "bbc-mideast": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T11:22:57Z"
  },
  "bbc-world": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:13:04Z"
  },
  "benzinga": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
-  "modified": "Thu, 17 Dec 2026 12:15:47 GMT",
+  "last_ok": "2026-12-17T12:16:47Z",
+  "modified": "Thu, 17 Dec 2026 12:16:47 GMT",
   "newest_item": "2026-12-17T12:06:05Z"
  },
  "bitcoinmagazine": {
   "etag": "\"6eca97909cf7940c7b5f71a6e4072d31\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 01:42:41 GMT",
   "newest_item": "2026-12-16T21:30:12Z"
  },
  "bloomberg-business": {
-  "etag": "W/\"3116-OY6FwpYQRjs2A3uLYYcUy/38JUk\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"3158-lDAf2kDgtsPpVhKlhI7OCHHyXIY\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
-  "newest_item": "2026-12-17T12:06:39Z"
+  "newest_item": "2026-12-17T12:15:27Z"
  },
  "bloomberg-crypto": {
   "etag": "W/\"c0c-aftjmJAH2ZCya+Def0gfBuy6SQ8\"",
@@ -58,159 +58,159 @@
   "newest_item": "2026-12-17T07:33:22Z"
  },
  "bloomberg-economics": {
-  "etag": "W/\"3900-uc4ZLVih32RZ+BqcZcVPw42ocAs\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"3900-uqVeBT3fURR03hj4ZArOYyb9t1g\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:00:04Z"
  },
  "bloomberg-industries": {
-  "etag": "W/\"3acf-zKBF79r7cXgZbLFFCYESVLoV/sM\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"3acf-fOBpqLChTVGrh1XdgqjjikCre8g\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T11:45:00Z"
  },
  "bloomberg-markets": {
-  "etag": "W/\"3b02-PmIPyf1PiW7D6jM8sqoVsnnvDsM\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"3b02-wlH90pfTSIGcaSIBWSGHJDObbu8\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:11:40Z"
  },
  "bloomberg-politics": {
-  "etag": "W/\"3a3b-hl6o+pHPK3n0tp+8+JF6lui/u+I\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"3a17-EISLGq04zKYw2yhCZmBuOBnPEPQ\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
-  "newest_item": "2026-12-17T12:05:35Z"
+  "newest_item": "2026-12-17T12:10:23Z"
  },
  "bloomberg-tech": {
-  "etag": "W/\"3ee7-GwDscGZqFW1eAC2WBSd+ZleMbtw\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"3f3c-ueRLU7FiZ01idfMVePw0+WishJk\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:02:01Z"
  },
  "businessinsider": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T10:45:01Z"
  },
  "cbs": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:13:23 GMT",
   "newest_item": "2026-12-17T11:30:09Z"
  },
  "cftc": {
   "etag": "W/\"1797486347\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 05:45:47 GMT",
   "newest_item": "2026-12-15T18:52:36Z"
  },
  "cnbc-business": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:00:01Z"
  },
  "cnbc-earnings": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-16T19:42:05Z"
  },
  "cnbc-economy": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T08:56:23Z"
  },
  "cnbc-finance": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T05:07:40Z"
  },
  "cnbc-investing": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:01:45Z"
  },
  "cnbc-politics": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:09:13Z"
  },
  "cnbc-tech": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:14:17Z"
  },
  "cnbc-top": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:14:39Z"
  },
  "cnbc-world": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:09:59Z"
  },
  "coinbase-blog": {},
  "coindesk": {
   "etag": "W/\"TmtunRLpJIbknWCDFZVeQ0ZJGUE\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 11:06:15 GMT",
   "newest_item": "2026-12-17T11:06:15Z"
  },
  "cointelegraph": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:13:58 GMT",
   "newest_item": "2026-12-17T11:39:11Z"
  },
  "cryptonews": {
   "etag": "W/\"a109c3ec43efc5f7d04457471ba865d2\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 11:40:42 GMT",
   "newest_item": "2026-12-17T11:40:40Z"
  },
  "cryptoslate": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 11:39:20 GMT",
   "newest_item": "2026-12-17T11:04:22Z"
  },
  "decrypt": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:15:16 GMT",
   "newest_item": "2026-12-16T22:15:02Z"
  },
  "fed": {
   "etag": "W/\"9ee4cab48889dd1:0\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Fri, 11 Dec 2026 16:00:13 GMT",
   "newest_item": "2026-12-11T16:00:00Z"
  },
  "fortune": {
   "etag": "W/\"af952aad7ecf2e8e72e57f8b0f810af5\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 11:30:39 GMT",
   "newest_item": "2026-12-17T11:30:00Z"
  },
  "ft-companies": {
-  "etag": "W/\"3039-Z78k8a9I2P60xfnMyyYMoHXAONk\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"3039-UkMGGaybI4SvJGCBS4vx1LN5Lxc\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T10:51:44Z"
  },
  "ft-home": {
   "etag": "W/\"212e-FhJ6/xt8wSMLTMlPIA5SLe48NF0\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:05:21Z"
  },
@@ -426,203 +426,203 @@
  },
  "guardian-business": {
   "etag": "W/\"hash-5468095142274197167\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:04:48Z"
  },
  "guardian-world": {
-  "etag": "W/\"hash-455924163991322145\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"hash-4169651681293168229\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:01:08Z"
  },
  "investing-economy": {
   "etag": "W/\"1280-662d3385aebf6\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:06:23 GMT",
   "newest_item": "2026-12-17T11:50:05Z"
  },
  "investing-news": {
   "etag": "W/\"1292-662d3385a47e2\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:06:23 GMT",
   "newest_item": "2026-12-17T12:01:16Z"
  },
  "investing-stocks": {
   "etag": "W/\"12d2-662d3385aa98c\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:06:23 GMT",
   "newest_item": "2026-12-17T12:01:16Z"
  },
  "iranintl": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
-  "modified": "Thu, 17 Dec 2026 12:15:57 GMT",
+  "last_ok": "2026-12-17T12:16:47Z",
+  "modified": "Thu, 17 Dec 2026 12:17:37 GMT",
   "newest_item": "2026-12-17T11:15:45Z"
  },
  "kraken-blog": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thursday, 17-Dec-2026 12:09:02 UTC",
   "newest_item": "2026-12-16T00:00:00Z"
  },
  "mw-bulletins": {
   "etag": "W/\"129f-Yuk1tp9ScjpyY2+UBFCL/o/xujY\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-16T23:29:04Z"
  },
  "mw-marketpulse": {
-  "etag": "W/\"33db-OvLYVxEJhmGmUatnI2R9ViFH3aM\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"33db-vC+ch8PAe4NZ/UjGMQxtvmAemfw\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2025-07-03T12:36:00Z"
  },
  "mw-realtime": {
-  "etag": "W/\"1415-tfe4pWbxtGieHpIlJ4hrd6CmT/g\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"1415-24fdrPzNH4NjxQBjB96TSXz7ZvI\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2025-06-11T07:09:00Z"
  },
  "mw-top": {
   "etag": "W/\"21db-Mws/PUHci8sTC9JutMeIp6bPF1Y\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:15:00Z"
  },
  "nbc": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:01:10Z"
  },
  "npr": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T10:00:00Z"
  },
  "nyt-business": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T11:45:04Z"
  },
  "nyt-world": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:10:00Z"
  },
  "ofac": {},
  "politico": {
   "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
-  "modified": "Thu, 17 Dec 2026 12:14:59 GMT",
+  "last_ok": "2026-12-17T12:16:47Z",
+  "modified": "Thu, 17 Dec 2026 12:17:02 GMT",
   "newest_item": "2026-12-16T22:33:54Z"
  },
  "sec": {
   "etag": "\"1797507159\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 11:32:39 GMT",
   "newest_item": "2026-12-16T14:30:24Z"
  },
  "semafor": {
   "etag": "W/\"7e0e43b66ee05b08a2e16114adcd5f59\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 11:42:08 GMT",
   "newest_item": "2026-12-17T11:41:22Z"
  },
  "techcrunch": {
   "etag": "W/\"6850b15ecc5d6b141cba642d84220363\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 09:30:12 GMT",
   "newest_item": "2026-12-17T04:53:24Z"
  },
  "theblock": {
   "etag": "W/\"9c06c518cdef353d53e3ce1e6cc2d667\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:01:50 GMT",
   "newest_item": "2026-12-17T11:08:57Z"
  },
  "thedefiant": {
   "etag": "W/\"be75522e303ad9e1de1e58c517dd1d2d540f1732cd57c9ace4fe4139dd8810c8\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T11:59:17Z"
  },
  "thehill": {
   "etag": "W/\"63b145688f3e45f0e660a49610200ebd\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 11:36:25 GMT",
   "newest_item": "2026-12-17T11:00:00Z"
  },
  "theinformation": {
   "etag": "W/\"e6c18c54fa3d4665fe36c90475342dd5\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 09:54:04 GMT",
   "newest_item": "2026-12-17T01:01:25Z"
  },
  "theverge": {
   "etag": "W/\"80c38bcaba2493e284fce789fdf88b2f\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:00:00Z"
  },
  "timesofisrael": {},
  "treasury": {},
  "truth-archive": {
-  "etag": null,
-  "last_ok": "2026-12-17T12:15:47Z",
-  "modified": "Thu, 17 Dec 2026 12:15:49 GMT",
-  "newest_item": "2026-12-17T12:13:35Z"
+  "etag": "W/\"397d9-662d35aff9894\"",
+  "last_ok": "2026-12-17T12:16:47Z",
+  "modified": "Thu, 17 Dec 2026 12:16:04 GMT",
+  "newest_item": "2026-12-17T12:15:02Z"
  },
  "truth-trump": {},
  "unchained": {
   "etag": "W/\"8d0875cc0c09ce908d3a808573e99731\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 12:09:24 GMT",
   "newest_item": "2026-12-17T12:00:32Z"
  },
  "whitehouse": {
   "etag": "W/\"777eec9dbed87490a5d32b0e9c5d3212\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": "Thu, 17 Dec 2026 04:58:37 GMT",
   "newest_item": "2026-12-17T04:58:36Z"
  },
  "wsj-business": {
   "etag": "W/\"eae4-ZqpIGeWoklF10xzUv4NQ5/Ufmh8\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:08:00Z"
  },
  "wsj-economy": {
-  "etag": "W/\"695e-B8GNRjtNj+71cUlHMgS4fiUO7BY\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"695e-kHMIPzTSzsjziON8V0okdPaNY+s\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:10:00Z"
  },
  "wsj-markets": {
-  "etag": "W/\"a288-gI+6hnoVnDtrahyJd5zec+jSdWE\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"a1cd-xaUOLxLW4hSy8n6RfZK5+ZGkPi0\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
-  "newest_item": "2026-12-17T12:02:00Z"
+  "newest_item": "2026-12-17T12:15:00Z"
  },
  "wsj-politics": {
   "etag": "W/\"49bf-bDbTKQj1dT9hX12Uc0mam0LABRk\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:00:00Z"
  },
  "wsj-tech": {
-  "etag": "W/\"6de9-+6zR5y35ucvvf2WP/1vf1pEZLXU\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "etag": "W/\"6de9-eEy93DMGBLWK2Ognq5NxcMAjtU0\"",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T10:45:00Z"
  },
  "wsj-world": {
   "etag": "W/\"d39b-tudlXcdGi6UaHSxB9k9zDM+TKg8\"",
-  "last_ok": "2026-12-17T12:15:47Z",
+  "last_ok": "2026-12-17T12:16:47Z",
   "modified": null,
   "newest_item": "2026-12-17T12:10:00Z"
  },
