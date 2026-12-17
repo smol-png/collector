@@ -713903,5 +713903,25 @@
   "market": "Other",
   "event": "e42380",
   "by": "rules"
+ },
+ "c00ddc3fdfe41e7a": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42047",
+  "by": "rules"
+ },
+ "bae63f0503ca5b9d": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42149",
+  "by": "rules"
  }
 }
