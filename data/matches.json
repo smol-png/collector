@@ -709446,5 +709446,34 @@
   "market": "Stocks",
   "event": "e42129",
   "by": "rules"
+ },
+ "25533bb7bb69a175": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e42130",
+  "by": "rules"
+ },
+ "7273f5224356b4cc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42085",
+  "by": "rules"
+ },
+ "fa1544037adebe52": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42067",
+  "by": "rules"
  }
 }
