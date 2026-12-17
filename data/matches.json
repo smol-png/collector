@@ -715149,5 +715149,32 @@
   "market": "Stocks",
   "event": "e37746",
   "by": "rules"
+ },
+ "cb2ff44b4c042fbe": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42454",
+  "by": "rules"
+ },
+ "3a771e59e8b28cdf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42455",
+  "by": "rules"
+ },
+ "4c6a27df7c6433d6": {
+  "type": "live",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42456",
+  "by": "rules"
  }
 }
