@@ -694872,5 +694872,26 @@
   "market": "Other",
   "event": "e41312",
   "by": "rules"
+ },
+ "7a497b06d003d945": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41313",
+  "by": "rules"
+ },
+ "8579556731346485": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "AMZN",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41314",
+  "by": "rules"
  }
 }
