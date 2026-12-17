@@ -711654,5 +711654,25 @@
   "market": "Stocks",
   "event": "e42195",
   "by": "rules"
+ },
+ "3da1aa5db186bd10": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40789",
+  "by": "rules"
+ },
+ "9cafe1f8c387cb7b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42252",
+  "by": "rules"
  }
 }
