@@ -706852,5 +706852,25 @@
   "market": "Other",
   "event": "e41982",
   "by": "rules"
+ },
+ "0bdd90849bdad149": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41982",
+  "by": "rules"
+ },
+ "071e84b3f8eb0059": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38206",
+  "by": "rules"
  }
 }
