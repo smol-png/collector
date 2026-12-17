@@ -710883,5 +710883,38 @@
   "market": "Other",
   "event": "e42085",
   "by": "rules"
+ },
+ "2dd698594b5746c9": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42210",
+  "by": "rules"
+ },
+ "eaafd796c5f51f51": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42211",
+  "by": "rules"
+ },
+ "be6a5efd569726f1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42212",
+  "by": "rules"
  }
 }
