@@ -705285,5 +705285,25 @@
   "market": "Crypto",
   "event": "e41339",
   "by": "rules"
+ },
+ "bf0f472b918221c0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41910",
+  "by": "rules"
+ },
+ "4ec93a5f5f1f4b55": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41911",
+  "by": "rules"
  }
 }
