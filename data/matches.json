@@ -704527,5 +704527,43 @@
   "market": "AI",
   "event": "e41863",
   "by": "rules"
+ },
+ "da054cce721e335b": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41864",
+  "by": "rules"
+ },
+ "cb35348d644a85ec": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e38121",
+  "by": "rules"
+ },
+ "5fe0ddf9f5a53f98": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41413",
+  "by": "rules"
+ },
+ "1567b6aba49ed520": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 17000.0,
+  "market": "AI",
+  "event": "e41865",
+  "by": "rules"
  }
 }
