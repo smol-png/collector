@@ -709104,5 +709104,36 @@
   "market": "Other",
   "event": "e42115",
   "by": "rules"
+ },
+ "4f05108f4909e561": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42116",
+  "by": "rules"
+ },
+ "08a91d6567cdb363": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42117",
+  "by": "rules"
+ },
+ "003e49ece95b6b9b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e38121",
+  "by": "rules"
  }
 }
