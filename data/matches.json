@@ -704706,5 +704706,43 @@
   "market": "Other",
   "event": "e41873",
   "by": "rules"
+ },
+ "92f6c320f0b0d53f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41874",
+  "by": "rules"
+ },
+ "a93e40b27f550c7b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41801",
+  "by": "rules"
+ },
+ "5b1ef5ee97c40ea0": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41875",
+  "by": "rules"
+ },
+ "02a5d2733a8ce735": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e41876",
+  "by": "rules"
  }
 }
