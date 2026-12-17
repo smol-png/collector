@@ -705997,5 +705997,53 @@
   "market": "AI",
   "event": "e41925",
   "by": "rules"
+ },
+ "bd05efae39e20762": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 25000.0,
+  "market": "Other",
+  "event": "e41939",
+  "by": "rules"
+ },
+ "93453cc0ad30a51f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41953",
+  "by": "rules"
+ },
+ "c8d720cf35233ba4": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 100.0,
+  "market": "AI",
+  "event": "e41954",
+  "by": "rules"
+ },
+ "e26c16ad92640e59": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41955",
+  "by": "rules"
+ },
+ "21dc9f8729529649": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "SOL",
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41956",
+  "by": "rules"
  }
 }
