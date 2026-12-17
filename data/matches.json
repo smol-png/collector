@@ -709055,5 +709055,27 @@
   "market": "Other",
   "event": "e42112",
   "by": "rules"
+ },
+ "7a2231b74fe18edb": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e40582",
+  "by": "rules"
+ },
+ "e1beda06deea51b9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42113",
+  "by": "rules"
  }
 }
