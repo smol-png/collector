@@ -703785,5 +703785,34 @@
   "market": "Other",
   "event": "e41814",
   "by": "rules"
+ },
+ "7f0dac8ce1be1862": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41795",
+  "by": "rules"
+ },
+ "dde34fa168cbb1dc": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40902",
+  "by": "rules"
+ },
+ "4ed7ab0f300f2b0d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41815",
+  "by": "rules"
  }
 }
