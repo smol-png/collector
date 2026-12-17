@@ -701995,5 +701995,34 @@
   "market": "Other",
   "event": "e41709",
   "by": "rules"
+ },
+ "3e3b5471eaa6baaf": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41710",
+  "by": "rules"
+ },
+ "9ad9c220223c9df9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41702",
+  "by": "rules"
+ },
+ "61926ce131a211a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37567",
+  "by": "rules"
  }
 }
