@@ -697371,5 +697371,27 @@
   "market": "Other",
   "event": "e41439",
   "by": "rules"
+ },
+ "860d45765e24e4f3": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 17000.0,
+  "market": "AI",
+  "event": "e40901",
+  "by": "rules"
+ },
+ "d530f4f745fb08eb": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41440",
+  "by": "rules"
  }
 }
