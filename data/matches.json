@@ -713401,5 +713401,16 @@
   "market": "Other",
   "event": "e42338",
   "by": "rules"
+ },
+ "e027d3d57bd9c69c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42360",
+  "by": "rules"
  }
 }
