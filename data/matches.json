@@ -709596,5 +709596,65 @@
   "market": "AI",
   "event": "e42111",
   "by": "rules"
+ },
+ "dff743e4527b75a1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42138",
+  "by": "rules"
+ },
+ "1a70427553871843": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39389",
+  "by": "rules"
+ },
+ "a51fc4c80073eadd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42113",
+  "by": "rules"
+ },
+ "1c9afda640b572c7": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42139",
+  "by": "rules"
+ },
+ "e227857cb9316092": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41591",
+  "by": "rules"
+ },
+ "3ee5011450dc8d0c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 800.0,
+  "market": "Other",
+  "event": "e41950",
+  "by": "rules"
  }
 }
