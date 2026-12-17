@@ -699892,5 +699892,37 @@
   "market": "Crypto",
   "event": "e41588",
   "by": "rules"
+ },
+ "acb15019a44cadff": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41589",
+  "by": "rules"
+ },
+ "ff15398ed712cea2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41590",
+  "by": "rules"
+ },
+ "53dada9c0789426f": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e40418",
+  "by": "rules"
  }
 }
