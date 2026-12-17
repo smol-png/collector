@@ -694470,5 +694470,25 @@
   "market": "Other",
   "event": "e41290",
   "by": "rules"
+ },
+ "63b332c687aa87db": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e38223",
+  "by": "rules"
+ },
+ "ef2c2efd90dcb7b7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41291",
+  "by": "rules"
  }
 }
