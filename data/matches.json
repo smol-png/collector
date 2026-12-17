@@ -707985,5 +707985,52 @@
   "market": "Crypto",
   "event": "e42052",
   "by": "rules"
+ },
+ "7cc3070ac8a3e273": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42053",
+  "by": "rules"
+ },
+ "a8bd2713d681a707": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42054",
+  "by": "rules"
+ },
+ "a5681aa157d6a742": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42055",
+  "by": "rules"
+ },
+ "dc1433dab0415a66": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42056",
+  "by": "rules"
+ },
+ "17d22e8818bdcbab": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42057",
+  "by": "rules"
  }
 }
