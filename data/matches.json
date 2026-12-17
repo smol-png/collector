@@ -704045,5 +704045,26 @@
   "market": "Crypto",
   "event": "e41835",
   "by": "rules"
+ },
+ "02d28a227a1261b2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41812",
+  "by": "rules"
+ },
+ "24ed1544a2844e91": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37862",
+  "by": "rules"
  }
 }
