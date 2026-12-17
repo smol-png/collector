@@ -714517,5 +714517,25 @@
   "market": "Other",
   "event": "e42413",
   "by": "rules"
+ },
+ "18dac9bb4518165f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42414",
+  "by": "rules"
+ },
+ "1bf2cd3e92572fcb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41632",
+  "by": "rules"
  }
 }
