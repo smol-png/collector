@@ -715021,5 +715021,27 @@
   "market": "AI",
   "event": "e40300",
   "by": "rules"
+ },
+ "a88e099b19b128c9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e39389",
+  "by": "rules"
+ },
+ "f33ca1c90a0cda15": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42446",
+  "by": "rules"
  }
 }
