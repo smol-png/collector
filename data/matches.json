@@ -703755,5 +703755,26 @@
   "market": "Macro",
   "event": "e41385",
   "by": "rules"
+ },
+ "18928c13086c42fe": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41778",
+  "by": "rules"
+ },
+ "171653cb8a5fdcd9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41813",
+  "by": "rules"
  }
 }
