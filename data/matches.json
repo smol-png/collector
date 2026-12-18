@@ -729954,5 +729954,25 @@
   "market": "Crypto",
   "event": "e43344",
   "by": "rules"
+ },
+ "3f326781ade38fd9": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43345",
+  "by": "rules"
+ },
+ "c2283e62c1ad33bb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e43346",
+  "by": "rules"
  }
 }
