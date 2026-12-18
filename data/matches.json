@@ -716634,5 +716634,17 @@
   "market": "Other",
   "event": "e42271",
   "by": "rules"
+ },
+ "6a95d8ed7558494d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "AMZN",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42532",
+  "by": "rules"
  }
 }
