@@ -717088,5 +717088,43 @@
   "market": "Other",
   "event": "e41571",
   "by": "rules"
+ },
+ "4dbc2da40d194940": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42559",
+  "by": "rules"
+ },
+ "cd48f346e5068f8a": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e42560",
+  "by": "rules"
+ },
+ "2ce9e058a05ebc80": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42561",
+  "by": "rules"
+ },
+ "b79e00c0949c8e58": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42175",
+  "by": "rules"
  }
 }
