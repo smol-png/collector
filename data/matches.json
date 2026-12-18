@@ -731778,5 +731778,36 @@
   "market": "Crypto",
   "event": "e43464",
   "by": "rules"
+ },
+ "4711d09c5a9590e7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e43391",
+  "by": "rules"
+ },
+ "a707949036e4d7e6": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e43391",
+  "by": "rules"
+ },
+ "87f5100c0598d4af": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42456",
+  "by": "rules"
  }
 }
