@@ -722698,5 +722698,27 @@
   "market": "Crypto",
   "event": "e33959",
   "by": "rules"
+ },
+ "d24ce15df0e413bd": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42884",
+  "by": "rules"
+ },
+ "e67046edd09b9523": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42885",
+  "by": "rules"
  }
 }
