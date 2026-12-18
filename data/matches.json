@@ -728919,5 +728919,43 @@
   "market": "Other",
   "event": "e43286",
   "by": "rules"
+ },
+ "9962263a9b93cca7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43287",
+  "by": "rules"
+ },
+ "00e7d463f4297586": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43288",
+  "by": "rules"
+ },
+ "49cc5ad15c560606": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42881",
+  "by": "rules"
+ },
+ "ce68be318f98ce8f": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42428",
+  "by": "rules"
  }
 }
