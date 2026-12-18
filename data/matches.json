@@ -725165,5 +725165,62 @@
   "market": "Stocks",
   "event": "e37781",
   "by": "rules"
+ },
+ "0e90fb1dde48aa96": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e43051",
+  "by": "rules"
+ },
+ "7328b7e470f38c32": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43052",
+  "by": "rules"
+ },
+ "66a0fe779b5bc060": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e43053",
+  "by": "rules"
+ },
+ "cb2dce8476b8cd39": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42127",
+  "by": "rules"
+ },
+ "8e5175711bfa5328": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43054",
+  "by": "rules"
+ },
+ "cbed5f0ba761cc65": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43055",
+  "by": "rules"
  }
 }
