@@ -725890,5 +725890,36 @@
   "market": "Crypto",
   "event": "e43104",
   "by": "rules"
+ },
+ "c725a28f528e4e81": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META",
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e37862",
+  "by": "rules"
+ },
+ "6ca6d818f276530a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43105",
+  "by": "rules"
+ },
+ "5b072841d7539d27": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43106",
+  "by": "rules"
  }
 }
