@@ -719384,5 +719384,61 @@
   "market": "Other",
   "event": "e42691",
   "by": "rules"
+ },
+ "8ebecc428cae587f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 0.35,
+  "market": "AI",
+  "event": "e40229",
+  "by": "rules"
+ },
+ "f987d2baf2405d60": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 0.04,
+  "market": "Stocks",
+  "event": "e41208",
+  "by": "rules"
+ },
+ "ce00a07b79809db6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 1.17,
+  "market": "Stocks",
+  "event": "e36359",
+  "by": "rules"
+ },
+ "3a14a8978ed42806": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.67,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "d53260341e1d7ffc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.22,
+  "market": "Stocks",
+  "event": "e39947",
+  "by": "rules"
+ },
+ "cd172a548c553a5f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 10.0,
+  "market": "Stocks",
+  "event": "e37214",
+  "by": "rules"
  }
 }
