@@ -732180,5 +732180,45 @@
   "market": "AI",
   "event": "e43106",
   "by": "rules"
+ },
+ "f4bae52df776a9c3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42685",
+  "by": "rules"
+ },
+ "837629a456ca7ed3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e41420",
+  "by": "rules"
+ },
+ "797bc3047125e2e5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43486",
+  "by": "rules"
+ },
+ "ead1db0107d08f88": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e43487",
+  "by": "rules"
  }
 }
