@@ -719974,5 +719974,27 @@
   "market": "Other",
   "event": "e42725",
   "by": "rules"
+ },
+ "fd2aad8b71dfeebd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42726",
+  "by": "rules"
+ },
+ "fe3b748b80ab2569": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e38756",
+  "by": "rules"
  }
 }
