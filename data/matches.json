@@ -719121,5 +719121,124 @@
   "market": "Crypto",
   "event": "e42673",
   "by": "rules"
+ },
+ "a455b482cb3c9381": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42664",
+  "by": "rules"
+ },
+ "e977cb9f7df9c9ee": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.44,
+  "market": "Other",
+  "event": "e41176",
+  "by": "rules"
+ },
+ "f3b7067136c54c83": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 0.8,
+  "market": "Stocks",
+  "event": "e39929",
+  "by": "rules"
+ },
+ "c6e6728324d09624": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.2,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "7da6043f6e356899": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.28,
+  "market": "Stocks",
+  "event": "e42674",
+  "by": "rules"
+ },
+ "324091c1544de1a7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42659",
+  "by": "rules"
+ },
+ "e9cb22edb69e10e6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42659",
+  "by": "rules"
+ },
+ "7b22c759c02c8c29": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e42675",
+  "by": "rules"
+ },
+ "c07f054ecf797a8c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37446",
+  "by": "rules"
+ },
+ "3b93c46be859a3fa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e37446",
+  "by": "rules"
+ },
+ "2c109691c900a444": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42676",
+  "by": "rules"
+ },
+ "427a7bd01d2db108": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42676",
+  "by": "rules"
+ },
+ "fc34b9d374bcbdba": {
+  "type": "analysis",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42677",
+  "by": "rules"
  }
 }
