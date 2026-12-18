@@ -723128,5 +723128,34 @@
   "market": "Other",
   "event": "e42915",
   "by": "rules"
+ },
+ "eb5abf4cc3276322": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42916",
+  "by": "rules"
+ },
+ "f8a4f3c6c9f6d11f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42913",
+  "by": "rules"
+ },
+ "559d8942e96e15d4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42917",
+  "by": "rules"
  }
 }
