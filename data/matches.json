@@ -729586,5 +729586,25 @@
   "market": "Other",
   "event": "e43326",
   "by": "rules"
+ },
+ "52a6a309f929b050": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43327",
+  "by": "rules"
+ },
+ "6f094f1112a95b99": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43328",
+  "by": "rules"
  }
 }
