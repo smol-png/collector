@@ -728602,5 +728602,28 @@
   "market": "AI",
   "event": "e43261",
   "by": "rules"
+ },
+ "6242748e3a553c6e": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e43271",
+  "by": "rules"
+ },
+ "2fd1e705a53c5ba8": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "ETH",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e43272",
+  "by": "rules"
  }
 }
