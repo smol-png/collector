@@ -724143,5 +724143,44 @@
   "market": "Other",
   "event": "e42980",
   "by": "rules"
+ },
+ "c1dcf3cbd0140e17": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AAVE",
+   "ETH"
+  ],
+  "usd_m": 53.0,
+  "market": "Crypto",
+  "event": "e42981",
+  "by": "rules"
+ },
+ "f377225266037898": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42982",
+  "by": "rules"
+ },
+ "d00aec53acb03931": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42983",
+  "by": "rules"
+ },
+ "b38400e9d1bdcfdb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42984",
+  "by": "rules"
  }
 }
