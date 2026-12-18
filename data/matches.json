@@ -728425,5 +728425,25 @@
   "market": "Other",
   "event": "e43260",
   "by": "rules"
+ },
+ "ede7f354b1ff1957": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43253",
+  "by": "rules"
+ },
+ "d301a639ef0416bc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e43215",
+  "by": "rules"
  }
 }
