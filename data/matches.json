@@ -730767,5 +730767,25 @@
   "market": "Other",
   "event": "e43390",
   "by": "rules"
+ },
+ "1a419f4d988c2bc7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e41934",
+  "by": "rules"
+ },
+ "3024859dd6c03e21": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43391",
+  "by": "rules"
  }
 }
