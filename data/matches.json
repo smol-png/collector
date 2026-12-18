@@ -732838,5 +732838,34 @@
   "market": "Crypto",
   "event": "e43464",
   "by": "rules"
+ },
+ "c9603cb036e1c6b2": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43528",
+  "by": "rules"
+ },
+ "cab8e091143f273e": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e43529",
+  "by": "rules"
+ },
+ "68aa0200536f7f75": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43530",
+  "by": "rules"
  }
 }
