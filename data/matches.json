@@ -722465,5 +722465,47 @@
   "market": "Crypto",
   "event": "e42250",
   "by": "rules"
+ },
+ "b3c0502e94d04140": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42877",
+  "by": "rules"
+ },
+ "64add7e5ba0d6001": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42873",
+  "by": "rules"
+ },
+ "342cdf831a9833fd": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42874",
+  "by": "rules"
+ },
+ "94eeb0a6497623b5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41923",
+  "by": "rules"
  }
 }
