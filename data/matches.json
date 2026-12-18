@@ -731063,5 +731063,25 @@
   "market": "AI",
   "event": "e43410",
   "by": "rules"
+ },
+ "8df15ad48cfd8a51": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43411",
+  "by": "rules"
+ },
+ "b82b29c832a57262": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 30000.0,
+  "market": "Crypto",
+  "event": "e43412",
+  "by": "rules"
  }
 }
