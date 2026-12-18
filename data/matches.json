@@ -719660,5 +719660,25 @@
   "market": "Macro",
   "event": "e42704",
   "by": "rules"
+ },
+ "04120f77e3e5c4d8": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42234",
+  "by": "rules"
+ },
+ "485f1994ac7aa991": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41538",
+  "by": "rules"
  }
 }
