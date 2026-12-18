@@ -733892,5 +733892,34 @@
   "market": "AI",
   "event": "e43585",
   "by": "rules"
+ },
+ "542eecde0d20880a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42065",
+  "by": "rules"
+ },
+ "76c74ad0dfe6f556": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41559",
+  "by": "rules"
+ },
+ "1c48d46a6157a388": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e43594",
+  "by": "rules"
  }
 }
