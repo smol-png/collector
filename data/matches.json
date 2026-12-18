@@ -727574,5 +727574,25 @@
   "market": "Stocks",
   "event": "e43213",
   "by": "rules"
+ },
+ "3082c91138a71cef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43214",
+  "by": "rules"
+ },
+ "c96b35510299bf96": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e43215",
+  "by": "rules"
  }
 }
