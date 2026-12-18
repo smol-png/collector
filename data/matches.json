@@ -717422,5 +717422,17 @@
   "market": "Stocks",
   "event": "e42576",
   "by": "rules"
+ },
+ "5d70446e96efae18": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "COIN",
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42577",
+  "by": "rules"
  }
 }
