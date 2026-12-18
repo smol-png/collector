@@ -732597,5 +732597,27 @@
   "market": "Other",
   "event": "e43514",
   "by": "rules"
+ },
+ "fdf0a233938ba654": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43479",
+  "by": "rules"
+ },
+ "0a762afe628a086b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43515",
+  "by": "rules"
  }
 }
