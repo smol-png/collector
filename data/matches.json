@@ -729539,5 +729539,34 @@
   "market": "Other",
   "event": "e43323",
   "by": "rules"
+ },
+ "f8b36deaa1d9eb3d": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e43324",
+  "by": "rules"
+ },
+ "06e10340b3ff5242": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41571",
+  "by": "rules"
+ },
+ "64a3e9eb1ad75251": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e42881",
+  "by": "rules"
  }
 }
