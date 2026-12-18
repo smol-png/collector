@@ -724400,5 +724400,52 @@
   "market": "Stocks",
   "event": "e43001",
   "by": "rules"
+ },
+ "796945ec7da7840d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e42862",
+  "by": "rules"
+ },
+ "d7f28e4599d022fe": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e41787",
+  "by": "rules"
+ },
+ "acfafa3654dd4381": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e40853",
+  "by": "rules"
+ },
+ "bbab4bbcfe0d9e3e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42974",
+  "by": "rules"
+ },
+ "8f10eb5f541a76ac": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43002",
+  "by": "rules"
  }
 }
