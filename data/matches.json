@@ -728535,5 +728535,25 @@
   "market": "Other",
   "event": "e43179",
   "by": "rules"
+ },
+ "e60b32a4fb7f33a9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43266",
+  "by": "rules"
+ },
+ "58c770aab723ba83": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43267",
+  "by": "rules"
  }
 }
