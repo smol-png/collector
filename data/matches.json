@@ -732817,5 +732817,26 @@
   "market": "Other",
   "event": "e43526",
   "by": "rules"
+ },
+ "5a82d1a2d87c2d8e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META",
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43527",
+  "by": "rules"
+ },
+ "151eaf73cec5dbab": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 6300.0,
+  "market": "Crypto",
+  "event": "e43464",
+  "by": "rules"
  }
 }
