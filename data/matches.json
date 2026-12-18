@@ -725294,5 +725294,43 @@
   "market": "Other",
   "event": "e43061",
   "by": "rules"
+ },
+ "dac57f146a6b762b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42881",
+  "by": "rules"
+ },
+ "20e53a4cae0a7313": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 400000.0,
+  "market": "Crypto",
+  "event": "e43062",
+  "by": "rules"
+ },
+ "bd39ef9deab65047": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e43063",
+  "by": "rules"
+ },
+ "ee26722c36bd12df": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e42868",
+  "by": "rules"
  }
 }
