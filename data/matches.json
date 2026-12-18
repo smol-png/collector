@@ -729295,5 +729295,25 @@
   "market": "Other",
   "event": "e42504",
   "by": "rules"
+ },
+ "169f912a7aedb524": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43311",
+  "by": "rules"
+ },
+ "fa15f1be2e805a23": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e43312",
+  "by": "rules"
  }
 }
