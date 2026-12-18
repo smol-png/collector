@@ -729974,5 +729974,28 @@
   "market": "Stocks",
   "event": "e43346",
   "by": "rules"
+ },
+ "1025566a960c7d88": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN",
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e43347",
+  "by": "rules"
+ },
+ "60810535a086e0d8": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e43348",
+  "by": "rules"
  }
 }
