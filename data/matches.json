@@ -722398,5 +722398,72 @@
   "market": "Other",
   "event": "e42872",
   "by": "rules"
+ },
+ "8ef86f1c1560b7a5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e41256",
+  "by": "rules"
+ },
+ "cfe9ca48a7ab8798": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42873",
+  "by": "rules"
+ },
+ "5f597dcdccc1e652": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42874",
+  "by": "rules"
+ },
+ "22225376ba4249e2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42875",
+  "by": "rules"
+ },
+ "d0c3b06c79e33980": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42876",
+  "by": "rules"
+ },
+ "1b9270a6f87f97f2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e42175",
+  "by": "rules"
+ },
+ "7eef5beda9b594ba": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e42250",
+  "by": "rules"
  }
 }
