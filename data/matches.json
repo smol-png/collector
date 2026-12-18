@@ -733141,5 +733141,43 @@
   "market": "Crypto",
   "event": "e43542",
   "by": "rules"
+ },
+ "6f37045f7de09138": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43480",
+  "by": "rules"
+ },
+ "aeb15e3987ab3a1a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e39260",
+  "by": "rules"
+ },
+ "5c789ec9401489be": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 7000.0,
+  "market": "Crypto",
+  "event": "e43543",
+  "by": "rules"
+ },
+ "bd92c5e08b4a063c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43544",
+  "by": "rules"
  }
 }
