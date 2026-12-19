@@ -738855,5 +738855,43 @@
   "market": "Other",
   "event": "e43911",
   "by": "rules"
+ },
+ "e25e8309994d0bc5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43912",
+  "by": "rules"
+ },
+ "500ed9425a6321d1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43913",
+  "by": "rules"
+ },
+ "edff6ce144492929": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43913",
+  "by": "rules"
+ },
+ "5b398842fae6be9a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e43909",
+  "by": "rules"
  }
 }
