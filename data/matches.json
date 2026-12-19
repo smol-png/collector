@@ -740965,5 +740965,25 @@
   "market": "Macro",
   "event": "e44059",
   "by": "rules"
+ },
+ "4441a39482ff6ce8": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.06,
+  "market": "Stocks",
+  "event": "e31171",
+  "by": "rules"
+ },
+ "89cfcb7942b24362": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42229",
+  "by": "rules"
  }
 }
