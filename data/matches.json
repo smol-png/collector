@@ -740608,5 +740608,16 @@
   "market": "Other",
   "event": "e44038",
   "by": "rules"
+ },
+ "e2f0cfe45b052aef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42229",
+  "by": "rules"
  }
 }
