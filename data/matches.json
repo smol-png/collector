@@ -739780,5 +739780,43 @@
   "market": "Other",
   "event": "e43983",
   "by": "rules"
+ },
+ "211911f20d8d77c6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43715",
+  "by": "rules"
+ },
+ "c6baa2e44c820a9a": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 500000.0,
+  "market": "Stocks",
+  "event": "e43984",
+  "by": "rules"
+ },
+ "627bed3e62c2a5e9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e43985",
+  "by": "rules"
+ },
+ "f8550dd9756b4df3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43837",
+  "by": "rules"
  }
 }
