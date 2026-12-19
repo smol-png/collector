@@ -737214,5 +737214,52 @@
   "market": "Macro",
   "event": "e43800",
   "by": "rules"
+ },
+ "e5c6a45662c6d503": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.24,
+  "market": "Stocks",
+  "event": "e43801",
+  "by": "rules"
+ },
+ "9883f95c123116a2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e43802",
+  "by": "rules"
+ },
+ "86bcaf06e1708fb6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.29,
+  "market": "Stocks",
+  "event": "e43803",
+  "by": "rules"
+ },
+ "6e242f411021f391": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.09,
+  "market": "Stocks",
+  "event": "e40145",
+  "by": "rules"
+ },
+ "123ab595e9b6b52c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.44,
+  "market": "Stocks",
+  "event": "e43804",
+  "by": "rules"
  }
 }
