@@ -737894,5 +737894,52 @@
   "market": "Other",
   "event": "e43624",
   "by": "rules"
+ },
+ "975159547ff4948d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43845",
+  "by": "rules"
+ },
+ "656517daff3282bc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43845",
+  "by": "rules"
+ },
+ "55688cd04ba165ce": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42229",
+  "by": "rules"
+ },
+ "efd58ea55a7ae103": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43846",
+  "by": "rules"
+ },
+ "c2bd80602d5146f7": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43846",
+  "by": "rules"
  }
 }
