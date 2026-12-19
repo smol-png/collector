@@ -736635,5 +736635,25 @@
   "market": "AI",
   "event": "e43762",
   "by": "rules"
+ },
+ "bf5511ff18165574": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42229",
+  "by": "rules"
+ },
+ "63ea3ad0172681a6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e36359",
+  "by": "rules"
  }
 }
