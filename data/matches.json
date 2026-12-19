@@ -737625,5 +737625,43 @@
   "market": "Other",
   "event": "e43828",
   "by": "rules"
+ },
+ "0fd3269f2d6cf28d": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42557",
+  "by": "rules"
+ },
+ "78edd0a219a086f3": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.07,
+  "market": "Stocks",
+  "event": "e41305",
+  "by": "rules"
+ },
+ "5634238336a35ede": {
+  "type": "explainer",
+  "category": "Companies & earnings",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e43826",
+  "by": "rules"
+ },
+ "b4dcb70919c43f58": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43829",
+  "by": "rules"
  }
 }
