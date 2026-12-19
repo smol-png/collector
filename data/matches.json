@@ -735574,5 +735574,36 @@
   "market": "Other",
   "event": "e43701",
   "by": "rules"
+ },
+ "556f0d72b5281c49": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e43702",
+  "by": "rules"
+ },
+ "0fce042841211d71": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43703",
+  "by": "rules"
+ },
+ "566892e70895db10": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e43704",
+  "by": "rules"
  }
 }
