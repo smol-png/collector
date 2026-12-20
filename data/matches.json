@@ -745028,5 +745028,34 @@
   "market": "Other",
   "event": "e44312",
   "by": "rules"
+ },
+ "36f4d67366f79cb8": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44324",
+  "by": "rules"
+ },
+ "b320282ad74a1f62": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44325",
+  "by": "rules"
+ },
+ "47a4b4f0430f52ef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e44326",
+  "by": "rules"
  }
 }
