@@ -745776,5 +745776,27 @@
   "market": "Stocks",
   "event": "e42229",
   "by": "rules"
+ },
+ "e25fbfaf9cab3c6d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44378",
+  "by": "rules"
+ },
+ "562d771dc48f08ae": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44379",
+  "by": "rules"
  }
 }
