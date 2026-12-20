@@ -745700,5 +745700,25 @@
   "market": "Other",
   "event": "e44372",
   "by": "rules"
+ },
+ "c83fb8d79603a81e": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44373",
+  "by": "rules"
+ },
+ "4f30fc4fe229cd25": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44374",
+  "by": "rules"
  }
 }
