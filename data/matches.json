@@ -743516,5 +743516,43 @@
   "market": "Other",
   "event": "e43911",
   "by": "rules"
+ },
+ "df79d77abaffd300": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 357000.0,
+  "market": "Other",
+  "event": "e44227",
+  "by": "rules"
+ },
+ "2cc3232648cd9881": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44228",
+  "by": "rules"
+ },
+ "41d2166999294958": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44229",
+  "by": "rules"
+ },
+ "dfc7b3c8d31cbfd5": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 19.0,
+  "market": "Crypto",
+  "event": "e44230",
+  "by": "rules"
  }
 }
