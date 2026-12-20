@@ -742986,5 +742986,47 @@
   "market": "AI",
   "event": "e43715",
   "by": "rules"
+ },
+ "fa5d1bac7adbed90": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44186",
+  "by": "rules"
+ },
+ "0e756ba583bbe74c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44186",
+  "by": "rules"
+ },
+ "44f9fa0e117cfc3a": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e37214",
+  "by": "rules"
+ },
+ "cac8b9d20300810f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42229",
+  "by": "rules"
  }
 }
