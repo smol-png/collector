@@ -743046,5 +743046,26 @@
   "market": "Other",
   "event": "e44188",
   "by": "rules"
+ },
+ "af22c5528e14938c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44189",
+  "by": "rules"
+ },
+ "baeda1580fd24b54": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44190",
+  "by": "rules"
  }
 }
