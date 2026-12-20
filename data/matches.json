@@ -741971,5 +741971,34 @@
   "market": "AI",
   "event": "e44118",
   "by": "rules"
+ },
+ "3c05ef704ead1bc5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e44119",
+  "by": "rules"
+ },
+ "bfae0a80cbab0569": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e44119",
+  "by": "rules"
+ },
+ "d1b2ef97ad65e359": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42229",
+  "by": "rules"
  }
 }
