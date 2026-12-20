@@ -742225,5 +742225,25 @@
   "market": "Other",
   "event": "e44135",
   "by": "rules"
+ },
+ "33824638d4d3fdb7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.69,
+  "market": "Stocks",
+  "event": "e43651",
+  "by": "rules"
+ },
+ "5221023d525c3f68": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42229",
+  "by": "rules"
  }
 }
