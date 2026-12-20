@@ -744808,5 +744808,117 @@
   "market": "Other",
   "event": "e44309",
   "by": "rules"
+ },
+ "ac148eff0ee7afe6": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.3,
+  "market": "Stocks",
+  "event": "e43098",
+  "by": "rules"
+ },
+ "dba0875a7e265812": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.21,
+  "market": "Stocks",
+  "event": "e43801",
+  "by": "rules"
+ },
+ "043da8da19f9af44": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 1.11,
+  "market": "Stocks",
+  "event": "e44310",
+  "by": "rules"
+ },
+ "a17ae28427a7fd6c": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 100000.0,
+  "market": "Stocks",
+  "event": "e44311",
+  "by": "rules"
+ },
+ "096f30f3f6cfcfd7": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 100000.0,
+  "market": "Stocks",
+  "event": "e44311",
+  "by": "rules"
+ },
+ "dc8290fec3882efd": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44312",
+  "by": "rules"
+ },
+ "f8f4b9e5b324914f": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44312",
+  "by": "rules"
+ },
+ "500fb97964f81ec3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e44123",
+  "by": "rules"
+ },
+ "18c2da7888b89825": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.23,
+  "market": "Stocks",
+  "event": "e44313",
+  "by": "rules"
+ },
+ "f6a9de8b6456e6d2": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e43766",
+  "by": "rules"
+ },
+ "1bd1be24e74bccdf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.05,
+  "market": "Stocks",
+  "event": "e31171",
+  "by": "rules"
+ },
+ "feaa3af7d47dc54b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e43776",
+  "by": "rules"
  }
 }
