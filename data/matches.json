@@ -743554,5 +743554,52 @@
   "market": "Crypto",
   "event": "e44230",
   "by": "rules"
+ },
+ "7612e89b537114de": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44231",
+  "by": "rules"
+ },
+ "fcb64a545005f7ca": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44231",
+  "by": "rules"
+ },
+ "4f55b6de6003f041": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44232",
+  "by": "rules"
+ },
+ "09c0faab2d4b3370": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e42229",
+  "by": "rules"
+ },
+ "54b2be92eb3fda9c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44233",
+  "by": "rules"
  }
 }
