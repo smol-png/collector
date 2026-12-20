@@ -741668,5 +741668,16 @@
   "market": "Other",
   "event": "e44099",
   "by": "rules"
+ },
+ "0db58e963f1e5b09": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44100",
+  "by": "rules"
  }
 }
