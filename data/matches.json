@@ -745892,5 +745892,72 @@
   "market": "Other",
   "event": "e44385",
   "by": "rules"
+ },
+ "e5da938c88f42401": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44362",
+  "by": "rules"
+ },
+ "a01381b01daf06d6": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": 40000.0,
+  "market": "Prediction markets",
+  "event": "e44168",
+  "by": "rules"
+ },
+ "57d170f95dec341b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44386",
+  "by": "rules"
+ },
+ "dfcd9ace208b7977": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44374",
+  "by": "rules"
+ },
+ "6e3d732658e23901": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44374",
+  "by": "rules"
+ },
+ "47d624ef20124b8f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44387",
+  "by": "rules"
+ },
+ "d418e09c33987a25": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44388",
+  "by": "rules"
  }
 }
