@@ -744655,5 +744655,77 @@
   "market": "AI",
   "event": "e44299",
   "by": "rules"
+ },
+ "2bbc71fe1c475d1b": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e44300",
+  "by": "rules"
+ },
+ "b317e2ed092e090f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e44300",
+  "by": "rules"
+ },
+ "1e95907c1d21ac39": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.06,
+  "market": "Stocks",
+  "event": "e31171",
+  "by": "rules"
+ },
+ "a7a5a82e8812b19d": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.13,
+  "market": "Stocks",
+  "event": "e44301",
+  "by": "rules"
+ },
+ "40c2df9241b7a3bc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44302",
+  "by": "rules"
+ },
+ "a68e19708852942b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44302",
+  "by": "rules"
+ },
+ "3807d2fe7fe7f6d7": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44128",
+  "by": "rules"
+ },
+ "6b34fbe105dba306": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44128",
+  "by": "rules"
  }
 }
