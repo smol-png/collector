@@ -743467,5 +743467,18 @@
   "market": "Stocks",
   "event": "e44222",
   "by": "rules"
+ },
+ "9b6462fa6e0b4f8c": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44223",
+  "by": "rules"
  }
 }
