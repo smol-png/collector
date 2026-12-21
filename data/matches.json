@@ -755758,5 +755758,25 @@
   "market": "AI",
   "event": "e45005",
   "by": "rules"
+ },
+ "3f869ec1fde7da84": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44388",
+  "by": "rules"
+ },
+ "25be552b522bc2c1": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": 110.0,
+  "market": "Crypto",
+  "event": "e45029",
+  "by": "rules"
  }
 }
