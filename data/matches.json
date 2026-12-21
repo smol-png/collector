@@ -759302,5 +759302,25 @@
   "market": "Other",
   "event": "e45092",
   "by": "rules"
+ },
+ "df7fd68451007299": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45250",
+  "by": "rules"
+ },
+ "9862a5b320adb64a": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45171",
+  "by": "rules"
  }
 }
