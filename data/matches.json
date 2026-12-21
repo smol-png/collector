@@ -755509,5 +755509,25 @@
   "market": "Crypto",
   "event": "e45014",
   "by": "rules"
+ },
+ "096eba913f6db389": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45015",
+  "by": "rules"
+ },
+ "19625821eabe3cea": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45016",
+  "by": "rules"
  }
 }
