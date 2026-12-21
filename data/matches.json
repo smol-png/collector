@@ -763210,5 +763210,35 @@
   "market": "Other",
   "event": "e45335",
   "by": "rules"
+ },
+ "02cea402623aa5bf": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45475",
+  "by": "rules"
+ },
+ "f3c7dca576529db6": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e45476",
+  "by": "rules"
+ },
+ "e65e274ea94c07db": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45477",
+  "by": "rules"
  }
 }
