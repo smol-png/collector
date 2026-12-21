@@ -754225,5 +754225,17 @@
   "market": "Other",
   "event": "e44683",
   "by": "rules"
+ },
+ "3e96936cbb8da193": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44922",
+  "by": "rules"
  }
 }
