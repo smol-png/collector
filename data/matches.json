@@ -752484,5 +752484,25 @@
   "market": "AI",
   "event": "e44503",
   "by": "rules"
+ },
+ "ab873c33af358d87": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43454",
+  "by": "rules"
+ },
+ "857401b03d537c2f": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44796",
+  "by": "rules"
  }
 }
