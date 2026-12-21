@@ -756627,5 +756627,25 @@
   "market": "AI",
   "event": "e45088",
   "by": "rules"
+ },
+ "eda717e5af02f800": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45089",
+  "by": "rules"
+ },
+ "cb0f1ea57f7220e1": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45090",
+  "by": "rules"
  }
 }
