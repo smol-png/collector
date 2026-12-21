@@ -749257,5 +749257,16 @@
   "market": "Other",
   "event": "e44599",
   "by": "rules"
+ },
+ "1c9dbabe25eebfae": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": 3.5,
+  "market": "Crypto",
+  "event": "e44600",
+  "by": "rules"
  }
 }
