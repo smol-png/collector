@@ -757408,5 +757408,38 @@
   "market": "Other",
   "event": "e44248",
   "by": "rules"
+ },
+ "a024b87894ed004a": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45140",
+  "by": "rules"
+ },
+ "32834e2233a920e8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45065",
+  "by": "rules"
+ },
+ "523e830eb0eb7a89": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45141",
+  "by": "rules"
  }
 }
