@@ -753934,5 +753934,34 @@
   "market": "AI",
   "event": "e44319",
   "by": "rules"
+ },
+ "d56e0d7f6110d79b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44905",
+  "by": "rules"
+ },
+ "b595193d7cd6d03a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44906",
+  "by": "rules"
+ },
+ "e5845d8591ca90d7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1000.0,
+  "market": "AI",
+  "event": "e44907",
+  "by": "rules"
  }
 }
