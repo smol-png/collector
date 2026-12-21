@@ -761510,5 +761510,36 @@
   "market": "Crypto",
   "event": "e45380",
   "by": "rules"
+ },
+ "2a713ea7ac935c22": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45371",
+  "by": "rules"
+ },
+ "f136ad30429e6440": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45381",
+  "by": "rules"
+ },
+ "0de8c0c174b5a9c5": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45382",
+  "by": "rules"
  }
 }
