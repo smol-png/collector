@@ -754637,5 +754637,61 @@
   "market": "Prediction markets",
   "event": "e44952",
   "by": "rules"
+ },
+ "892ea5be029a0ada": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44889",
+  "by": "rules"
+ },
+ "ba57998e636d51d0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44953",
+  "by": "rules"
+ },
+ "08c2f00f2d8dfd50": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 1630.0,
+  "market": "Other",
+  "event": "e44954",
+  "by": "rules"
+ },
+ "50cdf7583e213864": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44955",
+  "by": "rules"
+ },
+ "e47e1a2729e6652e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44956",
+  "by": "rules"
+ },
+ "2ca85bae7d9abd02": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44684",
+  "by": "rules"
  }
 }
