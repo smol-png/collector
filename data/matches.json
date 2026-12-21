@@ -755861,5 +755861,25 @@
   "market": "Other",
   "event": "e44436",
   "by": "rules"
+ },
+ "3411d6597d05945d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45034",
+  "by": "rules"
+ },
+ "59a64638e9e93b7c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45035",
+  "by": "rules"
  }
 }
