@@ -759547,5 +759547,32 @@
   "market": "AI",
   "event": "e45260",
   "by": "rules"
+ },
+ "2d1b05293d8e64bc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45261",
+  "by": "rules"
+ },
+ "0ccc3651376fe447": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45262",
+  "by": "rules"
+ },
+ "efb3774f50743a1c": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45018",
+  "by": "rules"
  }
 }
