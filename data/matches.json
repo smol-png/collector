@@ -752956,5 +752956,16 @@
   "market": "Stocks",
   "event": "e44833",
   "by": "rules"
+ },
+ "d7cb46b271a1924d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": 1.0,
+  "market": "Crypto",
+  "event": "e44834",
+  "by": "rules"
  }
 }
