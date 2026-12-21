@@ -756148,5 +756148,55 @@
   "market": "AI",
   "event": "e45054",
   "by": "rules"
+ },
+ "172becb3e3224552": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44889",
+  "by": "rules"
+ },
+ "de61e950f1d83843": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45055",
+  "by": "rules"
+ },
+ "1227ad3ef9ef1c9c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45056",
+  "by": "rules"
+ },
+ "1d07e0efb047d2df": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 13000.0,
+  "market": "Stocks",
+  "event": "e45057",
+  "by": "rules"
+ },
+ "ad3a99893fbbeb1f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45058",
+  "by": "rules"
  }
 }
