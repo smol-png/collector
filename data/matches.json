@@ -757010,5 +757010,26 @@
   "market": "Other",
   "event": "e45116",
   "by": "rules"
+ },
+ "fdad4e3566f5b882": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 5700.0,
+  "market": "Crypto",
+  "event": "e45117",
+  "by": "rules"
+ },
+ "c9dea85a1927a260": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45118",
+  "by": "rules"
  }
 }
