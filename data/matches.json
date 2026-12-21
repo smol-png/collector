@@ -764096,5 +764096,36 @@
   "market": "Other",
   "event": "e45540",
   "by": "rules"
+ },
+ "49007ae725c0c8b6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45257",
+  "by": "rules"
+ },
+ "d4b5eedeb2c9a0fe": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45507",
+  "by": "rules"
+ },
+ "f88ecf499c0d8383": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45541",
+  "by": "rules"
  }
 }
