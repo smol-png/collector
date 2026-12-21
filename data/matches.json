@@ -753990,5 +753990,25 @@
   "market": "Macro",
   "event": "e44521",
   "by": "rules"
+ },
+ "21576f93aa414102": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44877",
+  "by": "rules"
+ },
+ "201d516fd2396315": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 4.97,
+  "market": "Other",
+  "event": "e44910",
+  "by": "rules"
  }
 }
