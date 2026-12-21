@@ -751241,5 +751241,37 @@
   "market": "Other",
   "event": "e44716",
   "by": "rules"
+ },
+ "4619df58f852129f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44717",
+  "by": "rules"
+ },
+ "fbc202dbd1047e7d": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "TRX",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44718",
+  "by": "rules"
+ },
+ "daec8cd73055934b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44719",
+  "by": "rules"
  }
 }
