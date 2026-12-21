@@ -752824,5 +752824,52 @@
   "market": "Other",
   "event": "e44822",
   "by": "rules"
+ },
+ "793bcd3d53be7e35": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e43454",
+  "by": "rules"
+ },
+ "5779009223ede056": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 900.0,
+  "market": "Crypto",
+  "event": "e44143",
+  "by": "rules"
+ },
+ "31b3e3cc2ac5e41f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44016",
+  "by": "rules"
+ },
+ "d2f3433dc267cae4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44823",
+  "by": "rules"
+ },
+ "94ff5de8788ceecc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44824",
+  "by": "rules"
  }
 }
