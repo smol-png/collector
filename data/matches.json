@@ -762561,5 +762561,27 @@
   "market": "Other",
   "event": "e45437",
   "by": "rules"
+ },
+ "3207625193a22d16": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45392",
+  "by": "rules"
+ },
+ "ad9c61fea647ce54": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45438",
+  "by": "rules"
  }
 }
