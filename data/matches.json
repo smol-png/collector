@@ -757441,5 +757441,55 @@
   "market": "Stocks",
   "event": "e45141",
   "by": "rules"
+ },
+ "6db3f195eca1cca1": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45142",
+  "by": "rules"
+ },
+ "a96c47d0d751105b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45140",
+  "by": "rules"
+ },
+ "461db0ead06aa5e2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44503",
+  "by": "rules"
+ },
+ "c868e2bcd630ad70": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45143",
+  "by": "rules"
+ },
+ "4dbfd197411df5c7": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e44326",
+  "by": "rules"
  }
 }
