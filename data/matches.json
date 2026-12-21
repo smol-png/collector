@@ -761801,5 +761801,36 @@
   "market": "Other",
   "event": "e45397",
   "by": "rules"
+ },
+ "adc3f902a32fc44d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45237",
+  "by": "rules"
+ },
+ "504f2eb0d1dc579a": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45398",
+  "by": "rules"
+ },
+ "0b1bf74c8130c4c6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45399",
+  "by": "rules"
  }
 }
