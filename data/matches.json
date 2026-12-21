@@ -764758,5 +764758,46 @@
   "market": "Other",
   "event": "e45582",
   "by": "rules"
+ },
+ "b787d4910b3d6df9": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44376",
+  "by": "rules"
+ },
+ "9dd27b8a21f62b96": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45583",
+  "by": "rules"
+ },
+ "04e13334ff6e2b7c": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44599",
+  "by": "rules"
+ },
+ "6cfe3e8afad64807": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45507",
+  "by": "rules"
  }
 }
