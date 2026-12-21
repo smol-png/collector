@@ -756954,5 +756954,34 @@
   "market": "Other",
   "event": "e45111",
   "by": "rules"
+ },
+ "4576218972ab5787": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45112",
+  "by": "rules"
+ },
+ "277b0329d5bd093e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45113",
+  "by": "rules"
+ },
+ "a0634a38f70672b1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44710",
+  "by": "rules"
  }
 }
