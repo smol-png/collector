@@ -755574,5 +755574,45 @@
   "market": "Stocks",
   "event": "e45019",
   "by": "rules"
+ },
+ "69c7725b502d55cf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44127",
+  "by": "rules"
+ },
+ "58056abb66efc55e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45020",
+  "by": "rules"
+ },
+ "96d91ee6154975f4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45021",
+  "by": "rules"
+ },
+ "05c2fb31c99e68bb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44736",
+  "by": "rules"
  }
 }
