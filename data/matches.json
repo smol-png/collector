@@ -759930,5 +759930,25 @@
   "market": "Crypto",
   "event": "e44494",
   "by": "rules"
+ },
+ "2e1b33357829f6ef": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45285",
+  "by": "rules"
+ },
+ "dac0be8abbeef15d": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44892",
+  "by": "rules"
  }
 }
