@@ -747606,5 +747606,34 @@
   "market": "Other",
   "event": "e44491",
   "by": "rules"
+ },
+ "9e0b1cedb5d140e9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e44492",
+  "by": "rules"
+ },
+ "83c1c4b138b94421": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": 1.42,
+  "market": "Stocks",
+  "event": "e44493",
+  "by": "rules"
+ },
+ "f92ffb5b2d6093f6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 3.17,
+  "market": "Stocks",
+  "event": "e41258",
+  "by": "rules"
  }
 }
