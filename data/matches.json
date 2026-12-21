@@ -747920,5 +747920,72 @@
   "market": "Macro",
   "event": "e44516",
   "by": "rules"
+ },
+ "28ebc41eae76c4ac": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 4.89,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "17d8bc011527f8e2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44517",
+  "by": "rules"
+ },
+ "03b2a584fe756583": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44517",
+  "by": "rules"
+ },
+ "116ada99f943932c": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44518",
+  "by": "rules"
+ },
+ "02d135043e5c2d41": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44518",
+  "by": "rules"
+ },
+ "9ba1bdf4c62726e0": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e44490",
+  "by": "rules"
+ },
+ "270043d219112c1b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.12,
+  "market": "Stocks",
+  "event": "e44519",
+  "by": "rules"
  }
 }
