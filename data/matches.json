@@ -756656,5 +756656,56 @@
   "market": "Crypto",
   "event": "e45091",
   "by": "rules"
+ },
+ "6b623d620775fc91": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44316",
+  "by": "rules"
+ },
+ "fcad50746926a944": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45092",
+  "by": "rules"
+ },
+ "fcb27ae0652dc206": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45093",
+  "by": "rules"
+ },
+ "ad9999eb1b44edfd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45094",
+  "by": "rules"
+ },
+ "f3d3eaac655ce01e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45095",
+  "by": "rules"
  }
 }
