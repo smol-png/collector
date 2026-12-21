@@ -764417,5 +764417,34 @@
   "market": "Other",
   "event": "e44319",
   "by": "rules"
+ },
+ "7928f81f77346287": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45503",
+  "by": "rules"
+ },
+ "7f808c8c28bd9546": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 13000.0,
+  "market": "Other",
+  "event": "e45270",
+  "by": "rules"
+ },
+ "8ac5269dabe6821f": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45558",
+  "by": "rules"
  }
 }
