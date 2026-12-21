@@ -759950,5 +759950,32 @@
   "market": "Stocks",
   "event": "e44892",
   "by": "rules"
+ },
+ "2e4b5a63ce6aeaae": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45286",
+  "by": "rules"
+ },
+ "ed43c145b86984eb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45287",
+  "by": "rules"
+ },
+ "490d1805ddbad82c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 200.0,
+  "market": "Crypto",
+  "event": "e45288",
+  "by": "rules"
  }
 }
