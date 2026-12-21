@@ -761541,5 +761541,52 @@
   "market": "Stocks",
   "event": "e45382",
   "by": "rules"
+ },
+ "2971326ec3e1b69d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45383",
+  "by": "rules"
+ },
+ "a46a56f9413adfae": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45333",
+  "by": "rules"
+ },
+ "ee37b51317a43960": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45333",
+  "by": "rules"
+ },
+ "5b9594777bb194c3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45371",
+  "by": "rules"
+ },
+ "fae54a3ffb2eab51": {
+  "type": "analysis",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45384",
+  "by": "rules"
  }
 }
