@@ -757031,5 +757031,45 @@
   "market": "Crypto",
   "event": "e45118",
   "by": "rules"
+ },
+ "ef9d4297c4310671": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45080",
+  "by": "rules"
+ },
+ "fcf611e9167d5986": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45119",
+  "by": "rules"
+ },
+ "b274a0c61916c8bc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45120",
+  "by": "rules"
+ },
+ "9cb24c7006239710": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45121",
+  "by": "rules"
  }
 }
