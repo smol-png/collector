@@ -757834,5 +757834,36 @@
   "market": "AI",
   "event": "e45167",
   "by": "rules"
+ },
+ "4932b8652b781455": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 7000.0,
+  "market": "Crypto",
+  "event": "e45168",
+  "by": "rules"
+ },
+ "63f06e4d4a71747b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 993.0,
+  "market": "Other",
+  "event": "e45099",
+  "by": "rules"
+ },
+ "6a20c781b8ab629e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45169",
+  "by": "rules"
  }
 }
