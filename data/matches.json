@@ -764565,5 +764565,34 @@
   "market": "Other",
   "event": "e45566",
   "by": "rules"
+ },
+ "ee31f24fb17e03f3": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45544",
+  "by": "rules"
+ },
+ "8adcb585bb588911": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45322",
+  "by": "rules"
+ },
+ "3de834a9859e02fc": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45567",
+  "by": "rules"
  }
 }
