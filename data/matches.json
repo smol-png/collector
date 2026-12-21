@@ -754984,5 +754984,34 @@
   "market": "Other",
   "event": "e44977",
   "by": "rules"
+ },
+ "1f55f6a5e813ffc2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44978",
+  "by": "rules"
+ },
+ "feb711a8c2a0d93d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44979",
+  "by": "rules"
+ },
+ "a2ca7566b0677952": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44980",
+  "by": "rules"
  }
 }
