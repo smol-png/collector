@@ -756571,5 +756571,25 @@
   "market": "Stocks",
   "event": "e45086",
   "by": "rules"
+ },
+ "08d5cb66494d4523": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44798",
+  "by": "rules"
+ },
+ "afe37e06bbd0675c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45065",
+  "by": "rules"
  }
 }
