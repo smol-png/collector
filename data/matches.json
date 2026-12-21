@@ -753914,5 +753914,25 @@
   "market": "Other",
   "event": "e44904",
   "by": "rules"
+ },
+ "b8ad417e1a00aa16": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44877",
+  "by": "rules"
+ },
+ "d4b6e7495c39c4bd": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44319",
+  "by": "rules"
  }
 }
