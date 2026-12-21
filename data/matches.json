@@ -760853,5 +760853,36 @@
   "market": "Other",
   "event": "e45335",
   "by": "rules"
+ },
+ "0781548065767113": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45336",
+  "by": "rules"
+ },
+ "dbe5d12310be07a6": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45337",
+  "by": "rules"
+ },
+ "72c2faf8be346fc9": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44783",
+  "by": "rules"
  }
 }
