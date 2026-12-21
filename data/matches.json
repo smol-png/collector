@@ -759610,5 +759610,25 @@
   "market": "AI",
   "event": "e44476",
   "by": "rules"
+ },
+ "511fd1676cb48730": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45266",
+  "by": "rules"
+ },
+ "e1be51ae034118d6": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45267",
+  "by": "rules"
  }
 }
