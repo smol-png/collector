@@ -756123,5 +756123,30 @@
   "market": "Crypto",
   "event": "e45036",
   "by": "rules"
+ },
+ "14de775c2082e12e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 68.3,
+  "market": "Crypto",
+  "event": "e45053",
+  "by": "rules"
+ },
+ "9013de1f83aba912": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "NVDA",
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45054",
+  "by": "rules"
  }
 }
