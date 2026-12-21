@@ -763651,5 +763651,25 @@
   "market": "Stocks",
   "event": "e45507",
   "by": "rules"
+ },
+ "cca9fab12a344790": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e45370",
+  "by": "rules"
+ },
+ "42b9c5169cf11c66": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44422",
+  "by": "rules"
  }
 }
