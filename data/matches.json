@@ -749174,5 +749174,43 @@
   "market": "AI",
   "event": "e44592",
   "by": "rules"
+ },
+ "4318d30250df5333": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44593",
+  "by": "rules"
+ },
+ "623629c0e2042295": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e44143",
+  "by": "rules"
+ },
+ "0c5bf0457cb44c19": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44594",
+  "by": "rules"
+ },
+ "20ad163f99cad318": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44595",
+  "by": "rules"
  }
 }
