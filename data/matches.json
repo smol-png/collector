@@ -754246,5 +754246,61 @@
   "market": "Other",
   "event": "e44438",
   "by": "rules"
+ },
+ "79080eb2ec598755": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44923",
+  "by": "rules"
+ },
+ "8d819c6481496ed0": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44211",
+  "by": "rules"
+ },
+ "26f4f750ec5ae9fb": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44924",
+  "by": "rules"
+ },
+ "fcf3a8bd3dee4e3f": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44289",
+  "by": "rules"
+ },
+ "0a6bedfd9db8d489": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44925",
+  "by": "rules"
+ },
+ "edc01c5c4a3bb7f5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44710",
+  "by": "rules"
  }
 }
