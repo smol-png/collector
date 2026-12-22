@@ -766633,5 +766633,34 @@
   "market": "Other",
   "event": "e45690",
   "by": "rules"
+ },
+ "80dbe831fa972e9e": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e45692",
+  "by": "rules"
+ },
+ "787baf237a6e649e": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45216",
+  "by": "rules"
+ },
+ "52116964c82c7165": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45697",
+  "by": "rules"
  }
 }
