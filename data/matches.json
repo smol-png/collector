@@ -765815,5 +765815,25 @@
   "market": "Other",
   "event": "e45650",
   "by": "rules"
+ },
+ "81a44fb2de616c93": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45651",
+  "by": "rules"
+ },
+ "d547e8d37d94dc8f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45652",
+  "by": "rules"
  }
 }
