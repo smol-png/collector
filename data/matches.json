@@ -765990,5 +765990,23 @@
   "market": "Stocks",
   "event": "e45662",
   "by": "rules"
+ },
+ "bd116b1b560ab744": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44717",
+  "by": "rules"
+ },
+ "7ede5bf1e5dd09c8": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45663",
+  "by": "rules"
  }
 }
