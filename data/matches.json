@@ -768104,5 +768104,27 @@
   "market": "Other",
   "event": "e45777",
   "by": "rules"
+ },
+ "d2c7836779852b09": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45778",
+  "by": "rules"
+ },
+ "eaedbb645ce6c600": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 7670.0,
+  "market": "Crypto",
+  "event": "e44783",
+  "by": "rules"
  }
 }
