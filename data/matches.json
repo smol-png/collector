@@ -782946,5 +782946,27 @@
   "market": "AI",
   "event": "e45403",
   "by": "rules"
+ },
+ "57cf568b3426b5cc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46678",
+  "by": "rules"
+ },
+ "e21f6f949036bdee": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 2.89,
+  "market": "Crypto",
+  "event": "e46679",
+  "by": "rules"
  }
 }
