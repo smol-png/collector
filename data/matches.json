@@ -776968,5 +776968,28 @@
   "market": "AI",
   "event": "e46339",
   "by": "rules"
+ },
+ "23f387686a3a9158": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45697",
+  "by": "rules"
+ },
+ "5134947c6daa53c4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46340",
+  "by": "rules"
  }
 }
