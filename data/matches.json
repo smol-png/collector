@@ -779561,5 +779561,26 @@
   "market": "Other",
   "event": "e46472",
   "by": "rules"
+ },
+ "13b46f3d9c00e23e": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46459",
+  "by": "rules"
+ },
+ "a436b59303d2e7cd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45118",
+  "by": "rules"
  }
 }
