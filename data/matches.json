@@ -778143,5 +778143,55 @@
   "market": "Other",
   "event": "e46406",
   "by": "rules"
+ },
+ "c1277abd7fd047c4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46407",
+  "by": "rules"
+ },
+ "dfe32c301d4886a0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45207",
+  "by": "rules"
+ },
+ "f2cbc8a4c01fd5f7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45549",
+  "by": "rules"
+ },
+ "98f6c2259854ea01": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46408",
+  "by": "rules"
+ },
+ "92364bda8e64fd89": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46200",
+  "by": "rules"
  }
 }
