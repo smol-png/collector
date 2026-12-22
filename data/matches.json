@@ -781603,5 +781603,34 @@
   "market": "Other",
   "event": "e46590",
   "by": "rules"
+ },
+ "be6ec5ff690b9a41": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46591",
+  "by": "rules"
+ },
+ "92d4d1538cffe0ff": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46592",
+  "by": "rules"
+ },
+ "40b252ad824d0f84": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46538",
+  "by": "rules"
  }
 }
