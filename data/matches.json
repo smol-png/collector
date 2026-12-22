@@ -782483,5 +782483,28 @@
   "market": "Other",
   "event": "e46648",
   "by": "rules"
+ },
+ "d24c003dbd75129a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": 100.0,
+  "market": "Crypto",
+  "event": "e46159",
+  "by": "rules"
+ },
+ "9c673a097881b5c3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46649",
+  "by": "rules"
  }
 }
