@@ -774814,5 +774814,52 @@
   "market": "Other",
   "event": "e46202",
   "by": "rules"
+ },
+ "e2159deef58750c4": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46203",
+  "by": "rules"
+ },
+ "8be4f8b7e668c268": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46204",
+  "by": "rules"
+ },
+ "92fb6bbb97ece59b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46205",
+  "by": "rules"
+ },
+ "dffe57a7ff5b2cdc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45785",
+  "by": "rules"
+ },
+ "3116057b9e3274fa": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": 6300.0,
+  "market": "Crypto",
+  "event": "e45646",
+  "by": "rules"
  }
 }
