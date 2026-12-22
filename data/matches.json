@@ -767585,5 +767585,43 @@
   "market": "Stocks",
   "event": "e45756",
   "by": "rules"
+ },
+ "725bac3ec49b79b6": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44877",
+  "by": "rules"
+ },
+ "2ceea06968c23c60": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45757",
+  "by": "rules"
+ },
+ "1b455214850f9416": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45365",
+  "by": "rules"
+ },
+ "668613229f863ca2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45758",
+  "by": "rules"
  }
 }
