@@ -775583,5 +775583,25 @@
   "market": "Crypto",
   "event": "e46188",
   "by": "rules"
+ },
+ "c2162731114aa4d0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44642",
+  "by": "rules"
+ },
+ "d611ee17662eee81": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46253",
+  "by": "rules"
  }
 }
