@@ -778946,5 +778946,36 @@
   "market": "Other",
   "event": "e46439",
   "by": "rules"
+ },
+ "bd9020a306c8f4f7": {
+  "type": "analysis",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46440",
+  "by": "rules"
+ },
+ "e5cd54e368e221ea": {
+  "type": "analysis",
+  "category": "Macro & rates",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46440",
+  "by": "rules"
+ },
+ "797faaef8f57b5cf": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46065",
+  "by": "rules"
  }
 }
