@@ -777611,5 +777611,25 @@
   "market": "Crypto",
   "event": "e45288",
   "by": "rules"
+ },
+ "cb43b87be9db881f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46375",
+  "by": "rules"
+ },
+ "1e726da4817e9759": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46376",
+  "by": "rules"
  }
 }
