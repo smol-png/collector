@@ -772243,5 +772243,26 @@
   "market": "Other",
   "event": "e44642",
   "by": "rules"
+ },
+ "8ba5d903045dd5f8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46026",
+  "by": "rules"
+ },
+ "dff5537f144151c7": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "DOGE",
+   "LTC"
+  ],
+  "usd_m": 1.5,
+  "market": "Crypto",
+  "event": "e46027",
+  "by": "rules"
  }
 }
