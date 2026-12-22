@@ -771706,5 +771706,34 @@
   "market": "Other",
   "event": "e45207",
   "by": "rules"
+ },
+ "0f6e0853abde81f8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45993",
+  "by": "rules"
+ },
+ "d81bb6bb2c5ee17e": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45778",
+  "by": "rules"
+ },
+ "8c749b989494665d": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45994",
+  "by": "rules"
  }
 }
