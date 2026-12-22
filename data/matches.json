@@ -779232,5 +779232,25 @@
   "market": "Other",
   "event": "e46451",
   "by": "rules"
+ },
+ "f6b95f4aebdeb87a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46452",
+  "by": "rules"
+ },
+ "cbc821b09ceaed6f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46453",
+  "by": "rules"
  }
 }
