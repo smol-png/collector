@@ -781285,5 +781285,52 @@
   "market": "Other",
   "event": "e46566",
   "by": "rules"
+ },
+ "129aad9951025f4e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46567",
+  "by": "rules"
+ },
+ "9ba36647de27b333": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46568",
+  "by": "rules"
+ },
+ "9cd8eb8d8f4d24a0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46321",
+  "by": "rules"
+ },
+ "c04c5320b1eca494": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46569",
+  "by": "rules"
+ },
+ "67bb97e25d8ba2d6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46570",
+  "by": "rules"
  }
 }
