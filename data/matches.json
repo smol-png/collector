@@ -777436,5 +777436,34 @@
   "market": "Prediction markets",
   "event": "e46293",
   "by": "rules"
+ },
+ "7171c9c2d449c1ae": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46287",
+  "by": "rules"
+ },
+ "e588dca78c43be80": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46287",
+  "by": "rules"
+ },
+ "d6b1e57550d74e6c": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46372",
+  "by": "rules"
  }
 }
