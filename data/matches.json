@@ -774435,5 +774435,25 @@
   "market": "Stocks",
   "event": "e44843",
   "by": "rules"
+ },
+ "8a2d66fdfe5f5689": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44879",
+  "by": "rules"
+ },
+ "947665285703479a": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45140",
+  "by": "rules"
  }
 }
