@@ -766959,5 +766959,23 @@
   "market": "Stocks",
   "event": "e12564",
   "by": "rules"
+ },
+ "15f7d9cf3449b943": {
+  "type": "analysis",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45711",
+  "by": "rules"
+ },
+ "5be5a18989b6bc4b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45712",
+  "by": "rules"
  }
 }
