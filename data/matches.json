@@ -777584,5 +777584,32 @@
   "market": "AI",
   "event": "e46321",
   "by": "rules"
+ },
+ "81ac7cf78f2c73da": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2500.0,
+  "market": "Other",
+  "event": "e46268",
+  "by": "rules"
+ },
+ "012339bedbd954a2": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45760",
+  "by": "rules"
+ },
+ "54daeedbc925c1b9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 300.0,
+  "market": "Crypto",
+  "event": "e45288",
+  "by": "rules"
  }
 }
