@@ -782690,5 +782690,25 @@
   "market": "Other",
   "event": "e46661",
   "by": "rules"
+ },
+ "44c5b1fc739ac548": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46662",
+  "by": "rules"
+ },
+ "d89d20421017529c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46663",
+  "by": "rules"
  }
 }
