@@ -768718,5 +768718,25 @@
   "market": "AI",
   "event": "e45721",
   "by": "rules"
+ },
+ "85a00f8c5ddc3c6e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44680",
+  "by": "rules"
+ },
+ "c5b66cef6efe2b4c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45816",
+  "by": "rules"
  }
 }
