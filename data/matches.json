@@ -778977,5 +778977,25 @@
   "market": "Other",
   "event": "e46065",
   "by": "rules"
+ },
+ "142213c1f2d269a2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46419",
+  "by": "rules"
+ },
+ "680831d25f07a30c": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": 100.0,
+  "market": "Other",
+  "event": "e45709",
+  "by": "rules"
  }
 }
