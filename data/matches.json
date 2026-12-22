@@ -778193,5 +778193,34 @@
   "market": "Crypto",
   "event": "e46200",
   "by": "rules"
+ },
+ "aea2a4f05474ac16": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46409",
+  "by": "rules"
+ },
+ "7b729d95caa9d105": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46410",
+  "by": "rules"
+ },
+ "fd79f51da5f035cf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44933",
+  "by": "rules"
  }
 }
