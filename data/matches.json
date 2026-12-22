@@ -771154,5 +771154,43 @@
   "market": "AI",
   "event": "e45957",
   "by": "rules"
+ },
+ "1bc009e1c25bafd8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45958",
+  "by": "rules"
+ },
+ "e9ca458046dacf02": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45959",
+  "by": "rules"
+ },
+ "b694cbca2d52ca91": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45960",
+  "by": "rules"
+ },
+ "caf29434a4a7c0cb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": 115000000.0,
+  "market": "Crypto",
+  "event": "e45783",
+  "by": "rules"
  }
 }
