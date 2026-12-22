@@ -778531,5 +778531,36 @@
   "market": "AI",
   "event": "e46419",
   "by": "rules"
+ },
+ "acada3d9a22638b1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46420",
+  "by": "rules"
+ },
+ "0bab79b2605df70d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46421",
+  "by": "rules"
+ },
+ "dd54b0d75d780c3a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46419",
+  "by": "rules"
  }
 }
