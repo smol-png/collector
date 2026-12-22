@@ -771441,5 +771441,43 @@
   "market": "AI",
   "event": "e45976",
   "by": "rules"
+ },
+ "dfda8829ca938c84": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45977",
+  "by": "rules"
+ },
+ "f10a7f8a19b5a9b0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45976",
+  "by": "rules"
+ },
+ "44e2fb9b8cb7bec4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45978",
+  "by": "rules"
+ },
+ "67df6b01b887b6fc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45979",
+  "by": "rules"
  }
 }
