@@ -768164,5 +768164,27 @@
   "market": "Crypto",
   "event": "e45781",
   "by": "rules"
+ },
+ "6545b02dbdfe818a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": 30.9,
+  "market": "Crypto",
+  "event": "e45782",
+  "by": "rules"
+ },
+ "b362b06274bf82af": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": 115000000.0,
+  "market": "Crypto",
+  "event": "e45783",
+  "by": "rules"
  }
 }
