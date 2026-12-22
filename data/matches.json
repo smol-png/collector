@@ -780421,5 +780421,45 @@
   "market": "Other",
   "event": "e46516",
   "by": "rules"
+ },
+ "b461e4a3986db8d9": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46287",
+  "by": "rules"
+ },
+ "ee091b7628f0c84a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46517",
+  "by": "rules"
+ },
+ "0c38643153a3b4ae": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "DOGE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46518",
+  "by": "rules"
+ },
+ "34c048a9e00fe937": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46519",
+  "by": "rules"
  }
 }
