@@ -775271,5 +775271,43 @@
   "market": "Other",
   "event": "e45696",
   "by": "rules"
+ },
+ "e78d4cd43cec5f5a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46134",
+  "by": "rules"
+ },
+ "6784a0ea00888710": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46233",
+  "by": "rules"
+ },
+ "c0012348e24ecfee": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 2000.0,
+  "market": "Other",
+  "event": "e46234",
+  "by": "rules"
+ },
+ "fb2d0e59bf254dd7": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46235",
+  "by": "rules"
  }
 }
