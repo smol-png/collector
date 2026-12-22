@@ -776627,5 +776627,52 @@
   "market": "AI",
   "event": "e46320",
   "by": "rules"
+ },
+ "c9c25f05273d5efa": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44824",
+  "by": "rules"
+ },
+ "e22ec24a12d01f20": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46321",
+  "by": "rules"
+ },
+ "24148593ab4a2245": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46322",
+  "by": "rules"
+ },
+ "3cfd34f4c2efe072": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46323",
+  "by": "rules"
+ },
+ "b3ec3e869de35c23": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46324",
+  "by": "rules"
  }
 }
