@@ -778500,5 +778500,25 @@
   "market": "Macro",
   "event": "e46417",
   "by": "rules"
+ },
+ "48336d1aa796a82a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46418",
+  "by": "rules"
+ },
+ "8c3c1a4d6b278408": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e46056",
+  "by": "rules"
  }
 }
