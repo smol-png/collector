@@ -767195,5 +767195,67 @@
   "market": "Other",
   "event": "e45730",
   "by": "rules"
+ },
+ "e764d17786928e97": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.27,
+  "market": "Stocks",
+  "event": "e36359",
+  "by": "rules"
+ },
+ "db67df163a83dc0f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45731",
+  "by": "rules"
+ },
+ "6e6e195082bae520": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45731",
+  "by": "rules"
+ },
+ "ac0b5abbed1c8ca4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45732",
+  "by": "rules"
+ },
+ "bc12dde30af4c41d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45732",
+  "by": "rules"
+ },
+ "03601a3e0d675910": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "MSTR"
+  ],
+  "usd_m": 152.0,
+  "market": "Crypto",
+  "event": "e44389",
+  "by": "rules"
  }
 }
