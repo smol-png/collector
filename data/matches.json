@@ -774455,5 +774455,25 @@
   "market": "AI",
   "event": "e45140",
   "by": "rules"
+ },
+ "56d1797b15d807fc": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46178",
+  "by": "rules"
+ },
+ "ccb0feca79c2d9a6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46179",
+  "by": "rules"
  }
 }
