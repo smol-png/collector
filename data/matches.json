@@ -775101,5 +775101,34 @@
   "market": "Other",
   "event": "e45109",
   "by": "rules"
+ },
+ "537ef1d8957aef3d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46221",
+  "by": "rules"
+ },
+ "11c1824bc0089690": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46222",
+  "by": "rules"
+ },
+ "823b435264ad066f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": 300.0,
+  "market": "Crypto",
+  "event": "e46202",
+  "by": "rules"
  }
 }
