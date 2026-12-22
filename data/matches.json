@@ -778589,5 +778589,62 @@
   "market": "Other",
   "event": "e45696",
   "by": "rules"
+ },
+ "a71230c9433d96f8": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46424",
+  "by": "rules"
+ },
+ "15ed7e153247e7fe": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46425",
+  "by": "rules"
+ },
+ "a1624ff4e51e1bc4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46426",
+  "by": "rules"
+ },
+ "4e29f4ea2f19ba2a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46427",
+  "by": "rules"
+ },
+ "2a463e28e7575419": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46146",
+  "by": "rules"
+ },
+ "941c28034522e4fa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46223",
+  "by": "rules"
  }
 }
