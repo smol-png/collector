@@ -766289,5 +766289,41 @@
   "market": "Macro",
   "event": "e44894",
   "by": "rules"
+ },
+ "422145f078808e3d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.51,
+  "market": "Stocks",
+  "event": "e18560",
+  "by": "rules"
+ },
+ "771041039c3984ef": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 2.98,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "67758b171089580c": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e44894",
+  "by": "rules"
+ },
+ "3f35743a95b445d1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45680",
+  "by": "rules"
  }
 }
