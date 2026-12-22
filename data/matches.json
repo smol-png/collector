@@ -774097,5 +774097,40 @@
   "market": "Other",
   "event": "e46149",
   "by": "rules"
+ },
+ "882b244a4a712d74": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46150",
+  "by": "rules"
+ },
+ "9879a34b6c99d7ab": {
+  "type": "roundup",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45065",
+  "by": "rules"
+ },
+ "f46562b52a385449": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN",
+   "META",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45054",
+  "by": "rules"
  }
 }
