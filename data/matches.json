@@ -773776,5 +773776,27 @@
   "market": "AI",
   "event": "e46131",
   "by": "rules"
+ },
+ "ebda2557d9c3fea2": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46132",
+  "by": "rules"
+ },
+ "1895911fd591a8ed": {
+  "type": "live",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e45268",
+  "by": "rules"
  }
 }
