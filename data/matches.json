@@ -770510,5 +770510,79 @@
   "market": "AI",
   "event": "e44824",
   "by": "rules"
+ },
+ "53477e26074d2dfc": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e44812",
+  "by": "rules"
+ },
+ "fca60073a3de7adb": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44620",
+  "by": "rules"
+ },
+ "7e028eb6d1582a63": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44620",
+  "by": "rules"
+ },
+ "eb1eea692a15fcd7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45910",
+  "by": "rules"
+ },
+ "4299aae29e15e210": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45911",
+  "by": "rules"
+ },
+ "df6b082410b3f453": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44775",
+  "by": "rules"
+ },
+ "32ce930df4c23764": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": 0.08,
+  "market": "Stocks",
+  "event": "e45912",
+  "by": "rules"
+ },
+ "70f3c8225223b729": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.91,
+  "market": "Stocks",
+  "event": "e40145",
+  "by": "rules"
  }
 }
