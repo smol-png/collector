@@ -773372,5 +773372,25 @@
   "market": "Other",
   "event": "e45824",
   "by": "rules"
+ },
+ "3356b9d4fe196159": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46104",
+  "by": "rules"
+ },
+ "a6dec17e9a9270c9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46105",
+  "by": "rules"
  }
 }
