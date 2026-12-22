@@ -768610,5 +768610,32 @@
   "market": "Other",
   "event": "e45807",
   "by": "rules"
+ },
+ "e763051dbde0a785": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44668",
+  "by": "rules"
+ },
+ "26903772e4716a99": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45808",
+  "by": "rules"
+ },
+ "7e8b9ec3ca282056": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45809",
+  "by": "rules"
  }
 }
