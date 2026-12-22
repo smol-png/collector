@@ -770658,5 +770658,25 @@
   "market": "Crypto",
   "event": "e45918",
   "by": "rules"
+ },
+ "9ce9fdbdbd19219d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45919",
+  "by": "rules"
+ },
+ "9f136a7aceffeb5a": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45920",
+  "by": "rules"
  }
 }
