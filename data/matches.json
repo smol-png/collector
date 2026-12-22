@@ -783288,5 +783288,34 @@
   "market": "Other",
   "event": "e46697",
   "by": "rules"
+ },
+ "9d94ad6438bcc6b6": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46698",
+  "by": "rules"
+ },
+ "36443badda0dd535": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46528",
+  "by": "rules"
+ },
+ "32d2ee0275495dfd": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e46699",
+  "by": "rules"
  }
 }
