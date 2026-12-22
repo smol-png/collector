@@ -783125,5 +783125,45 @@
   "market": "Other",
   "event": "e45765",
   "by": "rules"
+ },
+ "269d7d191cb644cd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46565",
+  "by": "rules"
+ },
+ "e5af57b6a38e9168": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46688",
+  "by": "rules"
+ },
+ "8b98baf00445417a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46689",
+  "by": "rules"
+ },
+ "42b8f98f2110ffb8": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46485",
+  "by": "rules"
  }
 }
