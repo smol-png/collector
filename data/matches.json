@@ -789918,5 +789918,43 @@
   "market": "Other",
   "event": "e47067",
   "by": "rules"
+ },
+ "044d40bfc0924c94": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44929",
+  "by": "rules"
+ },
+ "f3aec5bdbc1e34f5": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47068",
+  "by": "rules"
+ },
+ "f6be909a59037674": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47069",
+  "by": "rules"
+ },
+ "9b2d7aba4763925c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 250000.0,
+  "market": "AI",
+  "event": "e47070",
+  "by": "rules"
  }
 }
