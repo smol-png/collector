@@ -799160,5 +799160,43 @@
   "market": "Other",
   "event": "e47588",
   "by": "rules"
+ },
+ "ff3cb4dfeab57500": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47589",
+  "by": "rules"
+ },
+ "7b48f7c38aac3442": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46806",
+  "by": "rules"
+ },
+ "6e69e12c634dfe43": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47590",
+  "by": "rules"
+ },
+ "0763618882e5f625": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47591",
+  "by": "rules"
  }
 }
