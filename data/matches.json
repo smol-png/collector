@@ -797031,5 +797031,34 @@
   "market": "Crypto",
   "event": "e47463",
   "by": "rules"
+ },
+ "f33c52ad1264de49": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47464",
+  "by": "rules"
+ },
+ "9f5dff59abff3c6d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44661",
+  "by": "rules"
+ },
+ "992c8e299360adbe": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45894",
+  "by": "rules"
  }
 }
