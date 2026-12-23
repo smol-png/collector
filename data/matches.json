@@ -796001,5 +796001,54 @@
   "market": "Stocks",
   "event": "e47173",
   "by": "rules"
+ },
+ "28e34517be9de1f3": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.03,
+  "market": "Other",
+  "event": "e47413",
+  "by": "rules"
+ },
+ "b6096100e0eafd03": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47414",
+  "by": "rules"
+ },
+ "2b67d06b0a27bbc3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44710",
+  "by": "rules"
+ },
+ "83cf5c080a99a50e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47415",
+  "by": "rules"
+ },
+ "2e930fd515c48c29": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47416",
+  "by": "rules"
  }
 }
