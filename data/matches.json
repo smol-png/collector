@@ -786800,5 +786800,47 @@
   "market": "Crypto",
   "event": "e46159",
   "by": "rules"
+ },
+ "1bfadb220b77e840": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 70000.0,
+  "market": "AI",
+  "event": "e46878",
+  "by": "rules"
+ },
+ "93f1c59d422a99c5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 70000.0,
+  "market": "AI",
+  "event": "e46878",
+  "by": "rules"
+ },
+ "541bd8da4d5f90ad": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46811",
+  "by": "rules"
+ },
+ "5ba4b8317494ee01": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46879",
+  "by": "rules"
  }
 }
