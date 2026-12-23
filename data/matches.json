@@ -791915,5 +791915,37 @@
   "market": "Crypto",
   "event": "e47181",
   "by": "rules"
+ },
+ "de5f09952b7d95e1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47182",
+  "by": "rules"
+ },
+ "7900eb892b199a7b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45054",
+  "by": "rules"
+ },
+ "e10fa62453e54d70": {
+  "type": "live",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e44326",
+  "by": "rules"
  }
 }
