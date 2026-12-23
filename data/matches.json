@@ -788753,5 +788753,25 @@
   "market": "Macro",
   "event": "e46988",
   "by": "rules"
+ },
+ "cd5d7b550753687e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46989",
+  "by": "rules"
+ },
+ "dad1b639f7afa6ed": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46990",
+  "by": "rules"
  }
 }
