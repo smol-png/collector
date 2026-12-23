@@ -791633,5 +791633,43 @@
   "market": "Other",
   "event": "e47170",
   "by": "rules"
+ },
+ "0ba8adc5bc7d3347": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47171",
+  "by": "rules"
+ },
+ "16544b0e13cb4c09": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47094",
+  "by": "rules"
+ },
+ "1b5864931e8be0d2": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44302",
+  "by": "rules"
+ },
+ "9c63ff804a1dba05": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47172",
+  "by": "rules"
  }
 }
