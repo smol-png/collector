@@ -794799,5 +794799,43 @@
   "market": "Other",
   "event": "e47355",
   "by": "rules"
+ },
+ "f518ea4b4e05daab": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47356",
+  "by": "rules"
+ },
+ "c2eb9172b5fa9296": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47042",
+  "by": "rules"
+ },
+ "3ae39aaa68a5648c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46789",
+  "by": "rules"
+ },
+ "f2889e4d14f69323": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45262",
+  "by": "rules"
  }
 }
