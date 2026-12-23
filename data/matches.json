@@ -795548,5 +795548,63 @@
   "market": "Other",
   "event": "e47384",
   "by": "rules"
+ },
+ "90b1225307dfffaf": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47385",
+  "by": "rules"
+ },
+ "3348d42515d71824": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Other",
+  "event": "e45369",
+  "by": "rules"
+ },
+ "ebc4b6aff80d76c5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 4000.0,
+  "market": "Other",
+  "event": "e46789",
+  "by": "rules"
+ },
+ "822a04be28c37786": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47386",
+  "by": "rules"
+ },
+ "73437a294ea21bb2": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45839",
+  "by": "rules"
+ },
+ "8d0d7ab44c0c11b0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47387",
+  "by": "rules"
  }
 }
