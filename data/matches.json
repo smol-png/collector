@@ -786586,5 +786586,52 @@
   "market": "AI",
   "event": "e46866",
   "by": "rules"
+ },
+ "8551885146cdbdca": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 25.0,
+  "market": "Other",
+  "event": "e46442",
+  "by": "rules"
+ },
+ "028fb8fd03d69b2f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46867",
+  "by": "rules"
+ },
+ "bc16aed0bb59e5fc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46811",
+  "by": "rules"
+ },
+ "09d5fdcdd7d88ec1": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46868",
+  "by": "rules"
+ },
+ "1786a1cc2d0fad03": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46869",
+  "by": "rules"
  }
 }
