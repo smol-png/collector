@@ -797060,5 +797060,52 @@
   "market": "Stocks",
   "event": "e45894",
   "by": "rules"
+ },
+ "a87c662c7980aa16": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47464",
+  "by": "rules"
+ },
+ "bd918dfb49faef8e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e47465",
+  "by": "rules"
+ },
+ "39bb8b4110012681": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44661",
+  "by": "rules"
+ },
+ "6f3560d33a8f4818": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45894",
+  "by": "rules"
+ },
+ "ace42d635970e8d0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47466",
+  "by": "rules"
  }
 }
