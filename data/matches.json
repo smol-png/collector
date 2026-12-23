@@ -796270,5 +796270,43 @@
   "market": "Other",
   "event": "e45207",
   "by": "rules"
+ },
+ "e68f70425b8c8786": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47428",
+  "by": "rules"
+ },
+ "970f83b5148b4800": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47429",
+  "by": "rules"
+ },
+ "e30cb0014ee4dd9e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47430",
+  "by": "rules"
+ },
+ "3d8b95ca6bd81b52": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47431",
+  "by": "rules"
  }
 }
