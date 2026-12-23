@@ -795678,5 +795678,25 @@
   "market": "Other",
   "event": "e47391",
   "by": "rules"
+ },
+ "3e89b8ce4b174a21": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47392",
+  "by": "rules"
+ },
+ "e39f69a699f7f1c6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47393",
+  "by": "rules"
  }
 }
