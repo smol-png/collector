@@ -795007,5 +795007,43 @@
   "market": "Other",
   "event": "e45207",
   "by": "rules"
+ },
+ "09e8918b308c9c48": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47367",
+  "by": "rules"
+ },
+ "1c854e59767670d0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46764",
+  "by": "rules"
+ },
+ "5b4539c3af2d0002": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47346",
+  "by": "rules"
+ },
+ "b25b1f8b0cfd811f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47368",
+  "by": "rules"
  }
 }
