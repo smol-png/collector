@@ -790495,5 +790495,23 @@
   "market": "AI",
   "event": "e46727",
   "by": "rules"
+ },
+ "e2e45aed1a684b2a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 300.0,
+  "market": "Other",
+  "event": "e45288",
+  "by": "rules"
+ },
+ "293b6720382c179b": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e45380",
+  "by": "rules"
  }
 }
