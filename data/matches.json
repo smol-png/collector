@@ -787183,5 +787183,25 @@
   "market": "Other",
   "event": "e46901",
   "by": "rules"
+ },
+ "89e513e3bf38578b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46902",
+  "by": "rules"
+ },
+ "8349a510305b7431": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "DOGE"
+  ],
+  "usd_m": 4.9,
+  "market": "Crypto",
+  "event": "e46903",
+  "by": "rules"
  }
 }
