@@ -798307,5 +798307,54 @@
   "market": "Macro",
   "event": "e47543",
   "by": "rules"
+ },
+ "12d30d56cb83b6a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45037",
+  "by": "rules"
+ },
+ "45f6a9cbef2f338d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45037",
+  "by": "rules"
+ },
+ "c63faf4a70efe012": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47421",
+  "by": "rules"
+ },
+ "adbca2080073c7ae": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47421",
+  "by": "rules"
+ },
+ "83b00a4da1eb8913": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45353",
+  "by": "rules"
  }
 }
