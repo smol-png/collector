@@ -789992,5 +789992,45 @@
   "market": "Other",
   "event": "e47073",
   "by": "rules"
+ },
+ "f31de3d0ab2049f8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47074",
+  "by": "rules"
+ },
+ "2681bd158b05c138": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46485",
+  "by": "rules"
+ },
+ "054ab2a29aa96b88": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47075",
+  "by": "rules"
+ },
+ "ca279881f3e1accd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45839",
+  "by": "rules"
  }
 }
