@@ -784620,5 +784620,43 @@
   "market": "Other",
   "event": "e44824",
   "by": "rules"
+ },
+ "48e8b6ef434ec29e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46072",
+  "by": "rules"
+ },
+ "f7da8d16b63e73ad": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46770",
+  "by": "rules"
+ },
+ "50b71c4d7604fa4d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46771",
+  "by": "rules"
+ },
+ "0a099b5a9bde03d3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46772",
+  "by": "rules"
  }
 }
