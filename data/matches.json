@@ -797352,5 +797352,34 @@
   "market": "Crypto",
   "event": "e47485",
   "by": "rules"
+ },
+ "852beae31fc7d796": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47486",
+  "by": "rules"
+ },
+ "5e5a864a023e0074": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47487",
+  "by": "rules"
+ },
+ "de19f8fb0dc1458a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47204",
+  "by": "rules"
  }
 }
