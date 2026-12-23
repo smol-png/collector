@@ -789574,5 +789574,34 @@
   "market": "AI",
   "event": "e47046",
   "by": "rules"
+ },
+ "78aa0acf23965da0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47047",
+  "by": "rules"
+ },
+ "d7a7af3a6a397b83": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47048",
+  "by": "rules"
+ },
+ "6b7773b56736ae88": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47049",
+  "by": "rules"
  }
 }
