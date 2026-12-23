@@ -796214,5 +796214,43 @@
   "market": "Other",
   "event": "e47422",
   "by": "rules"
+ },
+ "e0498a22d1b2a9bc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47423",
+  "by": "rules"
+ },
+ "f14a68788149ec7e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47424",
+  "by": "rules"
+ },
+ "9b8720f846dd9b26": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47425",
+  "by": "rules"
+ },
+ "f30fc9ce51d9a2b1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47426",
+  "by": "rules"
  }
 }
