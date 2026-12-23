@@ -791904,5 +791904,16 @@
   "market": "Stocks",
   "event": "e47180",
   "by": "rules"
+ },
+ "7ebe0e893b5fb11b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47181",
+  "by": "rules"
  }
 }
