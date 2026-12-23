@@ -797381,5 +797381,34 @@
   "market": "AI",
   "event": "e47204",
   "by": "rules"
+ },
+ "86bc973dc1eee2cc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47486",
+  "by": "rules"
+ },
+ "6f55c2cef9792e0a": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44821",
+  "by": "rules"
+ },
+ "dc24aec9f6f759fa": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47488",
+  "by": "rules"
  }
 }
