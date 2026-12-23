@@ -789226,5 +789226,52 @@
   "market": "AI",
   "event": "e45839",
   "by": "rules"
+ },
+ "e0998e2f6901b0b0": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47024",
+  "by": "rules"
+ },
+ "5b72335acdebfcdd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47025",
+  "by": "rules"
+ },
+ "3ac6638cacc858c2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47026",
+  "by": "rules"
+ },
+ "d706429b6c8eea39": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47027",
+  "by": "rules"
+ },
+ "85a222ad3317148f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47028",
+  "by": "rules"
  }
 }
