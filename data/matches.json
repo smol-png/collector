@@ -784714,5 +784714,17 @@
   "market": "Other",
   "event": "e46774",
   "by": "rules"
+ },
+ "e427e0c5862b124b": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": 119.0,
+  "market": "Crypto",
+  "event": "e46775",
+  "by": "rules"
  }
 }
