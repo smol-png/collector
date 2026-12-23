@@ -793767,5 +793767,16 @@
   "market": "Stocks",
   "event": "e47299",
   "by": "rules"
+ },
+ "ef9a296eaf8485c4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46563",
+  "by": "rules"
  }
 }
