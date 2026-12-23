@@ -785279,5 +785279,90 @@
   "market": "Crypto",
   "event": "e46805",
   "by": "rules"
+ },
+ "fe22682217180f7f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e45657",
+  "by": "rules"
+ },
+ "6dcd778e260db00b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 0.39,
+  "market": "Stocks",
+  "event": "e46788",
+  "by": "rules"
+ },
+ "adc75fff9b5a2622": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 1.4,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "e1f33baf8b971e39": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.17,
+  "market": "Stocks",
+  "event": "e46480",
+  "by": "rules"
+ },
+ "1f37e57fbfa19f23": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44456",
+  "by": "rules"
+ },
+ "749dfee338ab2ff0": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44456",
+  "by": "rules"
+ },
+ "ebca3959909acd4f": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46806",
+  "by": "rules"
+ },
+ "2437a7c34661ad61": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46806",
+  "by": "rules"
+ },
+ "e3e1f0e218894bba": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46708",
+  "by": "rules"
  }
 }
