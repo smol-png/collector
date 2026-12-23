@@ -799661,5 +799661,25 @@
   "market": "Other",
   "event": "e47618",
   "by": "rules"
+ },
+ "a1759def977c6d34": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e41420",
+  "by": "rules"
+ },
+ "ffd0dcd7b382e120": {
+  "type": "explainer",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 25.0,
+  "market": "Other",
+  "event": "e46442",
+  "by": "rules"
  }
 }
