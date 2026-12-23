@@ -784762,5 +784762,88 @@
   "market": "Other",
   "event": "e46779",
   "by": "rules"
+ },
+ "e718c1fd0550bdd1": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e46653",
+  "by": "rules"
+ },
+ "86be4a4fe8569dae": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.29,
+  "market": "Stocks",
+  "event": "e46780",
+  "by": "rules"
+ },
+ "f6a8ba1a34b76254": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e45665",
+  "by": "rules"
+ },
+ "bb9f6f12a65c139c": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.26,
+  "market": "Stocks",
+  "event": "e12564",
+  "by": "rules"
+ },
+ "79fdfcf626f36c11": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 0.15,
+  "market": "Stocks",
+  "event": "e46673",
+  "by": "rules"
+ },
+ "3ccd16713668fb61": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.18,
+  "market": "Stocks",
+  "event": "e46781",
+  "by": "rules"
+ },
+ "48244719133f49b2": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 1.74,
+  "market": "Stocks",
+  "event": "e46782",
+  "by": "rules"
+ },
+ "4e7e2bc8fdcdd9e8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.38,
+  "market": "Stocks",
+  "event": "e40145",
+  "by": "rules"
+ },
+ "bc49f7b6b14964c8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45964",
+  "by": "rules"
  }
 }
