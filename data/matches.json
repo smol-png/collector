@@ -790810,5 +790810,34 @@
   "market": "AI",
   "event": "e46804",
   "by": "rules"
+ },
+ "5e131cd0852f7f62": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e46039",
+  "by": "rules"
+ },
+ "be85babed8296f1a": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 1.7,
+  "market": "Other",
+  "event": "e47124",
+  "by": "rules"
+ },
+ "c4e0e6f1fe94ebf2": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 13.6,
+  "market": "Crypto",
+  "event": "e47125",
+  "by": "rules"
  }
 }
