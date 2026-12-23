@@ -789020,5 +789020,61 @@
   "market": "Other",
   "event": "e47006",
   "by": "rules"
+ },
+ "9655631db98bde10": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 10.5,
+  "market": "Other",
+  "event": "e47007",
+  "by": "rules"
+ },
+ "3d4f1a62c19ab614": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47008",
+  "by": "rules"
+ },
+ "b2dc0426ec3e167c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47009",
+  "by": "rules"
+ },
+ "1932f568088ae9e1": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47008",
+  "by": "rules"
+ },
+ "c708f1b56e6be129": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47010",
+  "by": "rules"
+ },
+ "b32a856cc7d15aee": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47011",
+  "by": "rules"
  }
 }
