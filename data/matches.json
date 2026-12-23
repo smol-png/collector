@@ -797457,5 +797457,47 @@
   "market": "Crypto",
   "event": "e47491",
   "by": "rules"
+ },
+ "221957820dfcf410": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47492",
+  "by": "rules"
+ },
+ "15c02a235edc3de1": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47493",
+  "by": "rules"
+ },
+ "b173c746dd01a18c": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47493",
+  "by": "rules"
+ },
+ "d7a8d948aa424158": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47494",
+  "by": "rules"
  }
 }
