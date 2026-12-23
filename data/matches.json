@@ -791192,5 +791192,34 @@
   "market": "Macro",
   "event": "e45664",
   "by": "rules"
+ },
+ "da9c85171819731c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46664",
+  "by": "rules"
+ },
+ "f225e8c749b16648": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47145",
+  "by": "rules"
+ },
+ "f8a03540592b70fb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47146",
+  "by": "rules"
  }
 }
