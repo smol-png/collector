@@ -797795,5 +797795,25 @@
   "market": "Crypto",
   "event": "e47509",
   "by": "rules"
+ },
+ "9ab4c32a0d755c93": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47510",
+  "by": "rules"
+ },
+ "c68a9617f35ec0ed": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e47511",
+  "by": "rules"
  }
 }
