@@ -791611,5 +791611,18 @@
   "market": "AI",
   "event": "e47135",
   "by": "rules"
+ },
+ "206c6b7cc66089b1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46753",
+  "by": "rules"
  }
 }
