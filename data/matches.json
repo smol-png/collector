@@ -795855,5 +795855,23 @@
   "market": "Stocks",
   "event": "e46429",
   "by": "rules"
+ },
+ "94b0b8c0bdbf4dcc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47401",
+  "by": "rules"
+ },
+ "b08dc3326d4b9906": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47402",
+  "by": "rules"
  }
 }
