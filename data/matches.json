@@ -783965,5 +783965,34 @@
   "market": "Other",
   "event": "e46739",
   "by": "rules"
+ },
+ "23835da5bdbb10ba": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46740",
+  "by": "rules"
+ },
+ "f217eca583f102bb": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e46741",
+  "by": "rules"
+ },
+ "e3a7b894a8b7e059": {
+  "type": "explainer",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e46742",
+  "by": "rules"
  }
 }
