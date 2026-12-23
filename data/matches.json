@@ -793632,5 +793632,32 @@
   "market": "Stocks",
   "event": "e47048",
   "by": "rules"
+ },
+ "1fa9469857eda231": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47292",
+  "by": "rules"
+ },
+ "425a5b5dc0c77b8b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47293",
+  "by": "rules"
+ },
+ "b1063da96d5f1844": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47256",
+  "by": "rules"
  }
 }
