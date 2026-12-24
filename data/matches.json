@@ -808009,5 +808009,27 @@
   "market": "AI",
   "event": "e48090",
   "by": "rules"
+ },
+ "5f3813a44ff67d0f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "XRP"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e48091",
+  "by": "rules"
+ },
+ "2b00f9634a766de8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48092",
+  "by": "rules"
  }
 }
