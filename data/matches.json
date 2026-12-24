@@ -804980,5 +804980,34 @@
   "market": "Other",
   "event": "e47920",
   "by": "rules"
+ },
+ "08e2d9f341b647a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47921",
+  "by": "rules"
+ },
+ "4a0ebd7437d44204": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": 15.0,
+  "market": "Crypto",
+  "event": "e47922",
+  "by": "rules"
+ },
+ "75513b19eb064179": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47923",
+  "by": "rules"
  }
 }
