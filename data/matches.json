@@ -804931,5 +804931,25 @@
   "market": "Other",
   "event": "e47915",
   "by": "rules"
+ },
+ "14249357e7ea1c48": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 43.0,
+  "market": "Other",
+  "event": "e47916",
+  "by": "rules"
+ },
+ "6ca9bb80405baefc": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47917",
+  "by": "rules"
  }
 }
