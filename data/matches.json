@@ -803373,5 +803373,70 @@
   "market": "Crypto",
   "event": "e47766",
   "by": "rules"
+ },
+ "9c967e75846027cb": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e47462",
+  "by": "rules"
+ },
+ "c2102cb2aa991590": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47538",
+  "by": "rules"
+ },
+ "a086d9d68eccf763": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47565",
+  "by": "rules"
+ },
+ "4d3199d7984354a0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47448",
+  "by": "rules"
+ },
+ "979affee8d16f044": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47824",
+  "by": "rules"
+ },
+ "b74a5af5c6c2ea21": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47821",
+  "by": "rules"
+ },
+ "4c84311dc6c9bce1": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e47825",
+  "by": "rules"
  }
 }
