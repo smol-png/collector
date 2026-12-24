@@ -806396,5 +806396,43 @@
   "market": "Other",
   "event": "e46868",
   "by": "rules"
+ },
+ "c0f466d897b59f47": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48004",
+  "by": "rules"
+ },
+ "affaf3671219e2a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48005",
+  "by": "rules"
+ },
+ "c548349a08d1cad7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48006",
+  "by": "rules"
+ },
+ "5017f94832f336d7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48007",
+  "by": "rules"
  }
 }
