@@ -805063,5 +805063,61 @@
   "market": "AI",
   "event": "e47929",
   "by": "rules"
+ },
+ "e93a2a65c4af68b7": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e47763",
+  "by": "rules"
+ },
+ "419a9b75377e0e36": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47930",
+  "by": "rules"
+ },
+ "ce19e750e5d217cd": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47931",
+  "by": "rules"
+ },
+ "db730a7eceb58f3f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47932",
+  "by": "rules"
+ },
+ "f7829378a41e08c0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47933",
+  "by": "rules"
+ },
+ "2badd931c2b4dafa": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47934",
+  "by": "rules"
  }
 }
