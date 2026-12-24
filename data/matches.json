@@ -805405,5 +805405,16 @@
   "market": "Stocks",
   "event": "e47001",
   "by": "rules"
+ },
+ "610033da290e4d71": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e47954",
+  "by": "rules"
  }
 }
