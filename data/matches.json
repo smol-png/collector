@@ -809631,5 +809631,25 @@
   "market": "Other",
   "event": "e48178",
   "by": "rules"
+ },
+ "524aa23cf7f8a045": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e45207",
+  "by": "rules"
+ },
+ "2ab6a2e53d8400eb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48179",
+  "by": "rules"
  }
 }
