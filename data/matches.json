@@ -806170,5 +806170,34 @@
   "market": "Other",
   "event": "e46034",
   "by": "rules"
+ },
+ "c6ac76f0dda19a23": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47995",
+  "by": "rules"
+ },
+ "92fc52a1e2be8246": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47412",
+  "by": "rules"
+ },
+ "b7eef3b76bcc1f6f": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47984",
+  "by": "rules"
  }
 }
