@@ -801143,5 +801143,36 @@
   "market": "Other",
   "event": "e44929",
   "by": "rules"
+ },
+ "5d885c55c7afd6c7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 188.0,
+  "market": "Crypto",
+  "event": "e46702",
+  "by": "rules"
+ },
+ "32d867da6a21a985": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 188.0,
+  "market": "Crypto",
+  "event": "e46702",
+  "by": "rules"
+ },
+ "f45448fc8a1f1815": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47393",
+  "by": "rules"
  }
 }
