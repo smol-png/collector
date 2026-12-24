@@ -811200,5 +811200,25 @@
   "market": "Other",
   "event": "e48266",
   "by": "rules"
+ },
+ "c546b2c63a946c23": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46708",
+  "by": "rules"
+ },
+ "6f4b37c73a93e220": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48267",
+  "by": "rules"
  }
 }
