@@ -805749,5 +805749,43 @@
   "market": "Other",
   "event": "e47973",
   "by": "rules"
+ },
+ "55986f025b40f7f1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47972",
+  "by": "rules"
+ },
+ "0d40ab8880a68555": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47851",
+  "by": "rules"
+ },
+ "7e3e4b7cd0761038": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Stocks",
+  "event": "e47974",
+  "by": "rules"
+ },
+ "553e45c8545db338": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44860",
+  "by": "rules"
  }
 }
