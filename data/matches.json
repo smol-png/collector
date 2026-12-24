@@ -806141,5 +806141,34 @@
   "market": "Other",
   "event": "e44929",
   "by": "rules"
+ },
+ "c4a86aaa0061cc5c": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e46653",
+  "by": "rules"
+ },
+ "f9765c6951cfcdb2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47994",
+  "by": "rules"
+ },
+ "e987ccacb91aa1e4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46034",
+  "by": "rules"
  }
 }
