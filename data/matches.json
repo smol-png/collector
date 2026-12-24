@@ -809151,5 +809151,53 @@
   "market": "Stocks",
   "event": "e45037",
   "by": "rules"
+ },
+ "cb11a3c40b889a0c": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47456",
+  "by": "rules"
+ },
+ "6cd6eff9dd9f0cf6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e48150",
+  "by": "rules"
+ },
+ "6a0bf74c97305184": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48156",
+  "by": "rules"
+ },
+ "598bbc56e1fd4111": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48157",
+  "by": "rules"
+ },
+ "1ad92a3394a358a2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "COIN",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48158",
+  "by": "rules"
  }
 }
