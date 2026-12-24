@@ -809273,5 +809273,17 @@
   "market": "Other",
   "event": "e48025",
   "by": "rules"
+ },
+ "2c5826cfe4a019ee": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "SOL"
+  ],
+  "usd_m": 10.0,
+  "market": "Crypto",
+  "event": "e48164",
+  "by": "rules"
  }
 }
