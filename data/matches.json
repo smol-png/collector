@@ -801096,5 +801096,34 @@
   "market": "AI",
   "event": "e47692",
   "by": "rules"
+ },
+ "1622b076cded4d88": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47693",
+  "by": "rules"
+ },
+ "4e1112b290ff18b9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47694",
+  "by": "rules"
+ },
+ "d67463c81b03db06": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 188.0,
+  "market": "Crypto",
+  "event": "e46702",
+  "by": "rules"
  }
 }
