@@ -801522,5 +801522,34 @@
   "market": "Stocks",
   "event": "e47712",
   "by": "rules"
+ },
+ "3177b61094810bfc": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e47713",
+  "by": "rules"
+ },
+ "22bbefa27861d438": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47565",
+  "by": "rules"
+ },
+ "0aa07e7abbfcd533": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47032",
+  "by": "rules"
  }
 }
