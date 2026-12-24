@@ -807426,5 +807426,25 @@
   "market": "Other",
   "event": "e48059",
   "by": "rules"
+ },
+ "d4312cd3afa811d9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46912",
+  "by": "rules"
+ },
+ "709ef1f3d8a988d2": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48060",
+  "by": "rules"
  }
 }
