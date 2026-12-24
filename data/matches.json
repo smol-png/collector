@@ -810095,5 +810095,46 @@
   "market": "Crypto",
   "event": "e47980",
   "by": "rules"
+ },
+ "30345b8ee83b808d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48207",
+  "by": "rules"
+ },
+ "66ac50ce2471ea46": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47726",
+  "by": "rules"
+ },
+ "c56cd4418b47bb73": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e46753",
+  "by": "rules"
+ },
+ "1bdd0da3593c5ee9": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48208",
+  "by": "rules"
  }
 }
