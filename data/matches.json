@@ -804449,5 +804449,125 @@
   "market": "Other",
   "event": "e47890",
   "by": "rules"
+ },
+ "a90c67c2f80dad70": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47891",
+  "by": "rules"
+ },
+ "e4ed7cf10a1bbcd3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47891",
+  "by": "rules"
+ },
+ "ef7f90685488a680": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44662",
+  "by": "rules"
+ },
+ "f0b1a98f404cedd0": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44662",
+  "by": "rules"
+ },
+ "e0fac6fb2f59adb2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 322.0,
+  "market": "Crypto",
+  "event": "e47892",
+  "by": "rules"
+ },
+ "848755279281d6df": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 322.0,
+  "market": "Crypto",
+  "event": "e47892",
+  "by": "rules"
+ },
+ "b5a5672b4a65c173": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 449.0,
+  "market": "Other",
+  "event": "e47856",
+  "by": "rules"
+ },
+ "8e7c2fe8a7e6b593": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 449.0,
+  "market": "Other",
+  "event": "e47856",
+  "by": "rules"
+ },
+ "7630c2a2ed46e87a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47893",
+  "by": "rules"
+ },
+ "848f3033319bfa45": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47893",
+  "by": "rules"
+ },
+ "c11a1f2f69a7137c": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e47894",
+  "by": "rules"
+ },
+ "63e404ea3b926536": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e47894",
+  "by": "rules"
+ },
+ "7457743f8879785f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "ETH",
+   "HYPE"
+  ],
+  "usd_m": 90.0,
+  "market": "Crypto",
+  "event": "e47895",
+  "by": "rules"
  }
 }
