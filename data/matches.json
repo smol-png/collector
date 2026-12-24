@@ -806707,5 +806707,25 @@
   "market": "Other",
   "event": "e44929",
   "by": "rules"
+ },
+ "1e8ae5556c6cadba": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48023",
+  "by": "rules"
+ },
+ "4bf68c7a0335c24b": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47984",
+  "by": "rules"
  }
 }
