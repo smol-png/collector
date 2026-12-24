@@ -808397,5 +808397,25 @@
   "market": "Other",
   "event": "e48121",
   "by": "rules"
+ },
+ "5162ea677101dfa1": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45839",
+  "by": "rules"
+ },
+ "338d883a4d508390": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e48122",
+  "by": "rules"
  }
 }
