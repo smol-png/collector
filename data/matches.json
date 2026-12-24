@@ -808426,5 +808426,25 @@
   "market": "Stocks",
   "event": "e48123",
   "by": "rules"
+ },
+ "dee0392edc2e94b5": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47164",
+  "by": "rules"
+ },
+ "88a6d9dc0839472f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48124",
+  "by": "rules"
  }
 }
