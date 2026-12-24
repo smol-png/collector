@@ -803586,5 +803586,25 @@
   "market": "Other",
   "event": "e47836",
   "by": "rules"
+ },
+ "2a721c940453f9ab": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47837",
+  "by": "rules"
+ },
+ "fb14b5b929504275": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47838",
+  "by": "rules"
  }
 }
