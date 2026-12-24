@@ -804951,5 +804951,34 @@
   "market": "Crypto",
   "event": "e47917",
   "by": "rules"
+ },
+ "f051ff4ce71187bf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47918",
+  "by": "rules"
+ },
+ "71fcaa9cb02064a1": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47919",
+  "by": "rules"
+ },
+ "f1cbfedbe7d17988": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47920",
+  "by": "rules"
  }
 }
