@@ -801403,5 +801403,34 @@
   "market": "Stocks",
   "event": "e47709",
   "by": "rules"
+ },
+ "ce3dfe2b1b9f12d1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47710",
+  "by": "rules"
+ },
+ "e766d45ea4279a49": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47709",
+  "by": "rules"
+ },
+ "940e4aab7af49643": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47708",
+  "by": "rules"
  }
 }
