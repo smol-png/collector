@@ -803772,5 +803772,43 @@
   "market": "Crypto",
   "event": "e47799",
   "by": "rules"
+ },
+ "f9c839c9ad3956a1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47850",
+  "by": "rules"
+ },
+ "08b26d6edceaa727": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47851",
+  "by": "rules"
+ },
+ "ad30fbdbe4fb94eb": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47852",
+  "by": "rules"
+ },
+ "d0828614846c97be": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47853",
+  "by": "rules"
  }
 }
