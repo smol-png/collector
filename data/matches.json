@@ -810190,5 +810190,36 @@
   "market": "AI",
   "event": "e48211",
   "by": "rules"
+ },
+ "b8306481edfa0328": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48212",
+  "by": "rules"
+ },
+ "5c623458df60f270": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e48192",
+  "by": "rules"
+ },
+ "77e7645ef4aa15ac": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e44821",
+  "by": "rules"
  }
 }
