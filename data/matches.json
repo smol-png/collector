@@ -806911,5 +806911,25 @@
   "market": "Stocks",
   "event": "e47164",
   "by": "rules"
+ },
+ "098412e37c9e2d1a": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": 0.0,
+  "market": "Other",
+  "event": "e47565",
+  "by": "rules"
+ },
+ "c8f1cb2c8c7c08cc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47961",
+  "by": "rules"
  }
 }
