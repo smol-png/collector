@@ -807509,5 +807509,25 @@
   "market": "Other",
   "event": "e48066",
   "by": "rules"
+ },
+ "51c5835896c3e2f9": {
+  "type": "live",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e47980",
+  "by": "rules"
+ },
+ "9edd628a30f5efbe": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48042",
+  "by": "rules"
  }
 }
