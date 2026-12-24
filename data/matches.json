@@ -803095,5 +803095,34 @@
   "market": "Other",
   "event": "e47805",
   "by": "rules"
+ },
+ "3153a2efaeb56e0c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e46869",
+  "by": "rules"
+ },
+ "c0abb866b4820f3e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e44929",
+  "by": "rules"
+ },
+ "5cb3545594da145b": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47806",
+  "by": "rules"
  }
 }
