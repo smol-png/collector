@@ -807233,5 +807233,23 @@
   "market": "Crypto",
   "event": "e48046",
   "by": "rules"
+ },
+ "2a8902dcaae42997": {
+  "type": "live",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e45056",
+  "by": "rules"
+ },
+ "677bfe209339f653": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 400.0,
+  "market": "Other",
+  "event": "e48047",
+  "by": "rules"
  }
 }
