@@ -806002,5 +806002,61 @@
   "market": "Other",
   "event": "e47985",
   "by": "rules"
+ },
+ "68d587dad57c30c5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47448",
+  "by": "rules"
+ },
+ "ae7b9aa1d454b5f4": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47736",
+  "by": "rules"
+ },
+ "a26f4bbf1f5ff9cc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e47986",
+  "by": "rules"
+ },
+ "986155b700296678": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44661",
+  "by": "rules"
+ },
+ "26a60e3b0048ffdd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47987",
+  "by": "rules"
+ },
+ "f7347aa9bc04c319": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47984",
+  "by": "rules"
  }
 }
