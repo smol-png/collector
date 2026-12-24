@@ -806931,5 +806931,25 @@
   "market": "Stocks",
   "event": "e47961",
   "by": "rules"
+ },
+ "06f4ba3e81b9b72d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48032",
+  "by": "rules"
+ },
+ "80669f52b5665eed": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47164",
+  "by": "rules"
  }
 }
