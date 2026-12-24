@@ -806452,5 +806452,36 @@
   "market": "Other",
   "event": "e48009",
   "by": "rules"
+ },
+ "2f60795d23bbeabe": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48010",
+  "by": "rules"
+ },
+ "081ca0c186c83f57": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48011",
+  "by": "rules"
+ },
+ "9ab4a84e52fa65a3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e44710",
+  "by": "rules"
  }
 }
