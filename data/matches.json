@@ -805964,5 +805964,43 @@
   "market": "Crypto",
   "event": "e47982",
   "by": "rules"
+ },
+ "92cc701b2a1a1dcb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47983",
+  "by": "rules"
+ },
+ "f8d6b054bc082c75": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44661",
+  "by": "rules"
+ },
+ "1f2281b717016d03": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47984",
+  "by": "rules"
+ },
+ "b939116d2413c04f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47985",
+  "by": "rules"
  }
 }
