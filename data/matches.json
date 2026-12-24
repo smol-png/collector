@@ -810688,5 +810688,34 @@
   "market": "Macro",
   "event": "e47876",
   "by": "rules"
+ },
+ "52c5e8ae7ea9486f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48225",
+  "by": "rules"
+ },
+ "49d23ae861151c0d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48236",
+  "by": "rules"
+ },
+ "315e4911893958dd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48237",
+  "by": "rules"
  }
 }
