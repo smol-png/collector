@@ -808294,5 +808294,108 @@
   "market": "Stocks",
   "event": "e48112",
   "by": "rules"
+ },
+ "a87bec9863ec5813": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48113",
+  "by": "rules"
+ },
+ "b006773e32d73633": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48114",
+  "by": "rules"
+ },
+ "f1203d3fb4a594f7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48115",
+  "by": "rules"
+ },
+ "73e99f27bd70b4f1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": 17000.0,
+  "market": "Stocks",
+  "event": "e48116",
+  "by": "rules"
+ },
+ "3a99f5f0054cc01c": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": 17000.0,
+  "market": "Stocks",
+  "event": "e48116",
+  "by": "rules"
+ },
+ "d5729fb14a28fdef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e48117",
+  "by": "rules"
+ },
+ "3b975ea842f935d5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e48118",
+  "by": "rules"
+ },
+ "97c7288ce74a236e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e48119",
+  "by": "rules"
+ },
+ "4e7b2e3193f5371e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48120",
+  "by": "rules"
+ },
+ "e37c06ce1d5bb371": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48120",
+  "by": "rules"
+ },
+ "3e4d08f32b15e526": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 182.0,
+  "market": "Other",
+  "event": "e48121",
+  "by": "rules"
  }
 }
