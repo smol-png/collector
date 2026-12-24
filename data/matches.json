@@ -811364,5 +811364,25 @@
   "market": "Other",
   "event": "e48278",
   "by": "rules"
+ },
+ "4e231da7f8938d00": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48279",
+  "by": "rules"
+ },
+ "7eacd955ac65ba8f": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "TRX"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48280",
+  "by": "rules"
  }
 }
