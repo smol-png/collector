@@ -803882,5 +803882,16 @@
   "market": "Stocks",
   "event": "e47851",
   "by": "rules"
+ },
+ "96e18c559e7412f3": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.06,
+  "market": "Crypto",
+  "event": "e47857",
+  "by": "rules"
  }
 }
