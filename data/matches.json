@@ -808150,5 +808150,34 @@
   "market": "Stocks",
   "event": "e48101",
   "by": "rules"
+ },
+ "5575fa49acae4d6f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48102",
+  "by": "rules"
+ },
+ "680632291701c3de": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48103",
+  "by": "rules"
+ },
+ "03e8bc574f0cc0e0": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e47164",
+  "by": "rules"
  }
 }
