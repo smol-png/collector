@@ -806210,5 +806210,43 @@
   "market": "Stocks",
   "event": "e47984",
   "by": "rules"
+ },
+ "08cc700bbc675f9d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47996",
+  "by": "rules"
+ },
+ "3bccb95cd3f8d7b2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47996",
+  "by": "rules"
+ },
+ "f00e151173a09c49": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47997",
+  "by": "rules"
+ },
+ "fa462c7a830d8b63": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47998",
+  "by": "rules"
  }
 }
