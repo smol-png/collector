@@ -805374,5 +805374,27 @@
   "market": "Other",
   "event": "e47951",
   "by": "rules"
+ },
+ "bd0ad3d642fe9b10": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47952",
+  "by": "rules"
+ },
+ "b5c6537b0d8ee062": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH",
+   "TRX",
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47953",
+  "by": "rules"
  }
 }
