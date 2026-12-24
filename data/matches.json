@@ -802295,5 +802295,25 @@
   "market": "Stocks",
   "event": "e47269",
   "by": "rules"
+ },
+ "8e20914ead7a3376": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 13.6,
+  "market": "Other",
+  "event": "e47125",
+  "by": "rules"
+ },
+ "029d73912d63b25f": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e47755",
+  "by": "rules"
  }
 }
