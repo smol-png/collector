@@ -814282,5 +814282,25 @@
   "market": "AI",
   "event": "e48476",
   "by": "rules"
+ },
+ "c40cc81774e7c569": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e47570",
+  "by": "rules"
+ },
+ "e0555c0f5e7f7c63": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": 80.0,
+  "market": "Crypto",
+  "event": "e48477",
+  "by": "rules"
  }
 }
