@@ -816058,5 +816058,25 @@
   "market": "AI",
   "event": "e48599",
   "by": "rules"
+ },
+ "38702bd46a7a433b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48600",
+  "by": "rules"
+ },
+ "2d85d895ffad1b22": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e44629",
+  "by": "rules"
  }
 }
