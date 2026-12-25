@@ -814685,5 +814685,25 @@
   "market": "AI",
   "event": "e48507",
   "by": "rules"
+ },
+ "6ad6002a8ca1cac6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48464",
+  "by": "rules"
+ },
+ "7a71147e9f9f786b": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": 80.0,
+  "market": "Crypto",
+  "event": "e48508",
+  "by": "rules"
  }
 }
