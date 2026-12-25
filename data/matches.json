@@ -813418,5 +813418,16 @@
   "market": "Stocks",
   "event": "e29394",
   "by": "rules"
+ },
+ "b87c59ed94de211d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": 1960.0,
+  "market": "Crypto",
+  "event": "e48407",
+  "by": "rules"
  }
 }
