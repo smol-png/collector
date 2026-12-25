@@ -814969,5 +814969,16 @@
   "market": "Stocks",
   "event": "e44302",
   "by": "rules"
+ },
+ "7ceb3defe863d040": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48530",
+  "by": "rules"
  }
 }
