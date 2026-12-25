@@ -814152,5 +814152,25 @@
   "market": "Other",
   "event": "e48464",
   "by": "rules"
+ },
+ "82b05abde9ffae1f": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e48465",
+  "by": "rules"
+ },
+ "d689d9297df5ce0c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48004",
+  "by": "rules"
  }
 }
