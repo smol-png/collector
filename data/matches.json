@@ -815944,5 +815944,17 @@
   "market": "Other",
   "event": "e48592",
   "by": "rules"
+ },
+ "6d6c7078a64cb8a2": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48593",
+  "by": "rules"
  }
 }
