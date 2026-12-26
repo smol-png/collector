@@ -818232,5 +818232,26 @@
   "market": "Other",
   "event": "e48764",
   "by": "rules"
+ },
+ "e9c28ccf66bc1764": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48763",
+  "by": "rules"
+ },
+ "bea285550fd86186": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48765",
+  "by": "rules"
  }
 }
