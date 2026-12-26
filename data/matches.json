@@ -818086,5 +818086,52 @@
   "market": "AI",
   "event": "e48746",
   "by": "rules"
+ },
+ "1c75d50e68ddb9de": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48751",
+  "by": "rules"
+ },
+ "21df5c4994dff75f": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48752",
+  "by": "rules"
+ },
+ "7c6db35a908b517d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48753",
+  "by": "rules"
+ },
+ "58d08feef8b3a7a2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1000.0,
+  "market": "Other",
+  "event": "e48754",
+  "by": "rules"
+ },
+ "649aba036054458b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48755",
+  "by": "rules"
  }
 }
