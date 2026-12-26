@@ -816952,5 +816952,18 @@
   "market": "Other",
   "event": "e48660",
   "by": "rules"
+ },
+ "97729fb2c7609f60": {
+  "type": "roundup",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48661",
+  "by": "rules"
  }
 }
