@@ -823214,5 +823214,25 @@
   "market": "Other",
   "event": "e49122",
   "by": "rules"
+ },
+ "52e40310279d2876": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49123",
+  "by": "rules"
+ },
+ "a4bff9c1f1622fea": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49124",
+  "by": "rules"
  }
 }
