@@ -821278,5 +821278,34 @@
   "market": "Other",
   "event": "e48975",
   "by": "rules"
+ },
+ "6ce59c02e71755e8": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48981",
+  "by": "rules"
+ },
+ "c75f30de963bec17": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48982",
+  "by": "rules"
+ },
+ "91ccae5d2a3ff6c7": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48983",
+  "by": "rules"
  }
 }
