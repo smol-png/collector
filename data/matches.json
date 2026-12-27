@@ -822037,5 +822037,25 @@
   "market": "Crypto",
   "event": "e49033",
   "by": "rules"
+ },
+ "240ee2bd3bbc0e0a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 13300.0,
+  "market": "Stocks",
+  "event": "e49034",
+  "by": "rules"
+ },
+ "dff311a37fe429dd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49035",
+  "by": "rules"
  }
 }
