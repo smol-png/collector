@@ -820435,5 +820435,43 @@
   "market": "AI",
   "event": "e48919",
   "by": "rules"
+ },
+ "09b87756b2016740": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48920",
+  "by": "rules"
+ },
+ "845549d6773c4db1": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48920",
+  "by": "rules"
+ },
+ "708d7d0194691cdb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48921",
+  "by": "rules"
+ },
+ "f665d18d7d0767f4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48922",
+  "by": "rules"
  }
 }
