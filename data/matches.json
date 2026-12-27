@@ -819839,5 +819839,41 @@
   "market": "Macro",
   "event": "e48873",
   "by": "rules"
+ },
+ "db1bd3b7ce95d4fe": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48866",
+  "by": "rules"
+ },
+ "d4d3c5903b97ed22": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e48863",
+  "by": "rules"
+ },
+ "221e0072f2a9b56f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e48779",
+  "by": "rules"
+ },
+ "8ee19e16b5ff0cca": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e48779",
+  "by": "rules"
  }
 }
