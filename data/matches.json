@@ -820358,5 +820358,26 @@
   "market": "Other",
   "event": "e48914",
   "by": "rules"
+ },
+ "12954dc69fde2fcf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e48915",
+  "by": "rules"
+ },
+ "764938714182799e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AMZN",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e48765",
+  "by": "rules"
  }
 }
