@@ -823391,5 +823391,36 @@
   "market": "Other",
   "event": "e49133",
   "by": "rules"
+ },
+ "b63b470d59c82b9f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49089",
+  "by": "rules"
+ },
+ "badc17a4242107ce": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49134",
+  "by": "rules"
+ },
+ "8e2d2b3f8f159e48": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49124",
+  "by": "rules"
  }
 }
