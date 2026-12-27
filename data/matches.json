@@ -823139,5 +823139,17 @@
   "market": "Other",
   "event": "e49116",
   "by": "rules"
+ },
+ "8bde82eee9eff69a": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC",
+   "ZEC"
+  ],
+  "usd_m": 282.0,
+  "market": "Crypto",
+  "event": "e48394",
+  "by": "rules"
  }
 }
