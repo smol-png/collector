@@ -822959,5 +822959,23 @@
   "market": "AI",
   "event": "e49101",
   "by": "rules"
+ },
+ "fafb1526c1e3fbde": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49102",
+  "by": "rules"
+ },
+ "902dd75ec66a86e4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 10000.0,
+  "market": "Crypto",
+  "event": "e49103",
+  "by": "rules"
  }
 }
