@@ -821478,5 +821478,45 @@
   "market": "Other",
   "event": "e48999",
   "by": "rules"
+ },
+ "fe3288be7c21e44f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49000",
+  "by": "rules"
+ },
+ "8360f644b86337e7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49000",
+  "by": "rules"
+ },
+ "17986548fcdefea0": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49001",
+  "by": "rules"
+ },
+ "38885cd04951aa29": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49002",
+  "by": "rules"
  }
 }
