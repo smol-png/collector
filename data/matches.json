@@ -822514,5 +822514,25 @@
   "market": "Other",
   "event": "e49070",
   "by": "rules"
+ },
+ "c10e052f037466ed": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49071",
+  "by": "rules"
+ },
+ "e7fd982c871378b2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49072",
+  "by": "rules"
  }
 }
