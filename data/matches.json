@@ -828412,5 +828412,44 @@
   "market": "Other",
   "event": "e49109",
   "by": "rules"
+ },
+ "a943d4a8d21ad628": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49428",
+  "by": "rules"
+ },
+ "d18402766ea652a9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49429",
+  "by": "rules"
+ },
+ "72e0a6cd7900dcc6": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49430",
+  "by": "rules"
+ },
+ "0921c641cc0981c7": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "DOGE",
+   "HYPE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49431",
+  "by": "rules"
  }
 }
