@@ -837865,5 +837865,44 @@
   "market": "Other",
   "event": "e49977",
   "by": "rules"
+ },
+ "e9c5a3adc965e715": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49978",
+  "by": "rules"
+ },
+ "95670e5b5a869c5f": {
+  "type": "analysis",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49979",
+  "by": "rules"
+ },
+ "3e23e5e34f462917": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC",
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48394",
+  "by": "rules"
+ },
+ "a4bdc6b1c52bb87e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49980",
+  "by": "rules"
  }
 }
