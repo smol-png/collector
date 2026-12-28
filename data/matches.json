@@ -834174,5 +834174,72 @@
   "market": "AI",
   "event": "e49764",
   "by": "rules"
+ },
+ "f5c4bef7ee3f30ef": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49730",
+  "by": "rules"
+ },
+ "682e83fa49b5b925": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49701",
+  "by": "rules"
+ },
+ "6e10769d2a191ec7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49765",
+  "by": "rules"
+ },
+ "96028ab606d1504b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 1660.0,
+  "market": "Crypto",
+  "event": "e49276",
+  "by": "rules"
+ },
+ "036187e06dc0eade": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49766",
+  "by": "rules"
+ },
+ "3730901e9f35d1b7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49684",
+  "by": "rules"
+ },
+ "e4a4c4942b14f422": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49497",
+  "by": "rules"
  }
 }
