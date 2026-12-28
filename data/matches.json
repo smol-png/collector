@@ -835022,5 +835022,25 @@
   "market": "Macro",
   "event": "e49802",
   "by": "rules"
+ },
+ "bf915d8ff5d16c65": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49803",
+  "by": "rules"
+ },
+ "300cbe7cbde8dc59": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49804",
+  "by": "rules"
  }
 }
