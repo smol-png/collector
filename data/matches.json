@@ -825630,5 +825630,52 @@
   "market": "Other",
   "event": "e49264",
   "by": "rules"
+ },
+ "a04277e35dc53c2a": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": 400.0,
+  "market": "Crypto",
+  "event": "e48627",
+  "by": "rules"
+ },
+ "9b5d4dd25ec0bcf5": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49265",
+  "by": "rules"
+ },
+ "8eca28fcd723a498": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49266",
+  "by": "rules"
+ },
+ "1c39a9916a2d7344": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49125",
+  "by": "rules"
+ },
+ "b2fe1d7aa4816132": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49124",
+  "by": "rules"
  }
 }
