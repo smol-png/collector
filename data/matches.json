@@ -830075,5 +830075,101 @@
   "market": "Stocks",
   "event": "e49548",
   "by": "rules"
+ },
+ "5aa284012d622f26": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49549",
+  "by": "rules"
+ },
+ "650dbc29452d5fe1": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49549",
+  "by": "rules"
+ },
+ "9e72b56125595438": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49550",
+  "by": "rules"
+ },
+ "00d8466478e97781": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49262",
+  "by": "rules"
+ },
+ "43a01e8165d1536c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49551",
+  "by": "rules"
+ },
+ "41133cf7b29b6fc3": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49552",
+  "by": "rules"
+ },
+ "4fd4e13a996d506d": {
+  "type": "explainer",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49452",
+  "by": "rules"
+ },
+ "813b63e17fff8f75": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49553",
+  "by": "rules"
+ },
+ "05d1118134c9defc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49175",
+  "by": "rules"
+ },
+ "c730abcea4a8dda3": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 397.0,
+  "market": "Crypto",
+  "event": "e49002",
+  "by": "rules"
  }
 }
