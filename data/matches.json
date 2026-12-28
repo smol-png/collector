@@ -832275,5 +832275,25 @@
   "market": "Crypto",
   "event": "e49631",
   "by": "rules"
+ },
+ "bd3dfccbfd65fd29": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49681",
+  "by": "rules"
+ },
+ "52e3ce19e6275076": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49682",
+  "by": "rules"
  }
 }
