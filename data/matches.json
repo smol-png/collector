@@ -836675,5 +836675,35 @@
   "market": "Crypto",
   "event": "e49904",
   "by": "rules"
+ },
+ "eec8408524d40bc7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49905",
+  "by": "rules"
+ },
+ "85ca455d761b941d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49906",
+  "by": "rules"
+ },
+ "23631099ab40ca45": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN",
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49907",
+  "by": "rules"
  }
 }
