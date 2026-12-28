@@ -830947,5 +830947,26 @@
   "market": "Other",
   "event": "e49603",
   "by": "rules"
+ },
+ "35bce21ce019fa8f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49604",
+  "by": "rules"
+ },
+ "a9ce22014d45ba05": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 242.6,
+  "market": "Crypto",
+  "event": "e49605",
+  "by": "rules"
  }
 }
