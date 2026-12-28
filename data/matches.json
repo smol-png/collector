@@ -837436,5 +837436,26 @@
   "market": "Other",
   "event": "e49952",
   "by": "rules"
+ },
+ "d0af7bfd3506a036": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49260",
+  "by": "rules"
+ },
+ "88c17ca38e77975e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AMZN",
+   "NVDA"
+  ],
+  "usd_m": 80000.0,
+  "market": "Stocks",
+  "event": "e49953",
+  "by": "rules"
  }
 }
