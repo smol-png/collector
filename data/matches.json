@@ -829892,5 +829892,35 @@
   "market": "Other",
   "event": "e49513",
   "by": "rules"
+ },
+ "8dee159455f7b755": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "COIN",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49539",
+  "by": "rules"
+ },
+ "5c3d9f601b1724cd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49305",
+  "by": "rules"
+ },
+ "f1d657016243ff0d": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49424",
+  "by": "rules"
  }
 }
