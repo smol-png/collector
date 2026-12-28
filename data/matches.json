@@ -832675,5 +832675,46 @@
   "market": "Other",
   "event": "e49698",
   "by": "rules"
+ },
+ "7fc6fe407195f0f1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 243.0,
+  "market": "Crypto",
+  "event": "e49631",
+  "by": "rules"
+ },
+ "98dd910eb1d65647": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49699",
+  "by": "rules"
+ },
+ "69474bbae02dd3f9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49700",
+  "by": "rules"
+ },
+ "0ccc6e348b9f14a8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.04,
+  "market": "Crypto",
+  "event": "e48886",
+  "by": "rules"
  }
 }
