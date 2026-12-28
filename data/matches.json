@@ -832195,5 +832195,18 @@
   "market": "Other",
   "event": "e49663",
   "by": "rules"
+ },
+ "b2590cffcfd825e3": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49313",
+  "by": "rules"
  }
 }
