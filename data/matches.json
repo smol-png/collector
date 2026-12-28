@@ -826556,5 +826556,41 @@
   "market": "Other",
   "event": "e49109",
   "by": "rules"
+ },
+ "991486e28b241b9b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49318",
+  "by": "rules"
+ },
+ "68fbc739c2009b27": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49313",
+  "by": "rules"
+ },
+ "881f29fe48984911": {
+  "type": "live",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49313",
+  "by": "rules"
+ },
+ "816be019ac476c19": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49319",
+  "by": "rules"
  }
 }
