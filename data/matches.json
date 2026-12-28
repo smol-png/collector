@@ -834884,5 +834884,62 @@
   "market": "Stocks",
   "event": "e49548",
   "by": "rules"
+ },
+ "e7801355d35bbcd0": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49701",
+  "by": "rules"
+ },
+ "a1e9bc0373b78957": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.04,
+  "market": "Other",
+  "event": "e49795",
+  "by": "rules"
+ },
+ "77ab421a01b0e418": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49796",
+  "by": "rules"
+ },
+ "7a64d10a07fd51d7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49796",
+  "by": "rules"
+ },
+ "a201215982ec99e7": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48091",
+  "by": "rules"
+ },
+ "cb599e702cb2adc4": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49797",
+  "by": "rules"
  }
 }
