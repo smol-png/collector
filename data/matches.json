@@ -824813,5 +824813,26 @@
   "market": "Other",
   "event": "e49209",
   "by": "rules"
+ },
+ "4db6fd98a5ed6a4d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49207",
+  "by": "rules"
+ },
+ "2ed482feeed960e5": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49223",
+  "by": "rules"
  }
 }
