@@ -834430,5 +834430,34 @@
   "market": "Stocks",
   "event": "e49548",
   "by": "rules"
+ },
+ "3fea29f57485ed6d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49775",
+  "by": "rules"
+ },
+ "94a146259f74d1cc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49776",
+  "by": "rules"
+ },
+ "397713eb3044247b": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49424",
+  "by": "rules"
  }
 }
