@@ -826432,5 +826432,34 @@
   "market": "Other",
   "event": "e49312",
   "by": "rules"
+ },
+ "b4116c1f587f194e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49313",
+  "by": "rules"
+ },
+ "4c5bd99953f59b1e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49313",
+  "by": "rules"
+ },
+ "f7699676a7901791": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49314",
+  "by": "rules"
  }
 }
