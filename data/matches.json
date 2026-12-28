@@ -831840,5 +831840,52 @@
   "market": "Other",
   "event": "e49175",
   "by": "rules"
+ },
+ "34efac74a5e4c1bb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49658",
+  "by": "rules"
+ },
+ "086dadd3ffa89f2d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49637",
+  "by": "rules"
+ },
+ "db318d333ccd7ff6": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49443",
+  "by": "rules"
+ },
+ "12ac39d84ceafe25": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49659",
+  "by": "rules"
+ },
+ "5192c542765e22a6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49660",
+  "by": "rules"
  }
 }
