@@ -829629,5 +829629,23 @@
   "market": "Stocks",
   "event": "e49519",
   "by": "rules"
+ },
+ "78fd777e14f813bb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.72,
+  "market": "Other",
+  "event": "e49520",
+  "by": "rules"
+ },
+ "b308bf32056fca61": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49521",
+  "by": "rules"
  }
 }
