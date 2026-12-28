@@ -826765,5 +826765,16 @@
   "market": "Stocks",
   "event": "e49260",
   "by": "rules"
+ },
+ "5f4fa2b9e3929ccf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e48748",
+  "by": "rules"
  }
 }
