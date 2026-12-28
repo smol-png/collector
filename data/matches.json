@@ -825429,5 +825429,34 @@
   "market": "AI",
   "event": "e49249",
   "by": "rules"
+ },
+ "e9aedf6696ac8bd7": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49258",
+  "by": "rules"
+ },
+ "5996c8a0eaf9dcc6": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49258",
+  "by": "rules"
+ },
+ "638f3ceb73d3a4a6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": 162.0,
+  "market": "AI",
+  "event": "e49249",
+  "by": "rules"
  }
 }
