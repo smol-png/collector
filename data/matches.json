@@ -827631,5 +827631,34 @@
   "market": "Other",
   "event": "e49374",
   "by": "rules"
+ },
+ "3dda82e3ee9c7999": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49375",
+  "by": "rules"
+ },
+ "fceb7969f8901e0d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49376",
+  "by": "rules"
+ },
+ "5b1313bbf63dcfa2": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48726",
+  "by": "rules"
  }
 }
