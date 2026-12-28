@@ -833855,5 +833855,26 @@
   "market": "Stocks",
   "event": "e49746",
   "by": "rules"
+ },
+ "0e1408ecfb40007f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49553",
+  "by": "rules"
+ },
+ "df0176cdc7e12aef": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH",
+   "SOL"
+  ],
+  "usd_m": 8.0,
+  "market": "Crypto",
+  "event": "e49747",
+  "by": "rules"
  }
 }
