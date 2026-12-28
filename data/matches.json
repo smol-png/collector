@@ -837081,5 +837081,23 @@
   "market": "AI",
   "event": "e49929",
   "by": "rules"
+ },
+ "8a7569142fbfefaf": {
+  "type": "analysis",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e49930",
+  "by": "rules"
+ },
+ "490dfed2eb763af8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49931",
+  "by": "rules"
  }
 }
