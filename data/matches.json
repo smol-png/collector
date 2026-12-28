@@ -836195,5 +836195,46 @@
   "market": "Other",
   "event": "e49869",
   "by": "rules"
+ },
+ "f5b8770923d46497": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49870",
+  "by": "rules"
+ },
+ "82aa2c0375dc1c36": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49871",
+  "by": "rules"
+ },
+ "841d2c90c425db1e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": 243.0,
+  "market": "Crypto",
+  "event": "e49631",
+  "by": "rules"
+ },
+ "fb2819b6a1f113ae": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49872",
+  "by": "rules"
  }
 }
