@@ -827425,5 +827425,34 @@
   "market": "AI",
   "event": "e49358",
   "by": "rules"
+ },
+ "46372d0f10b0190e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49321",
+  "by": "rules"
+ },
+ "a995ea01d768dee5": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49321",
+  "by": "rules"
+ },
+ "5f16274ac4eacbdc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48600",
+  "by": "rules"
  }
 }
