@@ -827918,5 +827918,25 @@
   "market": "Other",
   "event": "e49395",
   "by": "rules"
+ },
+ "86a77d6719f15d0a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49396",
+  "by": "rules"
+ },
+ "ede76709fa304907": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": 21870.0,
+  "market": "Crypto",
+  "event": "e49397",
+  "by": "rules"
  }
 }
