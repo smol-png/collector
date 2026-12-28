@@ -825791,5 +825791,34 @@
   "market": "Crypto",
   "event": "e49276",
   "by": "rules"
+ },
+ "efe0d57187047e39": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49277",
+  "by": "rules"
+ },
+ "9f8b7348a9326c53": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49278",
+  "by": "rules"
+ },
+ "e262528e02eecfbc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e49279",
+  "by": "rules"
  }
 }
