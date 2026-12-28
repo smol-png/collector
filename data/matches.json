@@ -826007,5 +826007,45 @@
   "market": "Crypto",
   "event": "e49289",
   "by": "rules"
+ },
+ "c71ffb06fdc28787": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49243",
+  "by": "rules"
+ },
+ "744a0a46db52322b": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49243",
+  "by": "rules"
+ },
+ "05b1969421720324": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49290",
+  "by": "rules"
+ },
+ "22d69b40dff2b85f": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49291",
+  "by": "rules"
  }
 }
