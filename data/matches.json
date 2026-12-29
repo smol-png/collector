@@ -839917,5 +839917,41 @@
   "market": "Stocks",
   "event": "e50102",
   "by": "rules"
+ },
+ "c908173e7e04bb18": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e49227",
+  "by": "rules"
+ },
+ "bca7fcf8dec2adfe": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50103",
+  "by": "rules"
+ },
+ "4d3aec9da84bdad0": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49684",
+  "by": "rules"
+ },
+ "8ffa21c8aba2c24d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e50104",
+  "by": "rules"
  }
 }
