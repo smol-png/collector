@@ -852540,5 +852540,79 @@
   "market": "Other",
   "event": "e49929",
   "by": "rules"
+ },
+ "8eadbadf4ecd25da": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 655.0,
+  "market": "Other",
+  "event": "e50869",
+  "by": "rules"
+ },
+ "5d81a7fb80507d33": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50879",
+  "by": "rules"
+ },
+ "3d2dd9f8c22cc27a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49637",
+  "by": "rules"
+ },
+ "5d5df8e84677fcd5": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": 3.72,
+  "market": "Stocks",
+  "event": "e50880",
+  "by": "rules"
+ },
+ "55f902a4e3dc6ef1": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.45,
+  "market": "Stocks",
+  "event": "e50040",
+  "by": "rules"
+ },
+ "f0d39dda8fe6fb91": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 1200.0,
+  "market": "Other",
+  "event": "e50881",
+  "by": "rules"
+ },
+ "b63707d42352175a": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50882",
+  "by": "rules"
+ },
+ "097850964819edc7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 308.7,
+  "market": "Other",
+  "event": "e50869",
+  "by": "rules"
  }
 }
