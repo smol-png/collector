@@ -849282,5 +849282,54 @@
   "market": "Other",
   "event": "e49785",
   "by": "rules"
+ },
+ "8e0e79637ff5ddcf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": 0.02,
+  "market": "Stocks",
+  "event": "e50682",
+  "by": "rules"
+ },
+ "9542affe89248c02": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 169000.0,
+  "market": "Other",
+  "event": "e50280",
+  "by": "rules"
+ },
+ "d9b0ef5dc63e519f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50683",
+  "by": "rules"
+ },
+ "342b21df659d6c13": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50684",
+  "by": "rules"
+ },
+ "6c9ec33eed576678": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50685",
+  "by": "rules"
  }
 }
