@@ -848931,5 +848931,43 @@
   "market": "Other",
   "event": "e50601",
   "by": "rules"
+ },
+ "3418a1a6d84448db": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50661",
+  "by": "rules"
+ },
+ "569e482c2786d996": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50662",
+  "by": "rules"
+ },
+ "3bfd97a5cbfb450b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50663",
+  "by": "rules"
+ },
+ "b47d8cdcb05689a1": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50664",
+  "by": "rules"
  }
 }
