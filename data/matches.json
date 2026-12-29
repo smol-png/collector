@@ -843044,5 +843044,34 @@
   "market": "Other",
   "event": "e50279",
   "by": "rules"
+ },
+ "5ade0c1897a1f55e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50280",
+  "by": "rules"
+ },
+ "59cef4279701c8ec": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50281",
+  "by": "rules"
+ },
+ "6a77b980050020c8": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50279",
+  "by": "rules"
  }
 }
