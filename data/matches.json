@@ -841578,5 +841578,27 @@
   "market": "Macro",
   "event": "e50190",
   "by": "rules"
+ },
+ "d1e583d1f99340d5": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 449.0,
+  "market": "Crypto",
+  "event": "e48394",
+  "by": "rules"
+ },
+ "52ecbb72cea396ed": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HOOD"
+  ],
+  "usd_m": 119500.0,
+  "market": "Stocks",
+  "event": "e50191",
+  "by": "rules"
  }
 }
