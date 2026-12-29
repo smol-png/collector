@@ -840339,5 +840339,18 @@
   "market": "Other",
   "event": "e49480",
   "by": "rules"
+ },
+ "65928a7816ba1dac": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50125",
+  "by": "rules"
  }
 }
