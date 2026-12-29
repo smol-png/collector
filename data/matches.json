@@ -848208,5 +848208,36 @@
   "market": "Crypto",
   "event": "e50621",
   "by": "rules"
+ },
+ "673c1ff122816ed3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50589",
+  "by": "rules"
+ },
+ "a93f79f148cf901f": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49877",
+  "by": "rules"
+ },
+ "e5793f333272af23": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 100.0,
+  "market": "Crypto",
+  "event": "e49833",
+  "by": "rules"
  }
 }
