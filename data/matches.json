@@ -852108,5 +852108,25 @@
   "market": "Other",
   "event": "e50860",
   "by": "rules"
+ },
+ "0d6e4cf199632a7c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49929",
+  "by": "rules"
+ },
+ "51c19c4b6bee81fe": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49815",
+  "by": "rules"
  }
 }
