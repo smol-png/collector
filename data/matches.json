@@ -843972,5 +843972,36 @@
   "market": "Other",
   "event": "e50318",
   "by": "rules"
+ },
+ "4fc6c06fffff5026": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50217",
+  "by": "rules"
+ },
+ "c1065a346c065a86": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50349",
+  "by": "rules"
+ },
+ "088be42ca70a752e": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50350",
+  "by": "rules"
  }
 }
