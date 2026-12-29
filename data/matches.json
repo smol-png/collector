@@ -853021,5 +853021,63 @@
   "market": "AI",
   "event": "e49170",
   "by": "rules"
+ },
+ "e12609a6011b20c4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50421",
+  "by": "rules"
+ },
+ "99080b5823a3cba4": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50909",
+  "by": "rules"
+ },
+ "205a589d69adddc7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50589",
+  "by": "rules"
+ },
+ "f14464cb46ade930": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50910",
+  "by": "rules"
+ },
+ "1864cfc7b1ba322d": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50911",
+  "by": "rules"
+ },
+ "fe35d12f844cf174": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50912",
+  "by": "rules"
  }
 }
