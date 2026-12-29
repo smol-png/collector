@@ -848792,5 +848792,36 @@
   "market": "Crypto",
   "event": "e50652",
   "by": "rules"
+ },
+ "26cdb94cf3bd807b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49901",
+  "by": "rules"
+ },
+ "d5eafad6f1bf8238": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50653",
+  "by": "rules"
+ },
+ "9c3d39e2af0c9917": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50654",
+  "by": "rules"
  }
 }
