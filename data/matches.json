@@ -845461,5 +845461,52 @@
   "market": "Other",
   "event": "e49362",
   "by": "rules"
+ },
+ "7460e94f6e2ff792": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50328",
+  "by": "rules"
+ },
+ "890f42bf9ee74643": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49478",
+  "by": "rules"
+ },
+ "23dffa58c57d3248": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50449",
+  "by": "rules"
+ },
+ "7b95b2d72e9d4723": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50450",
+  "by": "rules"
+ },
+ "f4679bc6c01b2d21": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": 6000000.0,
+  "market": "Crypto",
+  "event": "e50451",
+  "by": "rules"
  }
 }
