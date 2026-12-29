@@ -842832,5 +842832,16 @@
   "market": "Stocks",
   "event": "e50221",
   "by": "rules"
+ },
+ "e100a8accd778958": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50264",
+  "by": "rules"
  }
 }
