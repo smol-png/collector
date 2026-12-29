@@ -849533,5 +849533,27 @@
   "market": "Crypto",
   "event": "e50697",
   "by": "rules"
+ },
+ "f0da67fda08b8e15": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 6.7,
+  "market": "Crypto",
+  "event": "e50698",
+  "by": "rules"
+ },
+ "0333df03dfffb489": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": 675.0,
+  "market": "Crypto",
+  "event": "e50699",
+  "by": "rules"
  }
 }
