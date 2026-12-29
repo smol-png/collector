@@ -846660,5 +846660,25 @@
   "market": "Macro",
   "event": "e49852",
   "by": "rules"
+ },
+ "cb9b37e1d08e6045": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50533",
+  "by": "rules"
+ },
+ "518d03fc8e9426ee": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50534",
+  "by": "rules"
  }
 }
