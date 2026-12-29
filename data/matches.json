@@ -851144,5 +851144,16 @@
   "market": "Stocks",
   "event": "e49502",
   "by": "rules"
+ },
+ "0b29cc6f842719bd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50777",
+  "by": "rules"
  }
 }
