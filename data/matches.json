@@ -844292,5 +844292,25 @@
   "market": "Other",
   "event": "e50371",
   "by": "rules"
+ },
+ "5d0a2f9fb1951509": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50372",
+  "by": "rules"
+ },
+ "d60a7abdab3b31c8": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50373",
+  "by": "rules"
  }
 }
