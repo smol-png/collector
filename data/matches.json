@@ -844979,5 +844979,34 @@
   "market": "Other",
   "event": "e50416",
   "by": "rules"
+ },
+ "0182787495d56eb1": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50247",
+  "by": "rules"
+ },
+ "7b6a3e637880009f": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50417",
+  "by": "rules"
+ },
+ "ce7ab6827dee642b": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50418",
+  "by": "rules"
  }
 }
