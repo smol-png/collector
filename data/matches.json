@@ -849403,5 +849403,34 @@
   "market": "AI",
   "event": "e49838",
   "by": "rules"
+ },
+ "2876621c8e43aa30": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50689",
+  "by": "rules"
+ },
+ "031d8dfae797fdee": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49785",
+  "by": "rules"
+ },
+ "6c20505b214b7834": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e49497",
+  "by": "rules"
  }
 }
