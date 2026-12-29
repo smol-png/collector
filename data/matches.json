@@ -851016,5 +851016,25 @@
   "market": "AI",
   "event": "e50645",
   "by": "rules"
+ },
+ "e8c27243c9ac8910": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50790",
+  "by": "rules"
+ },
+ "aef005e40474ee62": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e50716",
+  "by": "rules"
  }
 }
