@@ -843722,5 +843722,109 @@
   "market": "Other",
   "event": "e50333",
   "by": "rules"
+ },
+ "b8dc3df6c2058f64": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49919",
+  "by": "rules"
+ },
+ "919973bf30ef9d9d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e49384",
+  "by": "rules"
+ },
+ "7f2ed843db3896cc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50334",
+  "by": "rules"
+ },
+ "04dc082e734fe035": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 30.7,
+  "market": "Other",
+  "event": "e50335",
+  "by": "rules"
+ },
+ "84c064c7d44af620": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50336",
+  "by": "rules"
+ },
+ "af75d9584c259af0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50336",
+  "by": "rules"
+ },
+ "0d81d9518e8a899b": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50337",
+  "by": "rules"
+ },
+ "5c8e96bc238c1519": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50338",
+  "by": "rules"
+ },
+ "919b4f40519d9123": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50338",
+  "by": "rules"
+ },
+ "2de2ead708479be2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50332",
+  "by": "rules"
+ },
+ "18a2799f592fb63b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50339",
+  "by": "rules"
  }
 }
