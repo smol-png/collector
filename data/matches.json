@@ -843701,5 +843701,17 @@
   "market": "Other",
   "event": "e50331",
   "by": "rules"
+ },
+ "4dd267884c67c346": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50332",
+  "by": "rules"
  }
 }
