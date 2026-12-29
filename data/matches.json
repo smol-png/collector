@@ -848186,5 +848186,27 @@
   "market": "AI",
   "event": "e50620",
   "by": "rules"
+ },
+ "fea2e386f87504ab": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50571",
+  "by": "rules"
+ },
+ "8c086ab53f82e013": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 6.8,
+  "market": "Crypto",
+  "event": "e50621",
+  "by": "rules"
  }
 }
