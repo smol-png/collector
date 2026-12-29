@@ -843654,5 +843654,34 @@
   "market": "Macro",
   "event": "e50322",
   "by": "rules"
+ },
+ "501f38905f487fc1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50013",
+  "by": "rules"
+ },
+ "91d5a9b449d8d153": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50328",
+  "by": "rules"
+ },
+ "6466cca434c0da81": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "USDT"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50329",
+  "by": "rules"
  }
 }
