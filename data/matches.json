@@ -839897,5 +839897,25 @@
   "market": "Other",
   "event": "e50101",
   "by": "rules"
+ },
+ "f41f8d03fcbfdc54": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50101",
+  "by": "rules"
+ },
+ "6557dadbd910684f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50102",
+  "by": "rules"
  }
 }
