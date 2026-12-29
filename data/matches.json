@@ -852692,5 +852692,44 @@
   "market": "Stocks",
   "event": "e50885",
   "by": "rules"
+ },
+ "0615e3f7b931ee42": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50886",
+  "by": "rules"
+ },
+ "4537380328759782": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50887",
+  "by": "rules"
+ },
+ "7054bd3d4839701f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC",
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50801",
+  "by": "rules"
+ },
+ "2212c00d9d79a272": {
+  "type": "analysis",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50888",
+  "by": "rules"
  }
 }
