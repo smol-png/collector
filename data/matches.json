@@ -845739,5 +845739,34 @@
   "market": "Crypto",
   "event": "e50468",
   "by": "rules"
+ },
+ "d087629e596e90e3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50221",
+  "by": "rules"
+ },
+ "12961fa6d10f9a34": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50469",
+  "by": "rules"
+ },
+ "f2c53130c3c4094c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50470",
+  "by": "rules"
  }
 }
