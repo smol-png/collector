@@ -851431,5 +851431,25 @@
   "market": "Crypto",
   "event": "e50332",
   "by": "rules"
+ },
+ "1d3a790a8bd87785": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49389",
+  "by": "rules"
+ },
+ "dcef523abd9f5ad6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50508",
+  "by": "rules"
  }
 }
