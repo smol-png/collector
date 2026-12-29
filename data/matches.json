@@ -847434,5 +847434,44 @@
   "market": "Other",
   "event": "e50574",
   "by": "rules"
+ },
+ "377d074c66d30975": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AMZN",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50332",
+  "by": "rules"
+ },
+ "9ccaf1fbc063c14d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50312",
+  "by": "rules"
+ },
+ "221177027a2642c6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50575",
+  "by": "rules"
+ },
+ "112faf790ad9e74f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50576",
+  "by": "rules"
  }
 }
