@@ -852446,5 +852446,36 @@
   "market": "Other",
   "event": "e50872",
   "by": "rules"
+ },
+ "243b836e6184146e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49901",
+  "by": "rules"
+ },
+ "b96570370985d5a5": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50873",
+  "by": "rules"
+ },
+ "070ea17a2762e22e": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50874",
+  "by": "rules"
  }
 }
