@@ -851534,5 +851534,25 @@
   "market": "Stocks",
   "event": "e50820",
   "by": "rules"
+ },
+ "7f75d9023ac945c6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49480",
+  "by": "rules"
+ },
+ "ae1ea70e80d0ab0e": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50571",
+  "by": "rules"
  }
 }
