@@ -847690,5 +847690,34 @@
   "market": "Stocks",
   "event": "e50221",
   "by": "rules"
+ },
+ "34a841e1e5f2d761": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50584",
+  "by": "rules"
+ },
+ "4f1a766846c1b374": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50585",
+  "by": "rules"
+ },
+ "9ada4b5e2cd92706": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50575",
+  "by": "rules"
  }
 }
