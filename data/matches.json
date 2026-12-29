@@ -839257,5 +839257,16 @@
   "market": "Other",
   "event": "e50061",
   "by": "rules"
+ },
+ "c065895209d1997c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": 1000.0,
+  "market": "AI",
+  "event": "e50062",
+  "by": "rules"
  }
 }
