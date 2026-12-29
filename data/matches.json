@@ -853146,5 +853146,44 @@
   "market": "Crypto",
   "event": "e50200",
   "by": "rules"
+ },
+ "cb4d7779e376fe58": {
+  "type": "analysis",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49403",
+  "by": "rules"
+ },
+ "de7d2be25dc1c09b": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50916",
+  "by": "rules"
+ },
+ "ed22f7230b87db64": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN",
+   "USDC"
+  ],
+  "usd_m": 178.0,
+  "market": "Crypto",
+  "event": "e50917",
+  "by": "rules"
+ },
+ "00e75234fcd3de07": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50918",
+  "by": "rules"
  }
 }
