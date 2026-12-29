@@ -847354,5 +847354,47 @@
   "market": "Crypto",
   "event": "e50570",
   "by": "rules"
+ },
+ "eb9d9a48ade70534": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50449",
+  "by": "rules"
+ },
+ "3d0077fdd11e285e": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50571",
+  "by": "rules"
+ },
+ "31281746a3b7f2ad": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50571",
+  "by": "rules"
+ },
+ "a45f575f961a7496": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50572",
+  "by": "rules"
  }
 }
