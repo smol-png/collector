@@ -841812,5 +841812,25 @@
   "market": "Crypto",
   "event": "e49555",
   "by": "rules"
+ },
+ "e706a59c0e37ce52": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50199",
+  "by": "rules"
+ },
+ "422b898c25f3f929": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50200",
+  "by": "rules"
  }
 }
