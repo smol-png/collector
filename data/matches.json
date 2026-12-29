@@ -848716,5 +848716,25 @@
   "market": "Prediction markets",
   "event": "e50646",
   "by": "rules"
+ },
+ "5dd43f645fccc65c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50647",
+  "by": "rules"
+ },
+ "50b1375cd113574d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50648",
+  "by": "rules"
  }
 }
