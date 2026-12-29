@@ -849861,5 +849861,25 @@
   "market": "Other",
   "event": "e50722",
   "by": "rules"
+ },
+ "b9b90e06a70cd81a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50723",
+  "by": "rules"
+ },
+ "9dc7e82964f95c05": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": 150.8,
+  "market": "Crypto",
+  "event": "e50724",
+  "by": "rules"
  }
 }
