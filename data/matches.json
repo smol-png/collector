@@ -849820,5 +849820,26 @@
   "market": "Crypto",
   "event": "e50719",
   "by": "rules"
+ },
+ "73dbed094ef3583a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50720",
+  "by": "rules"
+ },
+ "0edec5d8ab2a5c27": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50721",
+  "by": "rules"
  }
 }
