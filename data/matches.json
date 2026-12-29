@@ -840160,5 +840160,90 @@
   "market": "AI",
   "event": "e50113",
   "by": "rules"
+ },
+ "1dc9acbf9943293a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50114",
+  "by": "rules"
+ },
+ "67b017c1303c198a": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50098",
+  "by": "rules"
+ },
+ "3a179e3dbb45a759": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50098",
+  "by": "rules"
+ },
+ "371a72d9d6321d02": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50115",
+  "by": "rules"
+ },
+ "ddf50f3110a856b2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50115",
+  "by": "rules"
+ },
+ "23ee0e7c0fb597be": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": 40.0,
+  "market": "Stocks",
+  "event": "e50011",
+  "by": "rules"
+ },
+ "405dfea6aea75a4b": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": 40.0,
+  "market": "Stocks",
+  "event": "e50011",
+  "by": "rules"
+ },
+ "87afef9a2fe83270": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49260",
+  "by": "rules"
+ },
+ "ce0b5a1152e0c3c9": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49260",
+  "by": "rules"
  }
 }
