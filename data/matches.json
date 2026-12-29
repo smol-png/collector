@@ -841549,5 +841549,16 @@
   "market": "Stocks",
   "event": "e50187",
   "by": "rules"
+ },
+ "e4a524964a39bf5b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50188",
+  "by": "rules"
  }
 }
