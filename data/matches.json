@@ -841098,5 +841098,17 @@
   "market": "Macro",
   "event": "e50163",
   "by": "rules"
+ },
+ "5d0c8eada08097d0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE",
+   "ETH"
+  ],
+  "usd_m": 477.0,
+  "market": "Crypto",
+  "event": "e50031",
+  "by": "rules"
  }
 }
