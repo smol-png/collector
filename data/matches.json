@@ -845266,5 +845266,34 @@
   "market": "Stocks",
   "event": "e50221",
   "by": "rules"
+ },
+ "214535d23cbf4552": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50432",
+  "by": "rules"
+ },
+ "4d60a6939fafc652": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50433",
+  "by": "rules"
+ },
+ "64fd38e95bdeadd4": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 700.0,
+  "market": "Crypto",
+  "event": "e50200",
+  "by": "rules"
  }
 }
