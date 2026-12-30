@@ -867420,5 +867420,34 @@
   "market": "Stocks",
   "event": "e50332",
   "by": "rules"
+ },
+ "dbdfd58c20866e27": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51722",
+  "by": "rules"
+ },
+ "83ee8e37028df3ad": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51723",
+  "by": "rules"
+ },
+ "c2cfcf2faddc48d8": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51724",
+  "by": "rules"
  }
 }
