@@ -865154,5 +865154,25 @@
   "market": "Other",
   "event": "e51587",
   "by": "rules"
+ },
+ "5dc3e6982dde6471": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51588",
+  "by": "rules"
+ },
+ "71bb11789eafce78": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50571",
+  "by": "rules"
  }
 }
