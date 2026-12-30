@@ -859502,5 +859502,17 @@
   "market": "Other",
   "event": "e51291",
   "by": "rules"
+ },
+ "54b911068e21211e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "COIN"
+  ],
+  "usd_m": 1000.0,
+  "market": "Crypto",
+  "event": "e51089",
+  "by": "rules"
  }
 }
