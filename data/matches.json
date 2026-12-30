@@ -865692,5 +865692,34 @@
   "market": "Crypto",
   "event": "e51617",
   "by": "rules"
+ },
+ "21db44566d76ae3d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50985",
+  "by": "rules"
+ },
+ "11966e1192ba89b4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51618",
+  "by": "rules"
+ },
+ "04b63bc9306331ba": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51619",
+  "by": "rules"
  }
 }
