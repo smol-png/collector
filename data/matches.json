@@ -857136,5 +857136,17 @@
   "market": "Stocks",
   "event": "e51124",
   "by": "rules"
+ },
+ "0e22594a80e1278f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "AAPL",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51147",
+  "by": "rules"
  }
 }
