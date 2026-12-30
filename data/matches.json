@@ -857411,5 +857411,36 @@
   "market": "Other",
   "event": "e51159",
   "by": "rules"
+ },
+ "ac039c0c9eb6dcbd": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51160",
+  "by": "rules"
+ },
+ "5e21e44ce8aba10d": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "DOGE",
+   "ETH",
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50980",
+  "by": "rules"
+ },
+ "e98ca120ac47026c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51148",
+  "by": "rules"
  }
 }
