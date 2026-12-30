@@ -856147,5 +856147,25 @@
   "market": "Crypto",
   "event": "e51089",
   "by": "rules"
+ },
+ "0c8ecc52f30293eb": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 15700.0,
+  "market": "AI",
+  "event": "e51017",
+  "by": "rules"
+ },
+ "1df32c71f9d3ee76": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 7.9,
+  "market": "Crypto",
+  "event": "e51090",
+  "by": "rules"
  }
 }
