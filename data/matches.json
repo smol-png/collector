@@ -862222,5 +862222,26 @@
   "market": "AI",
   "event": "e50534",
   "by": "rules"
+ },
+ "476996f0ab4fcc96": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN",
+   "SOL"
+  ],
+  "usd_m": 87.5,
+  "market": "Crypto",
+  "event": "e51027",
+  "by": "rules"
+ },
+ "686143d6849c8a9b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51458",
+  "by": "rules"
  }
 }
