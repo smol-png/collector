@@ -857469,5 +857469,16 @@
   "market": "Stocks",
   "event": "e51163",
   "by": "rules"
+ },
+ "1f3b85cc33096fde": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51164",
+  "by": "rules"
  }
 }
