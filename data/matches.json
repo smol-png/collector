@@ -855935,5 +855935,17 @@
   "market": "Other",
   "event": "e51073",
   "by": "rules"
+ },
+ "706fda363c115a03": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC",
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51074",
+  "by": "rules"
  }
 }
