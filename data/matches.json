@@ -867606,5 +867606,34 @@
   "market": "Other",
   "event": "e51733",
   "by": "rules"
+ },
+ "798f354c59e1f5ca": {
+  "type": "analysis",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51734",
+  "by": "rules"
+ },
+ "075f75d61ccfc271": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e51735",
+  "by": "rules"
+ },
+ "6a3dbef0a4ec9153": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50264",
+  "by": "rules"
  }
 }
