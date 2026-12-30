@@ -862719,5 +862719,34 @@
   "market": "AI",
   "event": "e51475",
   "by": "rules"
+ },
+ "7624211f2a125fec": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51304",
+  "by": "rules"
+ },
+ "faa3fc5d02e0c0a9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51475",
+  "by": "rules"
+ },
+ "d714e4aecebb1ef9": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50831",
+  "by": "rules"
  }
 }
