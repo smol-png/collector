@@ -861723,5 +861723,43 @@
   "market": "Other",
   "event": "e51385",
   "by": "rules"
+ },
+ "695b68deb1737ae8": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e51432",
+  "by": "rules"
+ },
+ "ecb97eb763536053": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51433",
+  "by": "rules"
+ },
+ "d44d2c35523335a7": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51434",
+  "by": "rules"
+ },
+ "69d971eeb0d02a42": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50508",
+  "by": "rules"
  }
 }
