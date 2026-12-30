@@ -854095,5 +854095,29 @@
   "market": "Other",
   "event": "e50979",
   "by": "rules"
+ },
+ "12d92040028c65f1": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "DOGE",
+   "ETH",
+   "SOL"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50980",
+  "by": "rules"
+ },
+ "f398405a11c1fb9a": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e50981",
+  "by": "rules"
  }
 }
