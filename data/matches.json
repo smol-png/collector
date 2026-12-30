@@ -859759,5 +859759,34 @@
   "market": "Other",
   "event": "e51313",
   "by": "rules"
+ },
+ "66bdc9dcacd09dcf": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51296",
+  "by": "rules"
+ },
+ "307a1f9c3e21b89a": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49991",
+  "by": "rules"
+ },
+ "8438b8a06001dddb": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BNB"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51314",
+  "by": "rules"
  }
 }
