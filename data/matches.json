@@ -855510,5 +855510,27 @@
   "market": "AI",
   "event": "e51043",
   "by": "rules"
+ },
+ "9a87bf7231a63545": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51044",
+  "by": "rules"
+ },
+ "5f1f8916a4e26863": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51045",
+  "by": "rules"
  }
 }
