@@ -865237,5 +865237,35 @@
   "market": "Other",
   "event": "e51013",
   "by": "rules"
+ },
+ "d2749efbdc40fc19": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": 500.0,
+  "market": "Other",
+  "event": "e51529",
+  "by": "rules"
+ },
+ "f69a782960c9edb4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51555",
+  "by": "rules"
+ },
+ "92a173c88f026b89": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51594",
+  "by": "rules"
  }
 }
