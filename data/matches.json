@@ -855153,5 +855153,36 @@
   "market": "AI",
   "event": "e49764",
   "by": "rules"
+ },
+ "26013e42aa1803ec": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51005",
+  "by": "rules"
+ },
+ "cf51cd3f46418435": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51026",
+  "by": "rules"
+ },
+ "ef4538400e8035d4": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "AMZN"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51026",
+  "by": "rules"
  }
 }
