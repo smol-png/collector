@@ -859171,5 +859171,34 @@
   "market": "AI",
   "event": "e51269",
   "by": "rules"
+ },
+ "2b35884ac2627a1b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51206",
+  "by": "rules"
+ },
+ "830d8b87f209db67": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51219",
+  "by": "rules"
+ },
+ "531bcac23854f096": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51270",
+  "by": "rules"
  }
 }
