@@ -854200,5 +854200,34 @@
   "market": "AI",
   "event": "e50985",
   "by": "rules"
+ },
+ "2f3c1da126a93d62": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50885",
+  "by": "rules"
+ },
+ "f23fe761567f846e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50986",
+  "by": "rules"
+ },
+ "93b236c98b132cc9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50987",
+  "by": "rules"
  }
 }
