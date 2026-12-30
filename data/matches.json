@@ -866760,5 +866760,25 @@
   "market": "Macro",
   "event": "e51680",
   "by": "rules"
+ },
+ "6d97197cbfa9126f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51681",
+  "by": "rules"
+ },
+ "a78a349991e682fb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": 75.0,
+  "market": "Crypto",
+  "event": "e51682",
+  "by": "rules"
  }
 }
