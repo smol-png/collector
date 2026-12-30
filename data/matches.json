@@ -861362,5 +861362,34 @@
   "market": "Other",
   "event": "e51411",
   "by": "rules"
+ },
+ "cdd4d2e056bcf16c": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51412",
+  "by": "rules"
+ },
+ "0f9d4ef0f25b4b1d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50600",
+  "by": "rules"
+ },
+ "0026df6502ee7311": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51043",
+  "by": "rules"
  }
 }
