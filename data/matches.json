@@ -859314,5 +859314,17 @@
   "market": "Stocks",
   "event": "e51277",
   "by": "rules"
+ },
+ "b9617a4804e3b5bc": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN",
+   "SOL"
+  ],
+  "usd_m": 87.5,
+  "market": "Crypto",
+  "event": "e50917",
+  "by": "rules"
  }
 }
