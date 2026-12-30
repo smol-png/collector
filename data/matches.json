@@ -858215,5 +858215,43 @@
   "market": "Crypto",
   "event": "e50980",
   "by": "rules"
+ },
+ "1d4807fce90778e8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51205",
+  "by": "rules"
+ },
+ "7ee67fef035b26be": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 5700.0,
+  "market": "Other",
+  "event": "e51206",
+  "by": "rules"
+ },
+ "772e1f34bd3f9f79": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51207",
+  "by": "rules"
+ },
+ "8fe4ec1be29440df": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51208",
+  "by": "rules"
  }
 }
