@@ -864064,5 +864064,52 @@
   "market": "Crypto",
   "event": "e51446",
   "by": "rules"
+ },
+ "d4108e1b0afe7d2e": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50508",
+  "by": "rules"
+ },
+ "b3cc780a6989186d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51539",
+  "by": "rules"
+ },
+ "160cf3981ebd9781": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": 60.0,
+  "market": "Other",
+  "event": "e51389",
+  "by": "rules"
+ },
+ "9299c583fca7c44f": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50141",
+  "by": "rules"
+ },
+ "b88d486998f4c20b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49503",
+  "by": "rules"
  }
 }
