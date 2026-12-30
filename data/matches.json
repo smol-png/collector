@@ -866608,5 +866608,25 @@
   "market": "Stocks",
   "event": "e49671",
   "by": "rules"
+ },
+ "4ea58c7c022ce39c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51671",
+  "by": "rules"
+ },
+ "b6391861dd413632": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50959",
+  "by": "rules"
  }
 }
