@@ -856718,5 +856718,16 @@
   "market": "Stocks",
   "event": "e51120",
   "by": "rules"
+ },
+ "0d0cdb3a9a5cd3dc": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": 25.9,
+  "market": "Crypto",
+  "event": "e51121",
+  "by": "rules"
  }
 }
