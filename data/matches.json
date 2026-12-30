@@ -860549,5 +860549,44 @@
   "market": "Crypto",
   "event": "e51148",
   "by": "rules"
+ },
+ "3b71564652fc966a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51356",
+  "by": "rules"
+ },
+ "0fad8d4e9956d31f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 7000.0,
+  "market": "Other",
+  "event": "e51357",
+  "by": "rules"
+ },
+ "2ae8a9e268120c02": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "AAVE",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51358",
+  "by": "rules"
+ },
+ "36f2631f3d955625": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49539",
+  "by": "rules"
  }
 }
