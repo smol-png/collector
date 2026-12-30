@@ -856792,5 +856792,26 @@
   "market": "Other",
   "event": "e51125",
   "by": "rules"
+ },
+ "be2fd797f7016f2d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e51116",
+  "by": "rules"
+ },
+ "9893cabcc20a5ad5": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51126",
+  "by": "rules"
  }
 }
