@@ -861619,5 +861619,25 @@
   "market": "Other",
   "event": "e49492",
   "by": "rules"
+ },
+ "582aefecce48ff21": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": 3200.0,
+  "market": "AI",
+  "event": "e51383",
+  "by": "rules"
+ },
+ "9c26f4ab3ca4f5ae": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51427",
+  "by": "rules"
  }
 }
