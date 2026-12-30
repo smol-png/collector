@@ -864268,5 +864268,36 @@
   "market": "Crypto",
   "event": "e51549",
   "by": "rules"
+ },
+ "f8f37c2a369a37b0": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50912",
+  "by": "rules"
+ },
+ "b4c9353d7b355eb0": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51550",
+  "by": "rules"
+ },
+ "603d37d44f602068": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51551",
+  "by": "rules"
  }
 }
