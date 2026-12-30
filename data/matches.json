@@ -858372,5 +858372,25 @@
   "market": "Crypto",
   "event": "e50261",
   "by": "rules"
+ },
+ "fe4145bab84b27f1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51220",
+  "by": "rules"
+ },
+ "e72c8a0d27307a99": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51221",
+  "by": "rules"
  }
 }
