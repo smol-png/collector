@@ -863165,5 +863165,43 @@
   "market": "Crypto",
   "event": "e51496",
   "by": "rules"
+ },
+ "fe99f601a9c32c14": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51497",
+  "by": "rules"
+ },
+ "e62f1a7e0a567b6c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49696",
+  "by": "rules"
+ },
+ "47c267f891a2e1e6": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51498",
+  "by": "rules"
+ },
+ "4b5cf0374bf9b7a6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51499",
+  "by": "rules"
  }
 }
