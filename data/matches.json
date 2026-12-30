@@ -863232,5 +863232,65 @@
   "market": "Other",
   "event": "e51316",
   "by": "rules"
+ },
+ "182eeee23e9549dc": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51502",
+  "by": "rules"
+ },
+ "ae4bcee8c4e708e3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51503",
+  "by": "rules"
+ },
+ "1876379423b19c3c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51504",
+  "by": "rules"
+ },
+ "06fa1efbb8d557e9": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50508",
+  "by": "rules"
+ },
+ "d7e10094ac7ab821": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51505",
+  "by": "rules"
+ },
+ "8a3a123bd2141e31": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51077",
+  "by": "rules"
  }
 }
