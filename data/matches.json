@@ -865840,5 +865840,23 @@
   "market": "Macro",
   "event": "e51621",
   "by": "rules"
+ },
+ "fe8eb63c658ae1d6": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51060",
+  "by": "rules"
+ },
+ "caf9c1eb716f23ac": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50347",
+  "by": "rules"
  }
 }
