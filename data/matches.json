@@ -864620,5 +864620,43 @@
   "market": "Stocks",
   "event": "e50571",
   "by": "rules"
+ },
+ "8d45404d2099bbb7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50347",
+  "by": "rules"
+ },
+ "13ce2de4eb747eac": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51552",
+  "by": "rules"
+ },
+ "17e1ce0ad33e6f93": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51561",
+  "by": "rules"
+ },
+ "1edd9b7945299d83": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50663",
+  "by": "rules"
  }
 }
