@@ -855184,5 +855184,17 @@
   "market": "Stocks",
   "event": "e51026",
   "by": "rules"
+ },
+ "2ce3592903a4a5ad": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "COIN",
+   "SOL"
+  ],
+  "usd_m": 87.5,
+  "market": "Crypto",
+  "event": "e51027",
+  "by": "rules"
  }
 }
