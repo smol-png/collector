@@ -855342,5 +855342,34 @@
   "market": "Other",
   "event": "e49893",
   "by": "rules"
+ },
+ "a03f56cf4d1af1e5": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": 87.5,
+  "market": "Crypto",
+  "event": "e51027",
+  "by": "rules"
+ },
+ "4cc0a95a6a2fef78": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51033",
+  "by": "rules"
+ },
+ "5a940b301fe3830e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51018",
+  "by": "rules"
  }
 }
