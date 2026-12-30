@@ -861057,5 +861057,27 @@
   "market": "Crypto",
   "event": "e51393",
   "by": "rules"
+ },
+ "f6a605f0a8361bf8": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50532",
+  "by": "rules"
+ },
+ "7dccb6176fd5b505": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": 83.7,
+  "market": "Crypto",
+  "event": "e51358",
+  "by": "rules"
  }
 }
