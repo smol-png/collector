@@ -857774,5 +857774,70 @@
   "market": "Other",
   "event": "e51175",
   "by": "rules"
+ },
+ "e896c4a19945e2f7": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49327",
+  "by": "rules"
+ },
+ "19e4593681a6a221": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "AAPL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51170",
+  "by": "rules"
+ },
+ "a9fddf951d77e026": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49325",
+  "by": "rules"
+ },
+ "b51e0b8fcad2d668": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49325",
+  "by": "rules"
+ },
+ "322466a53a8d4e7d": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51176",
+  "by": "rules"
+ },
+ "afa5389c43f64da3": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51176",
+  "by": "rules"
+ },
+ "1c1ce953af9b3019": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e51177",
+  "by": "rules"
  }
 }
