@@ -867469,5 +867469,34 @@
   "market": "AI",
   "event": "e51373",
   "by": "rules"
+ },
+ "f652d6bf19aaf998": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50991",
+  "by": "rules"
+ },
+ "58303fe1949c0504": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51726",
+  "by": "rules"
+ },
+ "098eabfb611c75d0": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51727",
+  "by": "rules"
  }
 }
