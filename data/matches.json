@@ -873771,5 +873771,34 @@
   "market": "Other",
   "event": "e52086",
   "by": "rules"
+ },
+ "d754109654ef2603": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52087",
+  "by": "rules"
+ },
+ "849b25b703ff5ea3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 643.0,
+  "market": "Crypto",
+  "event": "e52088",
+  "by": "rules"
+ },
+ "4b88bb73aed225bb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52089",
+  "by": "rules"
  }
 }
