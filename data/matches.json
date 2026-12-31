@@ -874893,5 +874893,36 @@
   "market": "Other",
   "event": "e51902",
   "by": "rules"
+ },
+ "5ef1dd5a6ebf34a4": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": 1000.0,
+  "market": "AI",
+  "event": "e52156",
+  "by": "rules"
+ },
+ "9dc91e112e2affdf": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52157",
+  "by": "rules"
+ },
+ "2dfee865afd65653": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52158",
+  "by": "rules"
  }
 }
