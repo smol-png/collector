@@ -877911,5 +877911,32 @@
   "market": "Macro",
   "event": "e52318",
   "by": "rules"
+ },
+ "f0fcdef832294f9b": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e52319",
+  "by": "rules"
+ },
+ "db27a2bfa8469d72": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e50649",
+  "by": "rules"
+ },
+ "26304316b7c20dcb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52320",
+  "by": "rules"
  }
 }
