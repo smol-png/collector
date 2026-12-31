@@ -869569,5 +869569,26 @@
   "market": "Other",
   "event": "e51858",
   "by": "rules"
+ },
+ "f1cc606e448fb3d0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51860",
+  "by": "rules"
+ },
+ "f43e65c1f49f17ac": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51616",
+  "by": "rules"
  }
 }
