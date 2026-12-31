@@ -878192,5 +878192,36 @@
   "market": "Other",
   "event": "e52334",
   "by": "rules"
+ },
+ "9dd9e2459e7ba522": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52335",
+  "by": "rules"
+ },
+ "1de16f94c1dfa6b7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52336",
+  "by": "rules"
+ },
+ "e37872573d21f313": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC",
+   "SOL",
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52337",
+  "by": "rules"
  }
 }
