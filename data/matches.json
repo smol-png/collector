@@ -870913,5 +870913,27 @@
   "market": "Other",
   "event": "e51893",
   "by": "rules"
+ },
+ "261d8fd62af4f5f8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51847",
+  "by": "rules"
+ },
+ "b660c93823e77f7c": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "AAVE",
+   "ETH",
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51921",
+  "by": "rules"
  }
 }
