@@ -871725,5 +871725,34 @@
   "market": "Crypto",
   "event": "e51968",
   "by": "rules"
+ },
+ "d181c6a88f7a0f5c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49089",
+  "by": "rules"
+ },
+ "b417a6eb015c4868": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51974",
+  "by": "rules"
+ },
+ "eec944c0437f1834": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51975",
+  "by": "rules"
  }
 }
