@@ -873881,5 +873881,16 @@
   "market": "Stocks",
   "event": "e51705",
   "by": "rules"
+ },
+ "7631b7ca992de2e7": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e51138",
+  "by": "rules"
  }
 }
