@@ -874601,5 +874601,43 @@
   "market": "Crypto",
   "event": "e52142",
   "by": "rules"
+ },
+ "1fa95000fa9f51a1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52143",
+  "by": "rules"
+ },
+ "77a85de6b6d49f38": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51582",
+  "by": "rules"
+ },
+ "785e9e96c828d8c4": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e49852",
+  "by": "rules"
+ },
+ "aca17516c47e916d": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 53.0,
+  "market": "Crypto",
+  "event": "e52007",
+  "by": "rules"
  }
 }
