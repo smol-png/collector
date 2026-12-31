@@ -874953,5 +874953,123 @@
   "market": "Other",
   "event": "e52160",
   "by": "rules"
+ },
+ "cb5897b87650c824": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51910",
+  "by": "rules"
+ },
+ "f679541c9c899708": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51910",
+  "by": "rules"
+ },
+ "54ca27696be3ab2c": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51910",
+  "by": "rules"
+ },
+ "a8ba7aaff93b1cbe": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [
+   "COIN"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51910",
+  "by": "rules"
+ },
+ "46a1e3bd0d4ccf4e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51902",
+  "by": "rules"
+ },
+ "21f92f600dc048e0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52161",
+  "by": "rules"
+ },
+ "e616ea9501ac9734": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52162",
+  "by": "rules"
+ },
+ "a74cb27066c119a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52162",
+  "by": "rules"
+ },
+ "630a5c52845c65f1": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52163",
+  "by": "rules"
+ },
+ "f9b8c9265433abb3": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52163",
+  "by": "rules"
+ },
+ "5c6629ae24146233": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52044",
+  "by": "rules"
+ },
+ "f00f4ce3e96e785a": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.01,
+  "market": "Crypto",
+  "event": "e52164",
+  "by": "rules"
  }
 }
