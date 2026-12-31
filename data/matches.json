@@ -869718,5 +869718,34 @@
   "market": "Other",
   "event": "e51865",
   "by": "rules"
+ },
+ "7703ef5f5c1fe991": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51749",
+  "by": "rules"
+ },
+ "93608c7d55982e25": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51866",
+  "by": "rules"
+ },
+ "7d0b1e3b463ad4a7": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51867",
+  "by": "rules"
  }
 }
