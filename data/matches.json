@@ -869590,5 +869590,43 @@
   "market": "Stocks",
   "event": "e51616",
   "by": "rules"
+ },
+ "db86a31c68f89f14": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e50743",
+  "by": "rules"
+ },
+ "6a433d42eea4f6c4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e49769",
+  "by": "rules"
+ },
+ "6fb1017475dbec05": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e51728",
+  "by": "rules"
+ },
+ "e5ddb65c22835b3c": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e51766",
+  "by": "rules"
  }
 }
