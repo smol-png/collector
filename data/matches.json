@@ -877185,5 +877185,32 @@
   "market": "Other",
   "event": "e51895",
   "by": "rules"
+ },
+ "cd95188ddeba3b67": {
+  "type": "explainer",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52283",
+  "by": "rules"
+ },
+ "f7b947b681a51d92": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 475.0,
+  "market": "Crypto",
+  "event": "e52284",
+  "by": "rules"
+ },
+ "9c618b39d9cccc68": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e52285",
+  "by": "rules"
  }
 }
