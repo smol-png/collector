@@ -869846,5 +869846,72 @@
   "market": "Other",
   "event": "e51872",
   "by": "rules"
+ },
+ "3e2e09b99c472d4d": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51693",
+  "by": "rules"
+ },
+ "a13b913ed582959a": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "MSFT"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51693",
+  "by": "rules"
+ },
+ "bb84bf3770e8ad32": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 5.9,
+  "market": "Stocks",
+  "event": "e51873",
+  "by": "rules"
+ },
+ "9d0350bc45fde3e5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51869",
+  "by": "rules"
+ },
+ "aea4ed930083bbab": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51064",
+  "by": "rules"
+ },
+ "1492e26ffa6365a1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51064",
+  "by": "rules"
+ },
+ "421b6fa02202e9d6": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e51874",
+  "by": "rules"
  }
 }
