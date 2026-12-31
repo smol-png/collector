@@ -880044,5 +880044,92 @@
   "market": "Other",
   "event": "e52411",
   "by": "rules"
+ },
+ "f33808211f83b793": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52434",
+  "by": "rules"
+ },
+ "0dc5a4d50d4d61e7": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52434",
+  "by": "rules"
+ },
+ "7d0852ab4cc59009": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 0.03,
+  "market": "Stocks",
+  "event": "e52435",
+  "by": "rules"
+ },
+ "699b8d3e3935f609": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e52436",
+  "by": "rules"
+ },
+ "782794be499181c6": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Prediction markets",
+  "event": "e52436",
+  "by": "rules"
+ },
+ "20b8a380ee8b4039": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52437",
+  "by": "rules"
+ },
+ "c8ecbd256132f645": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52437",
+  "by": "rules"
+ },
+ "4448f8a78852c4bb": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52438",
+  "by": "rules"
+ },
+ "48360c7b36329adb": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52439",
+  "by": "rules"
  }
 }
