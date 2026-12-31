@@ -878346,5 +878346,43 @@
   "market": "Other",
   "event": "e52342",
   "by": "rules"
+ },
+ "8d2e0fbe3ed176df": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": 500.0,
+  "market": "Crypto",
+  "event": "e52065",
+  "by": "rules"
+ },
+ "6e205ae0a7ffc16b": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e49637",
+  "by": "rules"
+ },
+ "30782521fe50c4a6": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": 7.5,
+  "market": "Stocks",
+  "event": "e52343",
+  "by": "rules"
+ },
+ "10743e0d27e0fdb9": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51695",
+  "by": "rules"
  }
 }
