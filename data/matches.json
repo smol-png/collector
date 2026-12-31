@@ -878883,5 +878883,34 @@
   "market": "Other",
   "event": "e52369",
   "by": "rules"
+ },
+ "06cbd5c27cad6835": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52370",
+  "by": "rules"
+ },
+ "ee89db93c8869858": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52371",
+  "by": "rules"
+ },
+ "0d63f14ba0d3e29d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52372",
+  "by": "rules"
  }
 }
