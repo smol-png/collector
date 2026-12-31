@@ -877355,5 +877355,43 @@
   "market": "Prediction markets",
   "event": "e49769",
   "by": "rules"
+ },
+ "b1b0fe927cfaf87b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52291",
+  "by": "rules"
+ },
+ "962a7554d41be28f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52206",
+  "by": "rules"
+ },
+ "0709dadaae78b1a5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52292",
+  "by": "rules"
+ },
+ "092a3a9ba93b7208": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e52293",
+  "by": "rules"
  }
 }
