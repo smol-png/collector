@@ -869095,5 +869095,82 @@
   "market": "AI",
   "event": "e51833",
   "by": "rules"
+ },
+ "84825113ded549e4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 1.24,
+  "market": "Stocks",
+  "event": "e51834",
+  "by": "rules"
+ },
+ "8e808c2f8ca6a7e5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 0.01,
+  "market": "Stocks",
+  "event": "e51835",
+  "by": "rules"
+ },
+ "ad3a0e7231f2bf2e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": 1.06,
+  "market": "Stocks",
+  "event": "e50008",
+  "by": "rules"
+ },
+ "c9b85c6195dc3e46": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e51836",
+  "by": "rules"
+ },
+ "b75d12f437302529": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51837",
+  "by": "rules"
+ },
+ "79a17460688cea37": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 25.5,
+  "market": "Stocks",
+  "event": "e51838",
+  "by": "rules"
+ },
+ "8cd26ac7436ff3e3": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51839",
+  "by": "rules"
+ },
+ "82a88eeee792dea7": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51616",
+  "by": "rules"
  }
 }
