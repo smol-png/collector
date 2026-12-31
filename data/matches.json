@@ -881702,5 +881702,34 @@
   "market": "Other",
   "event": "e52481",
   "by": "rules"
+ },
+ "4d3ddd63b61feab9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52033",
+  "by": "rules"
+ },
+ "be01b615ab36964f": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52530",
+  "by": "rules"
+ },
+ "bb718c3dd2b0c83f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52481",
+  "by": "rules"
  }
 }
