@@ -870782,5 +870782,26 @@
   "market": "Other",
   "event": "e51914",
   "by": "rules"
+ },
+ "07e4919052563e82": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51893",
+  "by": "rules"
+ },
+ "631a0b8bc26b4cb3": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC",
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51044",
+  "by": "rules"
  }
 }
