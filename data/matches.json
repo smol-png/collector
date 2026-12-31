@@ -874581,5 +874581,25 @@
   "market": "Other",
   "event": "e51995",
   "by": "rules"
+ },
+ "5450975e6613e912": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52141",
+  "by": "rules"
+ },
+ "878cf15d1fc89ca7": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52142",
+  "by": "rules"
  }
 }
