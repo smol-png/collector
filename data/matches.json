@@ -877073,5 +877073,25 @@
   "market": "Crypto",
   "event": "e51172",
   "by": "rules"
+ },
+ "daac97bf4dffb7b4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": 620.0,
+  "market": "Other",
+  "event": "e52275",
+  "by": "rules"
+ },
+ "406a5e0b9dcb1397": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e51766",
+  "by": "rules"
  }
 }
