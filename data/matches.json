@@ -877947,5 +877947,25 @@
   "market": "Other",
   "event": "e50649",
   "by": "rules"
+ },
+ "c52dbbd52a30cabd": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52321",
+  "by": "rules"
+ },
+ "8d11bbd829202689": {
+  "type": "news",
+  "category": "Hacks & security",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52322",
+  "by": "rules"
  }
 }
