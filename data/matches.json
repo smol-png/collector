@@ -875332,5 +875332,27 @@
   "market": "Crypto",
   "event": "e52155",
   "by": "rules"
+ },
+ "0e225ae201dad499": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52179",
+  "by": "rules"
+ },
+ "5f96121cbd487fa8": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e52180",
+  "by": "rules"
  }
 }
