@@ -869363,5 +869363,47 @@
   "market": "Other",
   "event": "e50791",
   "by": "rules"
+ },
+ "15b870d7937409e2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51848",
+  "by": "rules"
+ },
+ "6b8823f923ae6d8b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51849",
+  "by": "rules"
+ },
+ "5f05a109b47a1320": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51616",
+  "by": "rules"
+ },
+ "274670d053bf93c8": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [
+   "GOOGL",
+   "META"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e51616",
+  "by": "rules"
  }
 }
