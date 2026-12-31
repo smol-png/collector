@@ -871291,5 +871291,61 @@
   "market": "Crypto",
   "event": "e51921",
   "by": "rules"
+ },
+ "8c08439f27e46777": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "META"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e50912",
+  "by": "rules"
+ },
+ "f3b74fa2d31756e6": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e51621",
+  "by": "rules"
+ },
+ "35b26817cf104ef0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51914",
+  "by": "rules"
+ },
+ "7afea79fe0b5d251": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51893",
+  "by": "rules"
+ },
+ "954bacea6b9b3a46": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e51944",
+  "by": "rules"
+ },
+ "2cf3731bc1a47e7f": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e51945",
+  "by": "rules"
  }
 }
