@@ -878668,5 +878668,43 @@
   "market": "Prediction markets",
   "event": "e49769",
   "by": "rules"
+ },
+ "cacd8586a58ea09f": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52157",
+  "by": "rules"
+ },
+ "3138922c57827909": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52360",
+  "by": "rules"
+ },
+ "d19b55bdd211621f": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e48091",
+  "by": "rules"
+ },
+ "7c6691c7d0aaed9c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52361",
+  "by": "rules"
  }
 }
