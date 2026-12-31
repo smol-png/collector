@@ -874657,5 +874657,43 @@
   "market": "AI",
   "event": "e52145",
   "by": "rules"
+ },
+ "cbacdca15b95038d": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e52146",
+  "by": "rules"
+ },
+ "01d418004b9d7df5": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52147",
+  "by": "rules"
+ },
+ "baf3edee7c1a73c8": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52148",
+  "by": "rules"
+ },
+ "14bc287ffdfbfe80": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52149",
+  "by": "rules"
  }
 }
