@@ -873605,5 +873605,23 @@
   "market": "Stocks",
   "event": "e52073",
   "by": "rules"
+ },
+ "7411bab52fdcf366": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e50332",
+  "by": "rules"
+ },
+ "4c11734eb3ebcb0c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51446",
+  "by": "rules"
  }
 }
