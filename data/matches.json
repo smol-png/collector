@@ -880412,5 +880412,25 @@
   "market": "Other",
   "event": "e52371",
   "by": "rules"
+ },
+ "daf47020e7917cf9": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52456",
+  "by": "rules"
+ },
+ "ea08a09703db9f0a": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "ZEC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e51713",
+  "by": "rules"
  }
 }
