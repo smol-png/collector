@@ -883785,5 +883785,16 @@
   "market": "Stocks",
   "event": "e52666",
   "by": "rules"
+ },
+ "2278c3517f479f6d": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": 18000.0,
+  "market": "Crypto",
+  "event": "e52667",
+  "by": "rules"
  }
 }
