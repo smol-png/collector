@@ -886663,5 +886663,25 @@
   "market": "Crypto",
   "event": "e52881",
   "by": "rules"
+ },
+ "49a158a3a876c85e": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52157",
+  "by": "rules"
+ },
+ "e42da38384a68228": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52882",
+  "by": "rules"
  }
 }
