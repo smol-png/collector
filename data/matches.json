@@ -885729,5 +885729,25 @@
   "market": "Other",
   "event": "e52749",
   "by": "rules"
+ },
+ "03ca9ecbdc5edd76": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52812",
+  "by": "rules"
+ },
+ "b18a01c97c2da772": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "HYPE"
+  ],
+  "usd_m": 4.4,
+  "market": "Crypto",
+  "event": "e52813",
+  "by": "rules"
  }
 }
