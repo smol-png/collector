@@ -885798,5 +885798,43 @@
   "market": "Other",
   "event": "e52816",
   "by": "rules"
+ },
+ "bed0f10d28708694": {
+  "type": "live",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52580",
+  "by": "rules"
+ },
+ "48d969f5441887f8": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52817",
+  "by": "rules"
+ },
+ "2fcd6bcfd36bf8bc": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52738",
+  "by": "rules"
+ },
+ "cd96793561b76ca3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "USDC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52818",
+  "by": "rules"
  }
 }
