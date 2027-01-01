@@ -887040,5 +887040,43 @@
   "market": "Crypto",
   "event": "e50280",
   "by": "rules"
+ },
+ "f71397c26dbc3da0": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52906",
+  "by": "rules"
+ },
+ "4137a04607164ddc": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52778",
+  "by": "rules"
+ },
+ "cd520319656b1124": {
+  "type": "news",
+  "category": "Macro & rates",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Macro",
+  "event": "e52907",
+  "by": "rules"
+ },
+ "6172d3f0ac34c6bb": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e52777",
+  "by": "rules"
  }
 }
