@@ -887966,5 +887966,27 @@
   "market": "Other",
   "event": "e52967",
   "by": "rules"
+ },
+ "2049f89d2458ae97": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52968",
+  "by": "rules"
+ },
+ "9c19fa4d9ad26644": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "BTC",
+   "ETH",
+   "SOL"
+  ],
+  "usd_m": 0.05,
+  "market": "Crypto",
+  "event": "e48091",
+  "by": "rules"
  }
 }
