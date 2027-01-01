@@ -888307,5 +888307,34 @@
   "market": "Other",
   "event": "e52991",
   "by": "rules"
+ },
+ "e344e7a1f1349e9f": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "GOOGL"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52759",
+  "by": "rules"
+ },
+ "0fff5f8825446712": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52992",
+  "by": "rules"
+ },
+ "d7563ef80f55e7e4": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52993",
+  "by": "rules"
  }
 }
