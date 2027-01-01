@@ -886352,5 +886352,81 @@
   "market": "Other",
   "event": "e52856",
   "by": "rules"
+ },
+ "454c873eb4b31235": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e52857",
+  "by": "rules"
+ },
+ "2d4eabc013aea4ef": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52277",
+  "by": "rules"
+ },
+ "57d06b8955d31161": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52700",
+  "by": "rules"
+ },
+ "81a1721a712b6e66": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52858",
+  "by": "rules"
+ },
+ "ca40626c4aeedce3": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52859",
+  "by": "rules"
+ },
+ "c3833a93651d6893": {
+  "type": "news",
+  "category": "Courts & lawsuits",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52860",
+  "by": "rules"
+ },
+ "df4ab29734d93aef": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52861",
+  "by": "rules"
+ },
+ "3757804607a7a0db": {
+  "type": "news",
+  "category": "Regulation & enforcement",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52862",
+  "by": "rules"
  }
 }
