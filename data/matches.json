@@ -884743,5 +884743,32 @@
   "market": "Stocks",
   "event": "e52732",
   "by": "rules"
+ },
+ "110760fa74651d10": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52733",
+  "by": "rules"
+ },
+ "3012fdc0028fa3c9": {
+  "type": "news",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52734",
+  "by": "rules"
+ },
+ "69654f00e9490ca0": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52624",
+  "by": "rules"
  }
 }
