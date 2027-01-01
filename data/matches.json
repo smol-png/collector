@@ -886975,5 +886975,34 @@
   "market": "Other",
   "event": "e52900",
   "by": "rules"
+ },
+ "0616ddfd40377dd2": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52901",
+  "by": "rules"
+ },
+ "2723acde9880a3d4": {
+  "type": "analysis",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52902",
+  "by": "rules"
+ },
+ "5071d10fa0a8ef8d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "DOGE"
+  ],
+  "usd_m": 50000.0,
+  "market": "Crypto",
+  "event": "e52903",
+  "by": "rules"
  }
 }
