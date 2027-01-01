@@ -887381,5 +887381,25 @@
   "market": "AI",
   "event": "e52929",
   "by": "rules"
+ },
+ "7da2e0ad46ab160d": {
+  "type": "analysis",
+  "category": "AI",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e52930",
+  "by": "rules"
+ },
+ "3825b3d63e965b51": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "LINK"
+  ],
+  "usd_m": 1.4,
+  "market": "Crypto",
+  "event": "e52222",
+  "by": "rules"
  }
 }
