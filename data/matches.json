@@ -884463,5 +884463,25 @@
   "market": "Crypto",
   "event": "e52714",
   "by": "rules"
+ },
+ "fa55b2b3a2aaa890": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52710",
+  "by": "rules"
+ },
+ "ed4abd010160f601": {
+  "type": "news",
+  "category": "ETFs & fund flows",
+  "tickers": [
+   "DOGE"
+  ],
+  "usd_m": 0.0,
+  "market": "Crypto",
+  "event": "e50261",
+  "by": "rules"
  }
 }
