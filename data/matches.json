@@ -891360,5 +891360,25 @@
   "market": "Stocks",
   "event": "e53209",
   "by": "rules"
+ },
+ "9f7369fb23f80dfe": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e53210",
+  "by": "rules"
+ },
+ "a11c69eb6d11efe3": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "XRP"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e53211",
+  "by": "rules"
  }
 }
