@@ -891407,5 +891407,29 @@
   "market": "Other",
   "event": "e53213",
   "by": "rules"
+ },
+ "c79e28171b571c98": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "BTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e53214",
+  "by": "rules"
+ },
+ "b0ccba06bd01c100": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [
+   "BTC",
+   "DOGE",
+   "LTC"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e53215",
+  "by": "rules"
  }
 }
