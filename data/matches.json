@@ -894063,5 +894063,43 @@
   "market": "Other",
   "event": "e53380",
   "by": "rules"
+ },
+ "8d3790a564641a35": {
+  "type": "news",
+  "category": "Launches & upgrades",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52977",
+  "by": "rules"
+ },
+ "ca50458f8d398b66": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52618",
+  "by": "rules"
+ },
+ "2590cc52988b38f7": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [],
+  "usd_m": null,
+  "market": "AI",
+  "event": "e53349",
+  "by": "rules"
+ },
+ "01b144ae3e3c462b": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e53381",
+  "by": "rules"
  }
 }
