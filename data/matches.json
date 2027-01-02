@@ -893583,5 +893583,43 @@
   "market": "Other",
   "event": "e53355",
   "by": "rules"
+ },
+ "adf85ea003dd803c": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e53356",
+  "by": "rules"
+ },
+ "1b5c56407f501e0c": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52977",
+  "by": "rules"
+ },
+ "073b9ab4b6a676e9": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e53357",
+  "by": "rules"
+ },
+ "284e3ca577c450a2": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e52994",
+  "by": "rules"
  }
 }
