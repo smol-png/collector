@@ -892922,5 +892922,34 @@
   "market": "AI",
   "event": "e53312",
   "by": "rules"
+ },
+ "713fc934188ebd22": {
+  "type": "news",
+  "category": "Markets & prices",
+  "tickers": [
+   "ADA"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e53313",
+  "by": "rules"
+ },
+ "0f22468732d4778d": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e53148",
+  "by": "rules"
+ },
+ "f90daa871bed961e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e53314",
+  "by": "rules"
  }
 }
