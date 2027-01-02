@@ -893387,5 +893387,26 @@
   "market": "Other",
   "event": "e53341",
   "by": "rules"
+ },
+ "eb1e6e223f1f5e65": {
+  "type": "explainer",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e53041",
+  "by": "rules"
+ },
+ "8beb5b2abbb0cdf9": {
+  "type": "news",
+  "category": "Deals & funding",
+  "tickers": [
+   "META",
+   "NVDA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e53342",
+  "by": "rules"
  }
 }
