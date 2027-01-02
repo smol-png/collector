@@ -893455,5 +893455,16 @@
   "market": "Stocks",
   "event": "e53345",
   "by": "rules"
+ },
+ "b090f04107c8c2e6": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "AAVE"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e53346",
+  "by": "rules"
  }
 }
