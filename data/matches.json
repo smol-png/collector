@@ -888534,5 +888534,16 @@
   "market": "Other",
   "event": "e53003",
   "by": "rules"
+ },
+ "b8466aeeacf767d1": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "ETH"
+  ],
+  "usd_m": null,
+  "market": "Crypto",
+  "event": "e53004",
+  "by": "rules"
  }
 }
