@@ -892794,5 +892794,25 @@
   "market": "Stocks",
   "event": "e53285",
   "by": "rules"
+ },
+ "6c2c697c1c1c2abd": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e53294",
+  "by": "rules"
+ },
+ "aa4b807cc35abaec": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e53287",
+  "by": "rules"
  }
 }
