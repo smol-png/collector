@@ -892409,5 +892409,25 @@
   "market": "Crypto",
   "event": "e53280",
   "by": "rules"
+ },
+ "9e711f4e9783ba4e": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e53281",
+  "by": "rules"
+ },
+ "a36a57c047a89205": {
+  "type": "news",
+  "category": "Companies & earnings",
+  "tickers": [
+   "TSLA"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e53282",
+  "by": "rules"
  }
 }
