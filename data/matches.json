@@ -893902,5 +893902,25 @@
   "market": "AI",
   "event": "e53369",
   "by": "rules"
+ },
+ "8ebec484f789a178": {
+  "type": "news",
+  "category": "Politics",
+  "tickers": [
+   "MSTR"
+  ],
+  "usd_m": null,
+  "market": "Stocks",
+  "event": "e53345",
+  "by": "rules"
+ },
+ "5c552ac13b3de6f9": {
+  "type": "news",
+  "category": "Other",
+  "tickers": [],
+  "usd_m": null,
+  "market": "Other",
+  "event": "e52984",
+  "by": "rules"
  }
 }
